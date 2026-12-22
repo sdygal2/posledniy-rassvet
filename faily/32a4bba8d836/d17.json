@@ -1,0 +1,13 @@
+{
+ "name": "17. Музыка",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 17,
+ "advancement": "zstory:d/d17",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Дом культуры."
+  }
+ ]
+}

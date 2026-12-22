@@ -1,0 +1,20 @@
+{
+ "name": "Мост",
+ "category": "patchouli:cities",
+ "icon": "zapoc:textures/gui/ic/city.png",
+ "sortnum": 9,
+ "advancement": "zstory:c/bridge",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Опасность:$() 3 из 5$(br)$(br)Оружие и груз 118 в кузове."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/ct_bridge.png"
+   ],
+   "border": true
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "24. Не один",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 24,
+ "advancement": "zstory:d/d24",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Почините броню, пополните патроны."
+  }
+ ]
+}

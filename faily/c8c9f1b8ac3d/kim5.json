@@ -1,0 +1,13 @@
+{
+ "name": "Частота",
+ "category": "patchouli:medical",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 41,
+ "advancement": "zstory:n/kim5",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Доктор Ким$()$(br)Поверните ручку и ждите полторы минуты. Гул услышат все."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "12. Озеро",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 12,
+ "advancement": "zstory:d/d12",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Лагерь «Чайка» на севере."
+  }
+ ]
+}

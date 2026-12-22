@@ -1,0 +1,13 @@
+{
+ "name": "Про окна",
+ "category": "patchouli:workshop",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 17,
+ "advancement": "zstory:n/w3",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Рустам$()$(br)Они прыгают в окна даже на третий этаж."
+  }
+ ]
+}

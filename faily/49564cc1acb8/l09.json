@@ -1,0 +1,13 @@
+{
+ "name": "День 9",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 4,
+ "advancement": "zstory:n/l09",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лера, кв. 42$()$(br)Они идут на звук. Сосед увёл их музыкой. Спасибо, Тимур."
+  }
+ ]
+}

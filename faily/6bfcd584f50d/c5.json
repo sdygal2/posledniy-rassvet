@@ -1,0 +1,26 @@
+{
+ "name": "13. Хозяин",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 12,
+ "advancement": "zstory:ch/c5",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Хозяин это папа Ани. Он на площади у дома 42."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:boss",
+   "title": "Площадь",
+   "text": "Отбегайте, когда он поднимает ногу."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:heart",
+   "title": "Сердце",
+   "text": "Заберите его сердце."
+  }
+ ],
+ "priority": true
+}

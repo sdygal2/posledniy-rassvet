@@ -1,0 +1,26 @@
+{
+ "name": "11. Три коротких",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 10,
+ "advancement": "zstory:ch/shahta",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Из шахты стучат. Света там."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/sh1",
+   "title": "Наряд на смену",
+   "text": "Начало верхнего хода. День 23."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:p/shahta",
+   "title": "Разобрать завал",
+   "text": "Прямо до большой камеры. Держитесь 2 минуты."
+  }
+ ],
+ "priority": true
+}

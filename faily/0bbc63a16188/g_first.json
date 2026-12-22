@@ -1,0 +1,20 @@
+{
+ "name": "Первые часы",
+ "category": "patchouli:guide",
+ "icon": "zapoc:textures/gui/ic/guide.png",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Возьмите еду и бинты. К ночи закройтесь за камнем: двери и стекло ломают.$(br)$(br)$(l)L$() задания  $(l)R$() рецепты$(br)$(l)V$() голос  $(l)K$() шейдеры$(br)$(br)Потеряли дневник? Книга и лист бумаги."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/home.png"
+   ],
+   "border": true
+  }
+ ],
+ "read_by_default": true
+}

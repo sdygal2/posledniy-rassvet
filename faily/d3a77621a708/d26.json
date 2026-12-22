@@ -1,0 +1,13 @@
+{
+ "name": "26. Тёплая палатка",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 26,
+ "advancement": "zstory:d/d26",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Крыша дома 42."
+  }
+ ]
+}

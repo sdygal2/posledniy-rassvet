@@ -1,0 +1,13 @@
+{
+ "name": "Признание",
+ "category": "patchouli:medical",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 13,
+ "advancement": "zstory:n/kim3",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Доктор Ким$()$(br)Он согласился на уколы первым. Убить его значит отпустить."
+  }
+ ]
+}

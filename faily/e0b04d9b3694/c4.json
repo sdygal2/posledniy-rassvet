@@ -1,0 +1,32 @@
+{
+ "name": "8. Четыре части",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 7,
+ "advancement": "zstory:ch/c4",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Вакцина из четырёх частей. Три можно забрать."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:stab",
+   "title": "Груз 118",
+   "text": "Мост, кузов грузовика. Возьмите монтировку. День 14."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:formula",
+   "title": "Формула Ким",
+   "text": "Аэродром, бункер под ангаром. День 21."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:blood",
+   "title": "Кровь №0",
+   "text": "Лаборатория под больницей. День 25."
+  }
+ ],
+ "priority": true
+}

@@ -1,0 +1,13 @@
+{
+ "name": "5. Дождь",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 5,
+ "advancement": "zstory:d/d5",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Дождь. Отдохните, соберите еду."
+  }
+ ]
+}

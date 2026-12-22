@@ -1,0 +1,13 @@
+{
+ "name": "Рисунок Ани",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 3,
+ "advancement": "zstory:n/anya1",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Аня, 7 лет$()$(br)Это мама. Это я. Это папа, ему делают уколы. Папа герой."
+  }
+ ]
+}

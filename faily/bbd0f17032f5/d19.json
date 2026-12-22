@@ -1,0 +1,13 @@
+{
+ "name": "19. Бумаги",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 19,
+ "advancement": "zstory:d/d19",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Горотдел: найдите приказ."
+  }
+ ]
+}

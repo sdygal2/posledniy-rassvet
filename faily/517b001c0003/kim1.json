@@ -1,0 +1,13 @@
+{
+ "name": "Письмо Ким",
+ "category": "patchouli:medical",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 10,
+ "advancement": "zstory:n/kim1",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Доктор Ким$()$(br)Первый больной пришёл из моей лаборатории. Нужна его кровь, пробирка №0."
+  }
+ ]
+}

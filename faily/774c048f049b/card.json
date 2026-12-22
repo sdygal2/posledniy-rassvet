@@ -1,0 +1,13 @@
+{
+ "name": "Карта №0",
+ "category": "patchouli:medical",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 12,
+ "advancement": "zstory:n/card",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лаб. корпус$()$(br)Марат Е., 34 года. Дочь 7 лет. Узнаёт голоса. Выломал стену."
+  }
+ ]
+}

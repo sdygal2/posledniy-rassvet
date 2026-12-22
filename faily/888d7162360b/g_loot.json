@@ -1,0 +1,24 @@
+{
+ "name": "Что где лежит",
+ "category": "patchouli:guide",
+ "icon": "zapoc:textures/gui/ic/guide.png",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Дома:$() еда, рюкзаки.$(br)$(l)Медицина:$() бинты, антидот.$(br)$(l)Мастерские:$() металл, порох.$(br)$(l)Полиция:$() пистолеты, каски.$(br)$(l)Армия:$() автоматы, броня."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Чем позже день, тем лучше стволы. Закрытые сундуки подождут."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/city.png"
+   ],
+   "border": true
+  }
+ ],
+ "read_by_default": true
+}

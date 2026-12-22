@@ -1,0 +1,44 @@
+{
+ "name": "4. Голос в эфире",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 3,
+ "advancement": "zstory:ch/c3",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Голос в рации. Нужна антенна."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:p/vyshka",
+   "title": "Радиовышка",
+   "text": "Встаньте у щитка на 90 секунд. День 4."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:c/hosp",
+   "title": "Больница",
+   "text": "Идите по компасу. День 6."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/kim1",
+   "title": "Письмо Ким",
+   "text": "Больница, второй этаж."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/kim2",
+   "title": "Четыре части",
+   "text": "Найдите запись Ким в больнице."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:rifle",
+   "title": "Автомат",
+   "text": "Один ждёт на мосту."
+  }
+ ],
+ "priority": true
+}

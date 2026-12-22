@@ -1,0 +1,20 @@
+{
+ "name": "Лесопилка",
+ "category": "patchouli:cities",
+ "icon": "zapoc:textures/gui/ic/city.png",
+ "sortnum": 7,
+ "advancement": "zstory:c/pila",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Опасность:$() 2 из 5$(br)$(br)Инструменты и монтировка."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/ct_pila.png"
+   ],
+   "border": true
+  }
+ ]
+}

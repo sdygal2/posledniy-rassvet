@@ -1,0 +1,13 @@
+{
+ "name": "Последняя страница",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 52,
+ "advancement": "zstory:n/tet",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лера, кв. 42$()$(br)Мы видели вас с крыши. Аня смеялась. Тетрадь теперь ваша."
+  }
+ ]
+}

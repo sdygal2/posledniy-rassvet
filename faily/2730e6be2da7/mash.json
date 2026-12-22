@@ -1,0 +1,13 @@
+{
+ "name": "Журнал машиниста",
+ "category": "patchouli:workshop",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 43,
+ "advancement": "zstory:n/mash",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Локомотив 0:40$()$(br)Зелёный не дали. Пассажиров увели. Я остаюсь."
+  }
+ ]
+}

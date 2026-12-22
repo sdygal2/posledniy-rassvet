@@ -1,0 +1,13 @@
+{
+ "name": "Письмо в бутылке",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 46,
+ "advancement": "zstory:n/pismo",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Отряд «Чайки»$()$(br)Мама, приезжай. Даже если ты стала такая, как они. Только днём."
+  }
+ ]
+}

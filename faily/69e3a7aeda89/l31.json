@@ -1,0 +1,13 @@
+{
+ "name": "День 31",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 8,
+ "advancement": "zstory:n/l31",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лера, кв. 42$()$(br)Уходим на крышу. Допишите тетрадь за меня. И зажгите свет."
+  }
+ ]
+}

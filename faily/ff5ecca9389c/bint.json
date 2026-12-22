@@ -1,0 +1,45 @@
+{
+ "display": {
+  "icon": {
+   "id": "legendarysurvivaloverhaul:bandage",
+   "count": 1
+  },
+  "title": "Бинт",
+  "description": "Положите бинт в карман.",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "parent": "zapoc:root",
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "legendarysurvivaloverhaul:bandage"
+     }
+    ],
+    "player": [
+     {
+      "condition": "minecraft:value_check",
+      "value": {
+       "type": "minecraft:score",
+       "target": {
+        "type": "minecraft:fixed",
+        "name": "#besk"
+       },
+       "score": "zrs"
+      },
+      "range": 0
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "experience": 5,
+  "function": "zstory:lz/bint"
+ }
+}

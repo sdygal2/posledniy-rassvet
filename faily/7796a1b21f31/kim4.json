@@ -1,0 +1,13 @@
+{
+ "name": "Последний обход",
+ "category": "patchouli:medical",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 14,
+ "advancement": "zstory:n/kim4",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Доктор Ким$()$(br)Варите у зельеварки три минуты. Крепкие стены, один вход."
+  }
+ ]
+}

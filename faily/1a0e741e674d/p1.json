@@ -1,0 +1,13 @@
+{
+ "name": "Рапорт",
+ "category": "patchouli:force",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 19,
+ "advancement": "zstory:n/p1",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лейтенант Ч.$()$(br)Приказ: никого не выпускать. Мы стреляли по своим."
+  }
+ ]
+}

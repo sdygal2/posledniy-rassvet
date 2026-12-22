@@ -1,0 +1,20 @@
+{
+ "name": "Лагерь «Чайка»",
+ "category": "patchouli:cities",
+ "icon": "zapoc:textures/gui/ic/city.png",
+ "sortnum": 8,
+ "advancement": "zstory:c/lager",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Опасность:$() 2 из 5$(br)$(br)Записи в большом корпусе."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/ct_lager.png"
+   ],
+   "border": true
+  }
+ ]
+}

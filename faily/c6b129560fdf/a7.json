@@ -1,0 +1,13 @@
+{
+ "name": "Записка механика",
+ "category": "patchouli:force",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 50,
+ "advancement": "zstory:n/a7",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Аэродром$()$(br)Пилот спросил: «Там никого?» Я сказал: «Зажгут свет, значит, кто-то есть»."
+  }
+ ]
+}

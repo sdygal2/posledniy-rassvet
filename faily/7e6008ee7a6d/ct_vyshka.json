@@ -1,0 +1,20 @@
+{
+ "name": "Радиовышка",
+ "category": "patchouli:cities",
+ "icon": "zapoc:textures/gui/ic/city.png",
+ "sortnum": 4,
+ "advancement": "zstory:c/vyshka",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Опасность:$() 3 из 5$(br)$(br)Щиток внизу, ящик наверху."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/ct_vyshka.png"
+   ],
+   "border": true
+  }
+ ]
+}

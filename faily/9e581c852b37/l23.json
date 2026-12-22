@@ -1,0 +1,13 @@
+{
+ "name": "День 23",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 7,
+ "advancement": "zstory:n/l23",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лера, кв. 42$()$(br)Аня сказала в рацию: «Папа, приём». С площади ответил рёв."
+  }
+ ]
+}

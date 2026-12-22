@@ -1,0 +1,38 @@
+{
+ "name": "3. По дороге",
+ "category": "patchouli:legko",
+ "icon": "minecraft:leather_boots",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/desyat",
+   "title": "Десяток",
+   "text": "Убейте 10 зомби.$(br)$(o)Награда: 16 стрел$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/km",
+   "title": "Километр",
+   "text": "Пройдите пешком 1 км.$(br)$(o)Награда: 3 хлеба$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:p/seed",
+   "title": "Грядка",
+   "text": "Посадите любой овощ или пшеницу.$(br)$(o)Награда: 8 костной муки$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/ryba",
+   "title": "Рыбалка",
+   "text": "Поймайте рыбу.$(br)$(o)Награда: 4 нити$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/moto",
+   "title": "За руль",
+   "text": "Прокатитесь на мотоцикле.$(br)$(o)Награда: 4 железа$()"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "Пилот",
+ "category": "patchouli:people",
+ "icon": "zapoc:textures/gui/ic/people.png",
+ "sortnum": 7,
+ "advancement": "zstory:s/pilot",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Отказался сжечь город. Теперь сбрасывает нам ящики."
+  }
+ ]
+}

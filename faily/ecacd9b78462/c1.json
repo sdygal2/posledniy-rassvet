@@ -1,0 +1,37 @@
+{
+ "name": "1. Пробуждение",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Посёлок Рассветный. Пусто. Рация жива."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:kill1",
+   "title": "Первый",
+   "text": "Убейте одного зомби. Бейте и отступайте."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/first",
+   "title": "Чужой голос",
+   "text": "Подберите записку в любом доме."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:c/dom",
+   "title": "Дом 42",
+   "text": "Идите по компасу."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:backpack",
+   "title": "Рюкзак",
+   "text": "Найдите или сделайте рюкзак."
+  }
+ ],
+ "priority": true
+}

@@ -1,0 +1,13 @@
+{
+ "name": "На двери цеха",
+ "category": "patchouli:workshop",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 18,
+ "advancement": "zstory:n/w4",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Рустам$()$(br)Я ушёл за Ким. Кота зовут Гайка. Кормить."
+  }
+ ]
+}

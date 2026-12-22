@@ -1,0 +1,13 @@
+{
+ "name": "30. Тридцатый день",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 30,
+ "advancement": "zstory:d/d30",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Зельеварка, четыре части, три минуты."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Вместе",
+ "category": "patchouli:guide",
+ "icon": "zapoc:textures/gui/ic/guide.png",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Напарник упал? Держите рядом с ним $(l)правую кнопку мыши$().$(br)$(br)Лут и записки общие."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/dawn.png"
+   ],
+   "border": true
+  }
+ ],
+ "read_by_default": true
+}

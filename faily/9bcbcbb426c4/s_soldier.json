@@ -1,0 +1,13 @@
+{
+ "name": "Рядовой К.",
+ "category": "patchouli:people",
+ "icon": "zapoc:textures/gui/ic/people.png",
+ "sortnum": 4,
+ "advancement": "zstory:s/soldier",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Снял погоны и ушёл искать девочку с крыши."
+  }
+ ]
+}

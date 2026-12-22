@@ -1,0 +1,13 @@
+{
+ "name": "Три билета",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 42,
+ "advancement": "zstory:n/bilet",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Света, мама Ани$()$(br)Поезд не ушёл. Нас ведут в Заречный. Аня, жди там, где свет."
+  }
+ ]
+}

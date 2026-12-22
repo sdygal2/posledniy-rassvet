@@ -1,0 +1,13 @@
+{
+ "name": "Громила",
+ "category": "patchouli:beast",
+ "icon": "zapoc:textures/gui/ic/brute.png",
+ "sortnum": 2,
+ "advancement": "zstory:b/brute",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Бьёт больно, не отлетает. Цельтесь в голову."
+  }
+ ]
+}

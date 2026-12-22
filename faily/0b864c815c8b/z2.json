@@ -1,0 +1,38 @@
+{
+ "name": "2. Ночлег",
+ "category": "patchouli:legko",
+ "icon": "minecraft:red_bed",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/svet",
+   "title": "Свет",
+   "text": "Поставьте факел.$(br)$(o)Награда: 12 факелов$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/stena",
+   "title": "Закрыть вход",
+   "text": "Поставьте доски или булыжник.$(br)$(o)Награда: 32 булыжника$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:p/fire",
+   "title": "Огонь",
+   "text": "Поставьте костёр.$(br)$(o)Награда: 3 говядины$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/eda",
+   "title": "Горячее",
+   "text": "Пожарьте мясо или картошку.$(br)$(o)Награда: 4 моркови$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:p/sleep",
+   "title": "Сон",
+   "text": "Поспите одну ночь.$(br)$(o)Награда: 2 бинта$()"
+  }
+ ]
+}

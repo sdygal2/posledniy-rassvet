@@ -1,0 +1,13 @@
+{
+ "name": "29. Перекличка",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 29,
+ "advancement": "zstory:d/d29",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Последний вечер. Проверьте двери и патроны."
+  }
+ ]
+}

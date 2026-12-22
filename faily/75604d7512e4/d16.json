@@ -1,0 +1,13 @@
+{
+ "name": "16. Город",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 16,
+ "advancement": "zstory:d/d16",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "КПП «Заречный» за рекой."
+  }
+ ]
+}

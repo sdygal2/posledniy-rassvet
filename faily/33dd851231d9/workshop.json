@@ -1,0 +1,6 @@
+{
+ "name": "Рабочие",
+ "description": "Записки рабочих.",
+ "icon": "zapoc:textures/gui/ic/work.png",
+ "sortnum": 3
+}

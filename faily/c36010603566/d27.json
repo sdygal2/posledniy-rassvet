@@ -1,0 +1,13 @@
+{
+ "name": "27. Шаги",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 27,
+ "advancement": "zstory:d/d27",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ночью Хозяин ходит под окнами. Не выходите."
+  }
+ ]
+}

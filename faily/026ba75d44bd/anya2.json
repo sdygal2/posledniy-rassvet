@@ -1,0 +1,13 @@
+{
+ "name": "Второй рисунок",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 6,
+ "advancement": "zstory:n/anya2",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Аня, 7 лет$()$(br)Это большой. Он махнул мне рукой, как папа."
+  }
+ ]
+}

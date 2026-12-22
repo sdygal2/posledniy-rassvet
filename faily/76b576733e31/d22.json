@@ -1,0 +1,13 @@
+{
+ "name": "22. Пепел",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 22,
+ "advancement": "zstory:d/d22",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Падает пепел. Отдохните."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "6. Белый коридор",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 6,
+ "advancement": "zstory:d/d6",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Больница. Возьмите бинты."
+  }
+ ]
+}

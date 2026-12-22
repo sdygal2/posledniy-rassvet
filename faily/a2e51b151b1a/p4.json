@@ -1,0 +1,13 @@
+{
+ "name": "Последняя смена",
+ "category": "patchouli:force",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 22,
+ "advancement": "zstory:n/p4",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лейтенант Ч.$()$(br)Я застрелил водителя. Он вёз колбу врачам. Довезите её."
+  }
+ ]
+}

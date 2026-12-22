@@ -1,0 +1,13 @@
+{
+ "name": "23. Стук",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 23,
+ "advancement": "zstory:d/d23",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Шахта № 2: две минуты обороны."
+  }
+ ]
+}

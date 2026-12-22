@@ -1,0 +1,13 @@
+{
+ "name": "15. Половина пути",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 15,
+ "advancement": "zstory:d/d15",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Полпути. Баба Валя оставила пироги."
+  }
+ ]
+}

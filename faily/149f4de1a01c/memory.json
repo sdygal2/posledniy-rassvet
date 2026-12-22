@@ -1,0 +1,44 @@
+{
+ "name": "12. Память",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 11,
+ "advancement": "zstory:ch/memory",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ким вспомнила код. Осталось узнать, кто он."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:blood",
+   "title": "Кровь №0",
+   "text": "Хранилище под больницей. День 25."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/card",
+   "title": "Карта №0",
+   "text": "Там же, камера с выломанной стеной."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/l31",
+   "title": "Тетрадь Леры",
+   "text": "Крыша дома 42."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/anya2",
+   "title": "Второй рисунок",
+   "text": "Крыша, у палатки."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/tet",
+   "title": "Последняя страница",
+   "text": "Там же. День 26."
+  }
+ ],
+ "priority": true
+}

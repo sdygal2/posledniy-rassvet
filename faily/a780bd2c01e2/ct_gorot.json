@@ -1,0 +1,20 @@
+{
+ "name": "Горотдел",
+ "category": "patchouli:cities",
+ "icon": "zapoc:textures/gui/ic/city.png",
+ "sortnum": 12,
+ "advancement": "zstory:c/gorot",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Опасность:$() 4 из 5$(br)$(br)Полицейские ящики и приказ."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/ct_gorot.png"
+   ],
+   "border": true
+  }
+ ]
+}

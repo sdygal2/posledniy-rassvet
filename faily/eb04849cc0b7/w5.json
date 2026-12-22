@@ -1,0 +1,13 @@
+{
+ "name": "Кто взял монтировку?",
+ "category": "patchouli:workshop",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 44,
+ "advancement": "zstory:n/w5",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Рустам$()$(br)Монтировка ваша. Ящики на мосту заколочены."
+  }
+ ]
+}

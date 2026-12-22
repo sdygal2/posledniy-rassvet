@@ -1,0 +1,13 @@
+{
+ "name": "21. Полоса",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 21,
+ "advancement": "zstory:d/d21",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Аэродром: формула под ангаром."
+  }
+ ]
+}

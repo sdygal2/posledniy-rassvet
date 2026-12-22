@@ -1,0 +1,49 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:minecart",
+   "count": 1
+  },
+  "title": "За руль",
+  "description": "Прокатитесь на мотоцикле.",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "parent": "zapoc:root",
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:started_riding",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "vehicle": {
+        "type": "zapoc_auto:moto"
+       }
+      }
+     },
+     {
+      "condition": "minecraft:value_check",
+      "value": {
+       "type": "minecraft:score",
+       "target": {
+        "type": "minecraft:fixed",
+        "name": "#besk"
+       },
+       "score": "zrs"
+      },
+      "range": 0
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "experience": 5,
+  "function": "zstory:lz/moto"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "КПП «Заречный»",
+ "category": "patchouli:cities",
+ "icon": "zapoc:textures/gui/ic/city.png",
+ "sortnum": 10,
+ "advancement": "zstory:c/kpp",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Опасность:$() 4 из 5$(br)$(br)Оружие и лекарства в палатках."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/ct_kpp.png"
+   ],
+   "border": true
+  }
+ ]
+}

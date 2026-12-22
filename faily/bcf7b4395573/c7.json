@@ -1,0 +1,26 @@
+{
+ "name": "15. Рассвет",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/item/vaccine.png",
+ "sortnum": 14,
+ "advancement": "zstory:ch/c7",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Вы справились. Город живёт."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:kill1000",
+   "title": "Долгая уборка",
+   "text": "Убейте 1000 зомби."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:day30",
+   "title": "Тридцатый день",
+   "text": "Проживите 30 дней."
+  }
+ ],
+ "priority": true
+}

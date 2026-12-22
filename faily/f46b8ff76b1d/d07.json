@@ -1,0 +1,13 @@
+{
+ "name": "7. Самолёт",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 7,
+ "advancement": "zstory:d/d7",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Запаситесь патронами."
+  }
+ ]
+}

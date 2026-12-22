@@ -1,0 +1,13 @@
+{
+ "name": "Приказ 0-18",
+ "category": "patchouli:force",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 49,
+ "advancement": "zstory:n/a6",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Штаб$()$(br)Борт 17 вылетает на 30-й день, ночью. Отмена только при готовой вакцине."
+  }
+ ]
+}

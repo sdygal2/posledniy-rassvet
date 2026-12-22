@@ -1,0 +1,13 @@
+{
+ "name": "На холодильнике",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 1,
+ "advancement": "zstory:n/mama",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Мама Ани$()$(br)Марат, мы ушли к школе. Свет не включай. Прости меня."
+  }
+ ]
+}

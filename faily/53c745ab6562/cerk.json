@@ -1,0 +1,13 @@
+{
+ "name": "Список на свечах",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 40,
+ "advancement": "zstory:n/cerk",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Отец Василий$()$(br)Сорок один человек. Светлана Е. жива, пошла к станции за дочкой."
+  }
+ ]
+}

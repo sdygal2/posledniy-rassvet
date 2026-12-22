@@ -1,0 +1,20 @@
+{
+ "name": "3. Тихие дни",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 2,
+ "advancement": "zstory:ch/calm",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Пока тихо. Найдите дом и обживитесь."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:c/school",
+   "title": "Школа",
+   "text": "Идите по компасу. День 3."
+  }
+ ],
+ "priority": true
+}

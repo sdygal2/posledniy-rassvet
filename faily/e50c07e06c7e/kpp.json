@@ -1,0 +1,13 @@
+{
+ "name": "Журнал въезда",
+ "category": "patchouli:force",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 47,
+ "advancement": "zstory:n/kpp",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)КПП «Заречный»$()$(br)Принято 212. Светлана Е. ищет дочь. Отправлена в дом культуры."
+  }
+ ]
+}

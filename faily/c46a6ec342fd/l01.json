@@ -1,0 +1,13 @@
+{
+ "name": "День 1",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 0,
+ "advancement": "zstory:n/l01",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лера, кв. 42$()$(br)По телевизору сказали: грипп. А человека укусили на остановке."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "14. Река",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 14,
+ "advancement": "zstory:d/d14",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Мост: вскройте груз 118."
+  }
+ ]
+}

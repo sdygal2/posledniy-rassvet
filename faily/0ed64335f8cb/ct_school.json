@@ -1,0 +1,20 @@
+{
+ "name": "Школа",
+ "category": "patchouli:cities",
+ "icon": "zapoc:textures/gui/ic/city.png",
+ "sortnum": 3,
+ "advancement": "zstory:c/school",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Опасность:$() 2 из 5$(br)$(br)Еда в столовой, лекарства в спортзале."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/ct_school.png"
+   ],
+   "border": true
+  }
+ ]
+}

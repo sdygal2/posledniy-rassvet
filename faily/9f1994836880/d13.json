@@ -1,0 +1,13 @@
+{
+ "name": "13. Темнота",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 13,
+ "advancement": "zstory:d/d13",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ночью темно. Возьмите свет."
+  }
+ ]
+}

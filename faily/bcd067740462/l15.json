@@ -1,0 +1,13 @@
+{
+ "name": "День 15",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 5,
+ "advancement": "zstory:n/l15",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лера, кв. 42$()$(br)В школе под партой сидела Аня. Ищет папу. Теперь нас двое."
+  }
+ ]
+}

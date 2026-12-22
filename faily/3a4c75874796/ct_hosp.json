@@ -1,0 +1,20 @@
+{
+ "name": "Больница",
+ "category": "patchouli:cities",
+ "icon": "zapoc:textures/gui/ic/city.png",
+ "sortnum": 5,
+ "advancement": "zstory:c/hosp",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Опасность:$() 4 из 5$(br)$(br)Много лекарств. Лаборатория под землёй: спуск из угловой палаты."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/ct_hosp.png"
+   ],
+   "border": true
+  }
+ ]
+}

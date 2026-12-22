@@ -1,0 +1,61 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:oak_planks",
+   "count": 1
+  },
+  "title": "Закрыть вход",
+  "description": "Поставьте доски или булыжник.",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "parent": "zapoc:root",
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": [
+         "minecraft:cobblestone",
+         "minecraft:stone_bricks",
+         "minecraft:oak_planks",
+         "minecraft:spruce_planks",
+         "minecraft:birch_planks",
+         "minecraft:jungle_planks",
+         "minecraft:acacia_planks",
+         "minecraft:dark_oak_planks",
+         "minecraft:mangrove_planks",
+         "minecraft:cherry_planks"
+        ]
+       }
+      }
+     }
+    ],
+    "player": [
+     {
+      "condition": "minecraft:value_check",
+      "value": {
+       "type": "minecraft:score",
+       "target": {
+        "type": "minecraft:fixed",
+        "name": "#besk"
+       },
+       "score": "zrs"
+      },
+      "range": 0
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "experience": 5,
+  "function": "zstory:lz/stena"
+ }
+}

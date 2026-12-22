@@ -1,0 +1,13 @@
+{
+ "name": "Тимур",
+ "category": "patchouli:people",
+ "icon": "zapoc:textures/gui/ic/people.png",
+ "sortnum": 1,
+ "advancement": "zstory:s/timur",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Сосед Леры. Увёл зомби музыкой."
+  }
+ ]
+}

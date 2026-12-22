@@ -1,0 +1,13 @@
+{
+ "name": "8. Поезд",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 8,
+ "advancement": "zstory:d/d8",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Станция на западе."
+  }
+ ]
+}

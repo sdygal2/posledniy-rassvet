@@ -1,0 +1,13 @@
+{
+ "name": "9. Гул",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 9,
+ "advancement": "zstory:d/d9",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Земля дрожит. Далеко не уходите."
+  }
+ ]
+}

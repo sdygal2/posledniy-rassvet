@@ -1,0 +1,13 @@
+{
+ "name": "10. Десять дней",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 10,
+ "advancement": "zstory:d/d10",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Лесопилка: заберите монтировку. У зомби появились пистолеты."
+  }
+ ]
+}

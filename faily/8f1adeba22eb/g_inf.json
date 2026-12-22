@@ -1,0 +1,20 @@
+{
+ "name": "Заражение",
+ "category": "patchouli:guide",
+ "icon": "zapoc:textures/gui/ic/guide.png",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Лечат $(l)антидот$() и $(l)золотое яблоко$().$(br)$(br)Антидот: травы, 3 золотых слитка, пустая бутылочка."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/vaccine.png"
+   ],
+   "border": true
+  }
+ ],
+ "read_by_default": true
+}

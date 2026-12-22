@@ -1,0 +1,13 @@
+{
+ "name": "1. Огни внизу",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 1,
+ "advancement": "zstory:d/d1",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Идите в дом 42. Ночью сидите тихо."
+  }
+ ]
+}

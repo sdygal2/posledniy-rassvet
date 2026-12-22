@@ -1,0 +1,13 @@
+{
+ "name": "3. Чужие вещи",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 3,
+ "advancement": "zstory:d/d3",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Идите в школу."
+  }
+ ]
+}

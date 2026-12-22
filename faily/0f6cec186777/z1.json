@@ -1,0 +1,32 @@
+{
+ "name": "1. Первый час",
+ "category": "patchouli:legko",
+ "icon": "minecraft:bread",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/est",
+   "title": "Перекусить",
+   "text": "Съешьте что угодно.$(br)$(o)Награда: 2 бинта$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/voda",
+   "title": "Вода",
+   "text": "Найдите флягу или наберите бутылку.$(br)$(o)Награда: 3 яблока$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/bint",
+   "title": "Бинт",
+   "text": "Положите бинт в карман.$(br)$(o)Награда: 2 хлеба$()"
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:lz/topor",
+   "title": "Топор",
+   "text": "Сделайте каменный топор.$(br)$(o)Награда: 6 угля$()"
+  }
+ ]
+}

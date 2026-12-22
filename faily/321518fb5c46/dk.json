@@ -1,0 +1,13 @@
+{
+ "name": "Афиша на обороте",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 48,
+ "advancement": "zstory:n/dk",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Света, мама Ани$()$(br)Нас двести. Ухожу с шахтёрами в шахту. Аня, мама скоро."
+  }
+ ]
+}

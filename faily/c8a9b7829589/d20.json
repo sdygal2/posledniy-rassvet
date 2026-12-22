@@ -1,0 +1,13 @@
+{
+ "name": "20. Сирена",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 20,
+ "advancement": "zstory:d/d20",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Сирена. Соберут всех вокруг."
+  }
+ ]
+}

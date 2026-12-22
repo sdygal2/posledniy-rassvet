@@ -1,0 +1,32 @@
+{
+ "name": "9. Заречный",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 8,
+ "advancement": "zstory:ch/zarech",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Света ушла за реку, в Заречный."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/kpp",
+   "title": "Журнал въезда",
+   "text": "Пост у въезда в город. День 16."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/dk",
+   "title": "Ряд 5, место 12",
+   "text": "Дом культуры, зал. День 17."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:kill250",
+   "title": "Чужой город",
+   "text": "Убейте 250 зомби."
+  }
+ ],
+ "priority": true
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Хозяин",
+ "category": "patchouli:beast",
+ "icon": "zapoc:textures/gui/ic/beast.png",
+ "sortnum": 6,
+ "advancement": "zstory:b/boss",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Бьёт ногой о землю и бросает камни. Двигайтесь."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/boss.png"
+   ],
+   "border": true
+  }
+ ]
+}

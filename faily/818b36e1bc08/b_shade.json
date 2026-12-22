@@ -1,0 +1,13 @@
+{
+ "name": "Тень",
+ "category": "patchouli:beast",
+ "icon": "zapoc:textures/gui/ic/shade.png",
+ "sortnum": 5,
+ "advancement": "zstory:b/shade",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Приходит ночью, без звука. Встаньте спиной к стене."
+  }
+ ]
+}

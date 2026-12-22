@@ -1,0 +1,13 @@
+{
+ "name": "Вторая смена",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 45,
+ "advancement": "zstory:n/vozh",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Нина Сергеевна$()$(br)26 детей ушли на лодках. Одна осталась у школы. Я вернусь."
+  }
+ ]
+}

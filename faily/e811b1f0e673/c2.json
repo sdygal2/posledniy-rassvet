@@ -1,0 +1,38 @@
+{
+ "name": "2. Мёртвые улицы",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 1,
+ "advancement": "zstory:ch/c2",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Чистите дом за домом. Убитые не вернутся."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/cerk",
+   "title": "Список на свечах",
+   "text": "Церковь в центре посёлка. День 2."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:kill50",
+   "title": "Санитар улиц",
+   "text": "Убейте 50 зомби."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:armor",
+   "title": "Вторая кожа",
+   "text": "Наденьте каску или бронежилет."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zapoc:medkit",
+   "title": "Аптечка",
+   "text": "Держите одну при себе."
+  }
+ ],
+ "priority": true
+}

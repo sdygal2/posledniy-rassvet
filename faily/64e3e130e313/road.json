@@ -1,0 +1,26 @@
+{
+ "name": "6. Дороги",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 5,
+ "advancement": "zstory:ch/road",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ящик на мосту заколочен. Нужна монтировка."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/w5",
+   "title": "Монтировка",
+   "text": "Лесопилка, под навесом. День 10."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:p/cat",
+   "title": "Гайка",
+   "text": "Приручите кота сырой рыбой."
+  }
+ ],
+ "priority": true
+}

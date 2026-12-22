@@ -1,0 +1,32 @@
+{
+ "name": "5. Поезд 0:40",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 4,
+ "advancement": "zstory:ch/poezd",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Света, мама Ани, шла к поезду."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/bilet",
+   "title": "Три билета",
+   "text": "Станция, зал ожидания. День 8."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/mash",
+   "title": "Журнал машиниста",
+   "text": "Станция, дальний конец вокзала."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:p/dawn",
+   "title": "Рассвет на крыше",
+   "text": "Встретьте рассвет выше 95 блоков."
+  }
+ ],
+ "priority": true
+}

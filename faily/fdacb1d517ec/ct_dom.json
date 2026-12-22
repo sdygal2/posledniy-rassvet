@@ -1,0 +1,20 @@
+{
+ "name": "Дом 42",
+ "category": "patchouli:cities",
+ "icon": "zapoc:textures/gui/ic/city.png",
+ "sortnum": 1,
+ "advancement": "zstory:c/dom",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Опасность:$() 2 из 5$(br)$(br)Кв. 42: второй подъезд, третий этаж."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/ct_dom.png"
+   ],
+   "border": true
+  }
+ ]
+}

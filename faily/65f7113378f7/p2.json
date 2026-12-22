@@ -1,0 +1,13 @@
+{
+ "name": "Показания",
+ "category": "patchouli:force",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 20,
+ "advancement": "zstory:n/p2",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Задержанный$()$(br)Он огромный, остальные его слушают. Мы зовём его Хозяином."
+  }
+ ]
+}

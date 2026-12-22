@@ -1,0 +1,23 @@
+{
+ "name": "Дневник выжившего",
+ "subtitle": "Они мертвы. Вы — нет",
+ "landing_text": "$(l)Куда идти:$() раздел с солнцем.$(br2)$(l)Чем заняться:$() лёгкие задания.$(br2)Записки вклеятся сами.",
+ "version": "2",
+ "book_texture": "zapoc:textures/gui/diary.png",
+ "filler_texture": "zapoc:textures/gui/diary_fill.png",
+ "crafting_texture": "zapoc:textures/gui/diary_craft.png",
+ "model": "zapoc:diary",
+ "text_color": "2b1810",
+ "header_color": "7a1d14",
+ "nameplate_color": "F3E2BC",
+ "link_color": "a3431f",
+ "link_hover_color": "d8541f",
+ "progress_bar_color": "b3321f",
+ "progress_bar_background": "8f7a58",
+ "show_progress": true,
+ "show_toasts": true,
+ "pause_game": false,
+ "use_blocky_font": false,
+ "text_overflow_mode": "resize",
+ "i18n": false
+}

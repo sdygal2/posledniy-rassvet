@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.1",
+"version": "5.2",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -2350,6 +2350,61 @@
 "h": "5a26b68efa06b75d016b4dbbf9dba84e3939d3b1af6d30fd9ac306c49eb5ff0c5181fab1591a292e42e232a13ef0871d91e4438589e1c887d49b4253fea6d7aa",
 "s": 574
 },
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/bint.json": {
+"h": "ff5ecca9389ce401b61698e132c96eb85785c9da7651a7b5262c3dc0f46236e6c01c2926443e80c5119360c183db9860b14b180fe4b2d7952c08cbb3f8e2b6d7",
+"s": 819,
+"u": "faily/ff5ecca9389c/bint.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/desyat.json": {
+"h": "2ff298fce1455e9fc5933076434addc5d4729a6c4c33f736dbd4aae3991d6ed4be39c436b312aa1f8a8cf17412dde76097a39852b4f74bd4bbc19c614e30e1c9",
+"s": 1087,
+"u": "faily/2ff298fce145/desyat.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/eda.json": {
+"h": "0311eefe408a2f5f8156ed26642ab50f3516e7ffb66bd00bf6f4ded21c0a9ce6a86307ff76ea887f9c7842eda656d2ff8c30dff57ba7d298e92259c527ff4b5a",
+"s": 1062,
+"u": "faily/0311eefe408a/eda.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/est.json": {
+"h": "79e2d81169adcaa37f8d4009746de5459c74e6cbc3f7038182b1ea015725f580aaf6bd35e5c9f5e4c59f21236d5d3e12bb406c585ec2c2d4a6eac7b3e67f8d83",
+"s": 713,
+"u": "faily/79e2d81169ad/est.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/km.json": {
+"h": "b6ade4f82552bfd7fab2853a98dee006dd382aceb75d4d080abdf28ac355817ef416be9fccddaec58d90fa2a4849078abef735995a891c5621dc6e728d2d4cca",
+"s": 1093,
+"u": "faily/b6ade4f82552/km.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/moto.json": {
+"h": "3c7029c2efb5f620935da5b47c1f0f428c7f77bb33fdb567e22ef708325927f00429072ad069af0a8cd71062b47c991fc23c5cf031a9783ed8478c14520acac8",
+"s": 905,
+"u": "faily/3c7029c2efb5/moto.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/ryba.json": {
+"h": "46887017787db85f6fa4e3a9e3db2de8949eb66eb4af7dc593480afe9407cf00b5bca0dab94c3d35f106142120f093fbc4b90ac142d29e95fee0fa0b70708800",
+"s": 766,
+"u": "faily/46887017787d/ryba.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/stena.json": {
+"h": "7c16fb041adda2fb08680155137a7c0d5a82efd75957cfa52ba605f65ee2cbae74519c84054dfeb9cad572659b902ecef714c894db28ff94bfbcc6c779b64e6f",
+"s": 1270,
+"u": "faily/7c16fb041add/stena.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/svet.json": {
+"h": "5ae3303496db92cc8a9496cef7d9984f6c3a71111df6de68f90d21bc804393ca5db569d7f9cf7a506183590e1b8780941f08b207713548520b87c4a5640aa7aa",
+"s": 959,
+"u": "faily/5ae3303496db/svet.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/topor.json": {
+"h": "5ce54b34fca0eb5d749013eb2aff64607618c2b4778a8ce7d52dff4c4a8d45f6db1cee07741ffb9e5d29c3acc0a7a909fa3eb8b6f17cc592f9f978b922235099",
+"s": 843,
+"u": "faily/5ce54b34fca0/topor.json"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/advancement/lz/voda.json": {
+"h": "b285a1c9b49eb43b700287a3c8aea7d4dfc4ddd8a23d25f3045e179f22ecb08a40250cff85856a202e266f0dbc9b9795d93cf0a2a8ed841760ee893de7bbf2c2",
+"s": 1089,
+"u": "faily/b285a1c9b49e/voda.json"
+},
 "config/paxi/datapacks/zapoc_story/data/zstory/advancement/n/a1.json": {
 "h": "1e1f5e75fe4c7964bc7d155bf3128249cef5cb2bca3c3c34507904f1532817486775a93ec3e38656772de987609a9031ad5c3243001580d341948ef28a02c8e2",
 "s": 403
@@ -2535,20 +2590,23 @@
 "s": 876
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/advancement/p/fire.json": {
-"h": "3ca5b6d1ae146ab5d651d488d9add201bb3fc1ebb33f4d386692c4978aee7d94a2cac714c0410fbf393f739cfb7f8dbb0aaee375ad272b1f5a622223b1a209f5",
-"s": 608
+"h": "61569d361affbfe9d107221b6ce0348f3c3e653b3b3e53ebf593e8f55a9e41506b3b7590f7750d9a739976623217ce52f0a8d4a263fce0a444099b16c6a566c4",
+"s": 657,
+"u": "faily/61569d361aff/fire.json"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/advancement/p/seed.json": {
-"h": "65d64a4b96e61deea3e71d45163bee544720d5bb85324ddf03eae3fcc293cf1fe94611bfd04c19769aeb18c7bc8c5cedb1e876f8504f47ccb42eb82282d307c0",
-"s": 1534
+"h": "288bcb1c2f43906c3914c2ab3f23ee4771cae3bbde7b57a194c0bee0ab31e3bbc9b774b80a5a7fd5e4b7766276c52caf4366bac23bcb0512b7785e9f1c308e5d",
+"s": 1583,
+"u": "faily/288bcb1c2f43/seed.json"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/advancement/p/shahta.json": {
 "h": "f2477c697000efba0b939788479e7723173abee374b4bc0723af972589b1bb1da55e774e06c55eaf4566c8358a2dda1e4e2b4d66b8a8b265cd72472a3d04f28c",
 "s": 365
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/advancement/p/sleep.json": {
-"h": "0e686a3c8278bfaa7559eb70e9ed872ef6d64dfda770f08b5ed49bba384fd72f95d2aab8f7ddbb3e95505324c9f620f1b4af47f7934ea442968db625812fe666",
-"s": 364
+"h": "1cf1db79c40284d7164d780860c1de5e47f08774fb48812e3d28b77bbeaac0448c09d90cfcb6722de843dc165336ceee6132b4aea0f127e6add4ee06a4d820f4",
+"s": 414,
+"u": "faily/1cf1db79c402/sleep.json"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/advancement/p/vyshka.json": {
 "h": "d4bf20b0bd7a426d097fab12c7859a844e6c8c73e3d0feb0e96e42a1c19fbf3a1ce11741301163290b7955fd3aae517b2f341b219b6ba1974f99228ab5ce7209",
@@ -2771,8 +2829,79 @@
 "s": 322
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/load.mcfunction": {
-"h": "4024bdd49bfd4b50fa1b2edd2d586835a90bb4906f4dbe1c02cfa399cf63a23440748d3b8e2f93e20df651471d5d7a3c0c9368444b52418d6dd07591324d9c68",
-"s": 1352
+"h": "217b5e45e7bc94bff79d829f4791b6aaae84bbfd81e198d871e12f05e708b60082874b40023d1a33f2cf8dc2c68770c069d73e36ace08443df42e9c74d11fa0d",
+"s": 1539,
+"u": "faily/217b5e45e7bc/load.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/bint.mcfunction": {
+"h": "0648817e4a4a72902c3b920cb6134120222da1de4dc793135b36ef08b416218e4172997cbeb853f66432cd36281d0997178d0a5ccf7e901b0b8f6b449d5067d1",
+"s": 124,
+"u": "faily/0648817e4a4a/bint.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/desyat.mcfunction": {
+"h": "bd821c7559d229e46caea17c8b5306575859ce1477b5e79e3064be5b856259110434fa0b1547353893e6a0079c48c1829b5c7bea5bdc467c41108cd0020bc7eb",
+"s": 125,
+"u": "faily/bd821c7559d2/desyat.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/eda.mcfunction": {
+"h": "2135ca18ed59b492a7d052166d2b0fcf2560e3ebd6ae7ba0aa949fac469087cd51aad02324f9ca5629fbde6c14f03a307af98ae344b24c95fbae07bb4f93d4f4",
+"s": 125,
+"u": "faily/2135ca18ed59/eda.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/est.mcfunction": {
+"h": "d8c28abf016b97ee8a1cc5adaf88d1383576ede0ca2c2b43e292ce5dde85dc3277c68774e0aa4fc01debed0c8d2c7ebef9a3576bc9d9a9ce510c0051dde4d930",
+"s": 142,
+"u": "faily/d8c28abf016b/est.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/fire.mcfunction": {
+"h": "20696ac6779dacbe3c8629d53b459d657d6ab6f74d54d8a5cf5fbe2758c5f1b49a9354c1af1e922b4d8b3a5951d31da7e55bc07b67f3a01202e087939202edd8",
+"s": 123,
+"u": "faily/20696ac6779d/fire.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/km.mcfunction": {
+"h": "955a16e06b8b521e3fd49af5743523b36c073263cb2113d6db8cc1606f7a0da5a92e82ec901ce75a1ea1c2ff4533c09741b261c437f012ccdb2e658e46d86c65",
+"s": 124,
+"u": "faily/955a16e06b8b/km.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/moto.mcfunction": {
+"h": "4851531ea641518daafab408c6ab93fcfd86ad19cd4c9e83a9efbbad8ed9ed7689a56745ec5038e1ca182acc7b888defdc1fe94aeceadf099b2397587fa7b11b",
+"s": 129,
+"u": "faily/4851531ea641/moto.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/ryba.mcfunction": {
+"h": "cd4e21bb0710387b7aedf4473d6d64f5760f71d8924d135dddce057d7ae1ebc3efc385be4c01abdb00619671ccbe3af6943bbc5fc3333d4ca356cf81863214c0",
+"s": 125,
+"u": "faily/cd4e21bb0710/ryba.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/seed.mcfunction": {
+"h": "2df7699df48a737b8a85b70b0c27abb7bf759e019354828140cf414aef459b12477d403a13b5e6a840f5bfcaed91dfb62b6ae7f52894d628be0c072d23d1dd40",
+"s": 128,
+"u": "faily/2df7699df48a/seed.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/sleep.mcfunction": {
+"h": "d8c28abf016b97ee8a1cc5adaf88d1383576ede0ca2c2b43e292ce5dde85dc3277c68774e0aa4fc01debed0c8d2c7ebef9a3576bc9d9a9ce510c0051dde4d930",
+"s": 142,
+"u": "faily/d8c28abf016b/sleep.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/stena.mcfunction": {
+"h": "7181a5026bf2ab7e58c9ecc2f6ed50e0f203d50102a06b5bd9f35294c60d31a9c91f4572fc2a3b1f37cb942ff3fd4e1a8140826986b3b0f51c2545f6862f9ee4",
+"s": 131,
+"u": "faily/7181a5026bf2/stena.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/svet.mcfunction": {
+"h": "86ebf0d57178fa62f5c47782eb334f277a05ff678c91b7903614a7aa4bd267ba552823107320d234a2f5f4aa92f95ca810a9d6e982e085754c014c935b43e9d7",
+"s": 125,
+"u": "faily/86ebf0d57178/svet.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/topor.mcfunction": {
+"h": "738751b26114edfea3d3d4d7252859030d63d019c9f51290ba8f1e8dfdbe95a30572aea3c56fabb6dee9de9072401317f226a4ecf4ed246157d50a3b64075048",
+"s": 123,
+"u": "faily/738751b26114/topor.mcfunction"
+},
+"config/paxi/datapacks/zapoc_story/data/zstory/function/lz/voda.mcfunction": {
+"h": "c5a0e2c618aa10095db1095349ba4cdca2fca521d39afbea694c26538c5e42693b98005bcacf8d33d4d15bb7c4daf3aee70c2dd6f4f20b5652e4e3c225dd8bca",
+"s": 124,
+"u": "faily/c5a0e2c618aa/voda.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/a/air0.mcfunction": {
 "h": "56c721c3db91cd95a51f9a951ec631e91d1a7a946ae603f8ca6f3031fd1eb43e5ea274b99d1cfa06e65a85100f380b19627d3707248e8a0a5d99b073a9c8157e",
@@ -7723,9 +7852,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "3fc958fa566135717384d969fedc468607eff77d0736b4e926b9f0ad0077d7b837b35fa48181f58191866b51214d8c844190cb8e36aef4775ae637b1eb87a919",
-"s": 298940,
-"u": "faily/3fc958fa5661/zapoc_start-1.0.0.jar"
+"h": "ef924b8026ad32a5f0d1c87b1c4187d2fbd0543502edee67b31bcd03bcc6c10df9670381863aea8ca4004e70da799facdfe3c97f4eda469a0a540b4cbf79f27e",
+"s": 839790,
+"u": "faily/ef924b8026ad/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -7748,544 +7877,689 @@
 "u": "https://cdn.modrinth.com/data/mMTOWOaA/versions/KNtnADP6/zombieawareness-neoforge-1.21.0-1.13.2.jar"
 },
 "patchouli_books/diary/book.json": {
-"h": "a2656c0809c8543ce84b301f6ff1dec3d1454aebcfafe22bc378e3c89892c9eef04a5daf62fa4c79174e41aeca7500f47752cbcecde9797d78e0fcaa7ef2c5d0",
-"s": 928
+"h": "01ba03fd6becb816ecfdd98555a2b2e76ae88bfc3b65043fb78ab0b8fdd34594eeab9e69c6a0498cab13ca40c8fb688d1886f10bb2a68a93058123b86be7f4d6",
+"s": 851,
+"u": "faily/01ba03fd6bec/book.json"
 },
 "patchouli_books/diary/en_us/categories/beast.json": {
-"h": "18f53249c2d4e5e883bcee9fc510b9d2c112859e7a5243771d3734bef9a518a8fc376316fb0eb664c9808c6955c2eea7b27a1618d686fa0800ef5e85d35e1cad",
-"s": 179
+"h": "4e8baae0c195f3bea3dd8d1a359c0a78fff9a82ac9b4e4b372a752b3cbaa6201477faf0b80c7ec549fa6b4410fa1d87b47a6e613e22d15396fa57f837f09cc3d",
+"s": 134,
+"u": "faily/4e8baae0c195/beast.json"
 },
 "patchouli_books/diary/en_us/categories/cities.json": {
-"h": "d3dffe36704b670b30c2d0a67933bf8f12044565efff48a8bb3e5b59ff8ded5e2946cf3b272943980d45eefd8a6a149bd5f6677a6ce0c847cd2d81793ac61bab",
-"s": 256
+"h": "6f1b8badd0a16ca4ac0bdc768a07507225160d91373805d257f07f50020c8873a9faf951cd903f2dbbad4f943135dc06a30cec829244a8f514cd026f94a31b40",
+"s": 128,
+"u": "faily/6f1b8badd0a1/cities.json"
 },
 "patchouli_books/diary/en_us/categories/days.json": {
-"h": "2ae7a2f677ff363c3650b6cffcf31e20911491ad103ab5de50d1f02bb04d0c2a8fb8ad52cb8dbec43cf7aa0a78bf29196fbadcf3accec9261e092d3f6b52cf2f",
-"s": 276
+"h": "33d069b61e10f3ecff3cb7ba3a63b3b8b446bafae1e34634b8a49e9c5fcf6371c9a18b87bc7a76d9abaccb171ddf2564a295bb9da0831b5b8561edeb2be575a0",
+"s": 150,
+"u": "faily/33d069b61e10/days.json"
 },
 "patchouli_books/diary/en_us/categories/force.json": {
-"h": "c23fe875c6a294bc1b3df14661e24e545504b86ee5638b714b98f777df67671e37076876bad815f2f9828f58e10358dfaa9d4a5098475f8424d40db1c41dfec0",
-"s": 218
+"h": "7f0727c667fc230f782e97c2f61e748aa8a6bd1385464a6bac948593f5bce47c677a5a8c30af1b86449999a296b76bd511fa91ee9881ebb0de1aeab9a8b9ec81",
+"s": 135,
+"u": "faily/7f0727c667fc/force.json"
 },
 "patchouli_books/diary/en_us/categories/guide.json": {
-"h": "83f1a541fa7264dba38102b4720d715bd13f0082705ca7b778edf18fd76289d7c57660849684c3e031e7acb62a93c5f59da9aa266c499b1b78fc99070c585f2a",
-"s": 181
+"h": "0949de3ddac5bc669994b2aae03ea2549e02f3e12aa357f6905eae3a87c552e8b7d08af4ba673b0b120bad3211a9d9448d8083fd456fd434222b73bd1bb3e93a",
+"s": 146,
+"u": "faily/0949de3ddac5/guide.json"
 },
 "patchouli_books/diary/en_us/categories/home.json": {
-"h": "2eb8d26cbfdd173b69a850f9f2db9bc144843e7e47aa10ca433d9cf46b326537e9406dff664ba5188e11a293f4c714909a07b83187355b68414059e032477ba1",
-"s": 272
+"h": "6489ed5893e66f1f5550d5800087ce3457bc5e7700240681632ccd3a7ba168ddab1a6bbb8f092fa212acf9f8d07dcec2f9ac94fa80fc03f69697a7ef4002925b",
+"s": 153,
+"u": "faily/6489ed5893e6/home.json"
+},
+"patchouli_books/diary/en_us/categories/legko.json": {
+"h": "493b5946e5e363649fc00947c36bf201258cff111e50ab3a7b78e6f7b163c060a88a028f985f2bd9be636c5933f954821739e2a4dbeb01b8f541d3012d0cc434",
+"s": 138,
+"u": "faily/493b5946e5e3/legko.json"
 },
 "patchouli_books/diary/en_us/categories/medical.json": {
-"h": "ef0960b7899f1090f4e5e4f35a83cb4a2de84f6413138575605854ce88177a23e4a70f53638939ddbf3d3fc3813f5705189ac1d752167d9f73f482c5a53996b9",
-"s": 274
+"h": "5450569061929acc7c9995ba2d8a53328aeec4cd0afba8757bc028bb4799605947cabd5a91c97c322ede0e2e780a17c716747aeb22d3b31dcf7d7f4ba8276dff",
+"s": 148,
+"u": "faily/545056906192/medical.json"
 },
 "patchouli_books/diary/en_us/categories/people.json": {
-"h": "df0e037fbfc61ad4aed28b545b4a82c4470b8b7737745a0a3e783e4b4c4f95680927ed463876ea2df9a4b3ccdd6e9267216c6c435b440747a34c12c6f29a1c60",
-"s": 223
-},
-"patchouli_books/diary/en_us/categories/radio.json": {
-"h": "bc71f71aa7c2384316b8a97c89358444127e5f54c122f73f1c9f8cf108959132f0984dcd8cd18c22c6ed03d296d122d8bab1d7a48a6ce54a86ca7350ca16608a",
-"s": 155
+"h": "64c491a99e0945eda846e5f1aed7807bb3f9915ba0314454b858bb60e26affd10b55c01477ebb0de3f2880ec2cd2fafebc1c8070bef947b8ef6ef8f9ad33fb8d",
+"s": 132,
+"u": "faily/64c491a99e09/people.json"
 },
 "patchouli_books/diary/en_us/categories/story.json": {
-"h": "30886bfc382068dbb4d4e70d2e6382155c8751b1340b8cdb2607da9aba632fad24b2de47589b1ea45a3b634010b6a5d8242d7e5b4a5067b3fc42d5a03bacde8f",
-"s": 319
+"h": "8ae7485281a4e786fb4ee82222391c93a8c4ec10989211460b6350ba2f76483e9ff074a526e4568b729e128298851379244dd6a02a1d24e012fd1a1eaa0b8903",
+"s": 161,
+"u": "faily/8ae7485281a4/story.json"
 },
 "patchouli_books/diary/en_us/categories/workshop.json": {
-"h": "676db308b0cda325d0e6a30e466c64547ba8e27cf2843ead1eb295267b7789609eba47e708bd13b7f56c0bc0d1ba873e542dcb000d57860f27e381a3a4afa156",
-"s": 230
+"h": "33dd851231d9b085fe8ed9742e09ef7e8a0f57435f23372f1df06ccc0b018e077a41680a7e53151c73f1a0b275013a247215c7213064e615aa82fe5ead8e1fe5",
+"s": 137,
+"u": "faily/33dd851231d9/workshop.json"
 },
 "patchouli_books/diary/en_us/entries/beast/b_bomber.json": {
-"h": "335c2168e3358ca7febe97d2f5de6efb0811c76712720d2fdb8030d30beb9cd51bdc06f172cce40fbba5300db7de17193a6ef6c49e397de6e6574737e777937f",
-"s": 483
+"h": "1c167147e8e157e9cea1826ca00a4b218efd6c8c8ca652896124efcd6aa76f68f581158594bb91a64977e315764dba7641800191d7696e28937a5dce0eb66425",
+"s": 288,
+"u": "faily/1c167147e8e1/b_bomber.json"
 },
 "patchouli_books/diary/en_us/entries/beast/b_boss.json": {
-"h": "a99986594bfdde93e0224e78e89da66eebec191e66565e4e8852fce54412c5b88f8a4663300331a1bb5d29a3794eca787c700d42eb3fe78a0578f38700305b31",
-"s": 653
+"h": "58df7df69f0c3cad1f64ab631c40aa60413ea3c12dbf558c8e4ac4976e573f8d6571a36da58699b0ce06bdcb46ba3159419aa499db3573e2eae24926a34736a5",
+"s": 415,
+"u": "faily/58df7df69f0c/b_boss.json"
 },
 "patchouli_books/diary/en_us/entries/beast/b_brute.json": {
-"h": "cf291ac5ee643b63a46dbe9d89b67a284244da64fd53751507ffa4c87f7e50c4ab3abd26b8893c1cb52db072dade249d6c5e8191aa7af26b5ebd80bd5d520d5f",
-"s": 490
+"h": "5dd11c094fda8fc6db5092d457ade40219826ad29a58294475836b29f547e0f6248737a34231b53c47a9f6e71c93c23c0014782390928ec117f5b584994a11af",
+"s": 300,
+"u": "faily/5dd11c094fda/b_brute.json"
 },
 "patchouli_books/diary/en_us/entries/beast/b_runner.json": {
-"h": "590c125769ff9b6f89088f8d4d62a91b2fb9642674177cc507f6cfdafa644b2e3c538fd6a0d723d8ec6f7bb46dbf02c16632c8242b9649074829173835b6bbbc",
-"s": 423
+"h": "039b9380bb382bd96782b8303af7633b402c282a1f0b084dac2dd3efaec8178dd0b9a885b1abd058038e8ed5a8b2b4cb58e2e8d5318410a08bca29359f20a3a5",
+"s": 280,
+"u": "faily/039b9380bb38/b_runner.json"
 },
 "patchouli_books/diary/en_us/entries/beast/b_scream.json": {
-"h": "7ed4645a96f7fa425cadd44bfec76055a907d1fe27c037555bfcbf21b39571c5c8b58f96fc79a521044214484d674708ada1c9d0e6e3a8baffe87caa1050b67d",
-"s": 398
+"h": "d97d709a061c558ec28a80aa13ef04a4e39f7469bc886418c481ebc0698db0e9974441313240e15691644322874f5ac21231990dcb93c896858347302a003e9d",
+"s": 308,
+"u": "faily/d97d709a061c/b_scream.json"
 },
 "patchouli_books/diary/en_us/entries/beast/b_shade.json": {
-"h": "2e775d545ffe4e506c24a6f085dadfc31255bc33f8073a2f65fd974beb0d7536b1df79ce9b9814957a56c63ea236319af1e5e7f6b2ed91a6f13ad71b6893e9d9",
-"s": 491
+"h": "818b36e1bc088193f5b3f2aedeba586933e919bd33398d8e92b3f989e5b6782d800f5b2e3253c7090ae432e46e06f5b9233ff94b76f80cea047a6ad4872ae2cf",
+"s": 307,
+"u": "faily/818b36e1bc08/b_shade.json"
 },
 "patchouli_books/diary/en_us/entries/beast/b_spitter.json": {
-"h": "69035d238ed657d16a6e33718e6de97fc719a5b431f314c336751027c271474aef84596c06dfca3debf2577f3d5735a8f9c210619f11b4dad21cfa30605cb719",
-"s": 524
+"h": "54e41959da03b007be3a23b1788786b26d2b5631f93a5b1f686ade927ddaf52926b944ef096c2e9bd57f7b1e0fd85c528a9b22e2170bfbae1d657bdeab6064db",
+"s": 287,
+"u": "faily/54e41959da03/b_spitter.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_air.json": {
-"h": "ebca285c3b3b11fde4964871d5ccfcae44985908363c7d6a51c1631d84c6dd91fcf2b2b928772aa946161f33d6537577c2ca9bfef3ed2b51a70b57955cbac97d",
-"s": 683
+"h": "574f285e1ffca361dc6377378a2a2e8c52ea2e59013cc1fff6ed6f71734ac03d580dca52f349fba16bb14daf4036b06fd4a2cbe1f0f31c809125ae86c4e85620",
+"s": 441,
+"u": "faily/574f285e1ffc/ct_air.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_bridge.json": {
-"h": "0e0a62cbdebb0d90265c6d50f9eac63a81ed45b1386be0b81305a1b907bd411c2ec68703af829a68ce44e0a30b57486595fd2462e9306c50070f4e499ca8b5d1",
-"s": 715
+"h": "430e01f30070b29e8aac3726df0aa4774b5d6776bc34fb852c933ad93484c7de4ee7c38ed3186da66ebcf59f32f96ae1f03233e0c30e5509718a664db122c512",
+"s": 423,
+"u": "faily/430e01f30070/ct_bridge.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_cerk.json": {
-"h": "a94515ae671f68780d1ee0f8dc0f0803590adf86657d4a9191a35f780500d2fbfa1a5c48180450930741413320ad680b77a960494ae9070c449954ca971dd400",
-"s": 709
+"h": "e78c905c363fb1d4565d5fe635a3e4da89d7e7dbd4f222e62ca03887cd1940ae7cc92c10ca71940dc25c95c98202d0bdc2a4b7072c342a9e5e366bb8504c4ad5",
+"s": 449,
+"u": "faily/e78c905c363f/ct_cerk.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_dk.json": {
-"h": "84d56f0db55848c3b65a1e3a4a3aa16287711547346d09a962781d355a0872177da94460fb8b1a8eb8d40621e067e807948f450d3887d6ee28a0d69231810ce7",
-"s": 609
+"h": "2ac658420e37bb63a1af3ace4e250350d938a0b2f92952161f58a5332fc2832e20dc07a50d59abb97a0ade4ab807555d7ec4f63d00be42e7db5b7b4b2483ee57",
+"s": 430,
+"u": "faily/2ac658420e37/ct_dk.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_dom.json": {
-"h": "68bff9e8355888d0afd509bb24918f4106d927c3d0ff1437444a2e8fe84fd1b9a5c0cb26795d984edfeb4dce70f74a1c8c4c12101b9ed096bbfb8c8342192add",
-"s": 780
+"h": "fdacb1d517ec274c5351aa587d60f4b42691a208d8a0d236c5bc28d65cad17bca1b9532f6d3b7692439966d86c4368d1d421a137d0c2f3bc02d761b14f1206b6",
+"s": 434,
+"u": "faily/fdacb1d517ec/ct_dom.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_gorot.json": {
-"h": "e716ccf4b0d210507563a35f05b57909489e9c34146fc46e75624e98180743cd2bec02870f8952357bcad078eeb8aa7bcad1939a264c221d9efde05d344591e4",
-"s": 689
+"h": "a780bd2c01e202cf0911df899182c7f4607b0d094af4e810c1a6cd09671f1007893e45f8064410e9d734977b7077126bb27cb254ca3f0c3c993d48bd3b3a4512",
+"s": 435,
+"u": "faily/a780bd2c01e2/ct_gorot.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_hosp.json": {
-"h": "e8ebd48918aa3fb78f5c7ccc56b1bfdc94668cc803a840f433d33dde390828621b5bf0f7070a2aad6aec97fec673376a5cd6078daa17fc093ae12d72682c23f7",
-"s": 824
+"h": "3a4c7587479614b35615619e7749aa006debe3f08d512bffa2a6d97dde7ac536127c412acec07a898911142e847688efa12030014544ab8d5749987536de3d08",
+"s": 499,
+"u": "faily/3a4c75874796/ct_hosp.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_kpp.json": {
-"h": "ac794085d8a401ebc19488a0b660c29283696765999878c2928ae1c8c1f12b8865795383a5297617796f34145f989e8e0976d8bab6db1ac35df0b58dfb9ab9a7",
-"s": 654
+"h": "3c2e6f5af14283da442f466801d832ebf54a35e78ed7d56b33cfa03be693da6531f9d913a3c35475545a1a89d7be1a06cde446523592b1caba8de509759c3157",
+"s": 447,
+"u": "faily/3c2e6f5af142/ct_kpp.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_lager.json": {
-"h": "e23f7106ab1ab342bf0e8bcfffb68775a3af2dc31c4a17e63282d0344f6ed0bfb075549f252d4e46098b2d86fa75ebe959256f29d900853234ecdf786e648f56",
-"s": 637
+"h": "62dcc1da68be30f16a83d7ec4b36cfa9fb5d7efde4951909a366ebcd755a3c78a27a8ab097905866356c534b88ccc59c32da835666b2b4ebaf60a5f87751574d",
+"s": 441,
+"u": "faily/62dcc1da68be/ct_lager.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_pila.json": {
-"h": "1735962352be8280a946c44b251e22ab88c1f91931a071eca29878bb8cbf63e428565128aecbcef9320a66a72e92f679869424eb67aee0e6900c10c922e698b8",
-"s": 656
+"h": "ba71ed29add2a216107f986689164554c0e5907b871e341df9b209c8f2c2c7870ad31c19b99c5fa498c057fad33cf65ac3a826e653b27645cd4bf66fbf96a693",
+"s": 431,
+"u": "faily/ba71ed29add2/ct_pila.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_school.json": {
-"h": "feb7cc330f0ea0d3564a6d0ab066daff78a15fd0467da2f5f98b3deb482ae2de024482163faafc0497fdc1f3eeeba27b026128c6b1c9c652112c9613b9e0cec9",
-"s": 704
+"h": "0ed64335f8cb6a2285e1ed45815c47245ae91e03568b418ce97f5ff1c8467a94946270e6948439d6cfe81b340cbadfb7a7a83a7577024625ca884e177043cdd0",
+"s": 449,
+"u": "faily/0ed64335f8cb/ct_school.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_shahta.json": {
-"h": "deba5a3060a6bb4115d6efd35a6cc5d29965c6b47a4711342748ead36f182bf452b1328235d1d2d1feeae83676ab010781829d935987ffb79c8d569394c3abc1",
-"s": 751
+"h": "c76cc8549c6a53b40ba5c58d5bf7ad28844556c63e80cb77c5b204f10402709675a3b2bcb4685ce485e0159d85709a25f3e5f10e85a56a9387d19bf38543c45c",
+"s": 455,
+"u": "faily/c76cc8549c6a/ct_shahta.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_stan.json": {
-"h": "57691ae23d634dddaeadd23086ffdbf97a9dd6c3c37e530ec076458caef621e7dc8f6dac30206f8758a365bb6245b8c5fd9000c6ec65c289c9a80369bbf1b937",
-"s": 709
+"h": "9b295f32d0fede179dfd911f8e6bd038223b92bb8a67c7dbe69d8ac0ff18a38d7f8edf5b4408735ff823f4b60686abf53329f07bc7eb3f6215f8d220da7f356d",
+"s": 458,
+"u": "faily/9b295f32d0fe/ct_stan.json"
 },
 "patchouli_books/diary/en_us/entries/cities/ct_vyshka.json": {
-"h": "3df2c0043550e3a607c0a4f9096fb58d9c56de5e1edc2b12fe10f4f7d3def283652c7b463f2b83bb598479a614fb71fc705772c39780d358f9f53fac0cd7dc20",
-"s": 736
+"h": "7e6008ee7a6df1bb49c33e0fe3194ccc9fb6285fd68ee20a49b967817d979d8a3faec7bfd20cf9b4dc47938f64e026faed68fee72d587a5120d81bc898934843",
+"s": 437,
+"u": "faily/7e6008ee7a6d/ct_vyshka.json"
 },
 "patchouli_books/diary/en_us/entries/days/d01.json": {
-"h": "6c29567bf7d3d444a9d095604264fae5694c2fcb69aa6ad37c6fdd926a5bec3cf6f07df2947b9af3779a2c2a097f0da0647fc1f955112e9fbf20a63adb9f69ba",
-"s": 789
+"h": "df962d09e9945d8a65e080cdfd75c64c865772b660e9b986cf909abfa51460529e04b86eab8ec50f43c32ce12e22b2ca77849f1a492d0d8ebade384c7f8679a3",
+"s": 281,
+"u": "faily/df962d09e994/d01.json"
 },
 "patchouli_books/diary/en_us/entries/days/d02.json": {
-"h": "75a7b60020d951df30a72e7fe43058f7932c6559c60cc1b645d3ca9aeebc496637d590b61037db457e44d072d9efc7b7086040a6470bb6071ae5d71085b212f8",
-"s": 753
+"h": "7f1bddc1db74ee6d0047eba3ef6dd9195e8431e4065cb01976443864ead8ff3a364e6cfbb930a4086fa98471e41b7adfb349602c74ab189206c382eeadf9d42c",
+"s": 247,
+"u": "faily/7f1bddc1db74/d02.json"
 },
 "patchouli_books/diary/en_us/entries/days/d03.json": {
-"h": "1547dd25fdbbe8840e3162f83c326930f2bc96c910d6c6ee4b3756bd6818544ab5485bc11c4db08204ae51821f00602e1fb288aa26a92e6b425bd44ea2faae40",
-"s": 732
+"h": "0eb777b53b2fecd7856c1383b5c2ec450de84c5df4046af1accef17a0828f89a385dc959825c1757ea2582e5651305211d082475f71b8823b9c7c6c69a96afea",
+"s": 248,
+"u": "faily/0eb777b53b2f/d03.json"
 },
 "patchouli_books/diary/en_us/entries/days/d04.json": {
-"h": "57ec8f4b425fbb21c3d728c2a2a9f2e096a602a710a082418f2c3fce6e685bdbb36ae40c2b1a49999f0d872af72865d2ef39e40fed2d2a1f38ee2f6819ee5890",
-"s": 754
+"h": "5ec4ad075ded1fd2557e1b8d527873c599ad262fe3c13c4bc6c7a063a555c906a5498ace138521dcc06c2068e3b4230d02fbe0177d11d099b70e98e533dbdb3f",
+"s": 266,
+"u": "faily/5ec4ad075ded/d04.json"
 },
 "patchouli_books/diary/en_us/entries/days/d05.json": {
-"h": "5d279b1d98a90a7c4be2cb01b766a294fc694ed16f7c2f9165e1c591adf725910ec28d800ca1e477e185dc3e5bf4265be30538be0da9d35e1d10475d4d65e99f",
-"s": 657
+"h": "bedb31cb4d9452bd2173fab404c6c1d262b9b5994252bf46878e9e6d5d5fafa33b6acee9373b47fa6ffd529c6ac4c4e85a98e436671c7509fe3c5f88faceb6c7",
+"s": 270,
+"u": "faily/bedb31cb4d94/d05.json"
 },
 "patchouli_books/diary/en_us/entries/days/d06.json": {
-"h": "838596b8aa407c938b1b696d988bb90c4e280ef153a0b0a2eff3b08a93184c78621173a64237beea6282aa3aeb940752e3539602b5d547fc404b6f8fcd2f037f",
-"s": 803
+"h": "ee5d46788d2d1d6e8dcafd5ef137e65f425a62a8da6c40cfa2af0a77608f8a334a71eb9b2b40cd230c2d15d602a045965d03a0464ac6aac3c75d9194a3030129",
+"s": 275,
+"u": "faily/ee5d46788d2d/d06.json"
 },
 "patchouli_books/diary/en_us/entries/days/d07.json": {
-"h": "b3ba35c0dbb4f50027b04d8ea42f1847bd7a8eecf4f8c2e31d98cc1bc26e2a21b9f083e935132e2d0cc3faa883c7d18dffa12481acacae1043deb29bc82d7950",
-"s": 894
+"h": "f46b8ff76b1d75dfa9a1d03d8c0f93c7e6d29a677a54b35459dc1add4313558906c1df75766a213a98eb0ebff90d6b7faf45261fe11fe50f42b486e5470905dc",
+"s": 258,
+"u": "faily/f46b8ff76b1d/d07.json"
 },
 "patchouli_books/diary/en_us/entries/days/d08.json": {
-"h": "cc663fd470cce077797bce9284d90808ae0b3d88a0b8b98fbb397b694b31551e849ba38883f41e2ab5c7a460a60cd4356ec772afc07affc47f3419a9b9cdc5db",
-"s": 764
+"h": "44dec0c4a1cfc2f7c42c5a25cd8845f2d39a18ffc39cb56b56c1b586f2c34ee44f93b9b2d13c122291fc54bf87783fe30eca7a8d19846bcb0f98f0d4432af273",
+"s": 247,
+"u": "faily/44dec0c4a1cf/d08.json"
 },
 "patchouli_books/diary/en_us/entries/days/d09.json": {
-"h": "51bc7fc85324fc99cb995453bee8287b0f2b5e1414b6a9cb8675be05fb58c576b0b766d854bb1cbfe1c6167941f7dec95b16392767d01c45e18f3607aade03da",
-"s": 683
+"h": "32a71c196f1da71a1ad8aca2062902dd224d87123d27245b4e0770d02224478612d246add352ca05143ac4739e54f9e85fbd23511cd8c1b41712d243534dcaf6",
+"s": 268,
+"u": "faily/32a71c196f1d/d09.json"
 },
 "patchouli_books/diary/en_us/entries/days/d10.json": {
-"h": "b780f0d365c512718818494fd1ae2191118ec49bf46a3e8ee46cdba5e3a9150d1259d8e7b72f789308ab5df67d8ecef265b214506593a7e718c83240f6bb5312",
-"s": 782
+"h": "ac5d4123fb1ed1beebaaa6a8949e137ca9d827bb92b36b7cc801acc68c77a005ae52ce02f1492d98e08b340a73fa3c8dfc7a2474ea24036b9c894b4b4d760c71",
+"s": 339,
+"u": "faily/ac5d4123fb1e/d10.json"
 },
 "patchouli_books/diary/en_us/entries/days/d11.json": {
-"h": "e941a3f6ada4c6e658bf918bc1b0bb337e3bd10583ad62153877220610cbc9a699deeed06f7a267b3f1294efc00f573d11479deaa0a68e05ddbde6cbd0cfa40f",
-"s": 724
+"h": "468d5ba6698438347d52fb59bbf0c3fc6b15cecb0ea19ec1df91d5d12f2ec1e03fa7499faafdb55b5fe0f6117d008378b067b985b88ec9a271e14573db830e7f",
+"s": 266,
+"u": "faily/468d5ba66984/d11.json"
 },
 "patchouli_books/diary/en_us/entries/days/d12.json": {
-"h": "12d70f2be33e8782c5b36d9aba52c6b503acacfbe6bc0e123e82ea0ff8f755fad0c4201804728df97780abfdaf5da8a37d81482bf6f05d3da46523dec336553c",
-"s": 786
+"h": "92ab1a4446e329e56f207b96a4394ef45986f410b063e85a9bb52402de8d0bd8d2e3b5e000fcce9b7c152cb60ac15ef1654593e0d98abb4b3a49ca6a4cb30795",
+"s": 263,
+"u": "faily/92ab1a4446e3/d12.json"
 },
 "patchouli_books/diary/en_us/entries/days/d13.json": {
-"h": "cc898addee0d3484c6d57b622c2359d0f32328d531d572789407809389a51619a1f2dbae8102b2e9414080089837cef6161646decf17057122225de825b3b462",
-"s": 689
+"h": "9f199483688083ba9ad240774a23b86b47a3c9554ef2917b1f2eb65e8c1ac8a7eb410192716e86c585561fe737924880fc23d35a231711e6a1d18b1299edce64",
+"s": 270,
+"u": "faily/9f1994836880/d13.json"
 },
 "patchouli_books/diary/en_us/entries/days/d14.json": {
-"h": "df7c9ba199909ab19efe530d4b4d61e0473509490919ddcbd5a6f2c9b8deeb62a4e6c317bb2c551605f1bc929d1dbe11c6975b0a5b929a2f50e9e8be45ff07fa",
-"s": 772
+"h": "e42ca958dc5ab2057540d1d6645c8add592f19baaa512d2e39d9f7cfa93bf29ac99e19ea71ef1f4e7e932559fc80bf4d1e3cce25bfda52bb7ac99bf52fb38c5d",
+"s": 255,
+"u": "faily/e42ca958dc5a/d14.json"
 },
 "patchouli_books/diary/en_us/entries/days/d15.json": {
-"h": "d4b3e8e014a10a4e5933be7c153c895cd61a6811f56fdb67cdeccd0fd74049adf4941853712e59e826ea057f881f051fd9d5976ca1182c4f0d7a90ca95a2a9e1",
-"s": 752
+"h": "baf04047934276c1572a5c19011a8a021c88feca041c736438435b504073fb67da98cb0d30cbd1dfddf85df6ff55cf043ee826015d9c9c64bc73accc7eb4a941",
+"s": 296,
+"u": "faily/baf040479342/d15.json"
 },
 "patchouli_books/diary/en_us/entries/days/d16.json": {
-"h": "047a1b0508e9d835287fe641541b8399764ecefca3b4b0433e491bbe0e563562bfecb7022e8c544a31e2e6b9ff04818a71b8ae8eab1e9166492e07b8c765e014",
-"s": 761
+"h": "75604d7512e4015483968b0bb435586244383b756a4632380dfa29a82861ee093b7210917cf2d8b40b707dd7ebfd935762fea676bce4dc4d19623be96fcfeb07",
+"s": 261,
+"u": "faily/75604d7512e4/d16.json"
 },
 "patchouli_books/diary/en_us/entries/days/d17.json": {
-"h": "0515ec60c75ae6697df7e364a80895c0a3cefb1c79092019d9bbf7671977e5c36b4e5fff2baa0c2b0d9f8ee5d0ca75a2f42dc8db485348902425609096eb4901",
-"s": 725
+"h": "32a4bba8d83683c5fd26445ce17a1fc9ef5ceb59caa86b02bccf698a23566d68f404d48c1694383e9ff0914c30bd76c1accbbd09ff80c925ef14f8d5fe8f9ac3",
+"s": 243,
+"u": "faily/32a4bba8d836/d17.json"
 },
 "patchouli_books/diary/en_us/entries/days/d18.json": {
-"h": "94e9ae0af25892425fbd8fffb09ec07cce09788489de4d5153d7273ed821977fc748217fa60ffbff19b3393f928475aa11d3ab8b520b96e80a72ed557a680b20",
-"s": 774
+"h": "702b3707995654569f63cb6eb21231d5435874241e23c60a5a0a8925ca398ed7c319fac372e460e6310217d04870322374de1853ac2b3ed0af798d385d9f1988",
+"s": 303,
+"u": "faily/702b37079956/d18.json"
 },
 "patchouli_books/diary/en_us/entries/days/d19.json": {
-"h": "414bbb3aadba080b698d9b3e5337e6495ceee79706295627c1ef61abd1a61ace3b81505b8299f0b030377ce3637d65b010cabb6c4435838b11ba7eb089b1e3b1",
-"s": 812
+"h": "bbd0f17032f56b271cac0590ab79a13db11a14d3b38066bbf19359297d5744e0c38607b8b2d2d24f4e9c9174663e015b357f12b1046ae29728bd03755b39ab90",
+"s": 265,
+"u": "faily/bbd0f17032f5/d19.json"
 },
 "patchouli_books/diary/en_us/entries/days/d20.json": {
-"h": "0b28bd4be91f1338265cac1884b3114453504305d7cf740e8512765b4a2499cff0189e36bce7ecb17c6a60804fc02137c3fcb1bff1704ca2cace827c9a513c7b",
-"s": 770
+"h": "c8a9b7829589361f9a895e8a39c6aa88491be6a326a1e1cae9aeb97af126d1aecd3c02824603c456cbea9b0b72df17f58bc9e34a506843d4f392e24c8aafb25e",
+"s": 270,
+"u": "faily/c8a9b7829589/d20.json"
 },
 "patchouli_books/diary/en_us/entries/days/d21.json": {
-"h": "573fb56ba756f72b0b985e12a67f1c1f0702c20ae67ab11946cd0aa2594d1ac328bb98c3bfd06bb487f381b6e2c490b13f0a3b9a365b2247b6fa227b0fd81c59",
-"s": 752
+"h": "32bd434eecab915e13504dae0f9ac843c4cbef1ffc100ea995bab4ba5696c466330167cc6e544e71191e5d5da21d0671d1afbb58939cbc9e0897d38235e5b093",
+"s": 274,
+"u": "faily/32bd434eecab/d21.json"
 },
 "patchouli_books/diary/en_us/entries/days/d22.json": {
-"h": "7c0759156b367313c133514137294a40abe598db4c582f05b30f837282694b2b66098cce9265ff3206523b037159ff83313e102bae6c24f47e2970f6d3d956cb",
-"s": 713
+"h": "76b576733e31113681ca424f1f2e72e0170256a5430ed2cf582e99be35085ff86422e78ca727e19bdcb41c4f4b1387f1eeeb4138e13e5f24170cd3b8a4bdc187",
+"s": 261,
+"u": "faily/76b576733e31/d22.json"
 },
 "patchouli_books/diary/en_us/entries/days/d23.json": {
-"h": "10376d336686af7ea4c8d8e3e87435c9fd6359bc2e137092631b245eb862853202efc184b2eae108feebfdfefb82e7bdc82353efc90e38bce2916b00024d994a",
-"s": 735
+"h": "8167b6abfa7fa799b2a130945f252e8e16c8fca08dca0f6a8f2ac7919dd772b90cf45249dc1cefa333140e7469de9f4ac2fb83a64723830e0a0bb75a8bba4c67",
+"s": 268,
+"u": "faily/8167b6abfa7f/d23.json"
 },
 "patchouli_books/diary/en_us/entries/days/d24.json": {
-"h": "91953b91d173ac455489dadbe714303e4fd97b17dd29d20d681e09a5f562d6b425ae6cc619c8f3392cea0cfc28b56a78c31c0017a950a53ec210a38aea8bcf06",
-"s": 727
+"h": "c19cf96bf39dd8a64544651261947b9900f4aa5f97a9f7b28ed11bda416b61d260fbbb26195fb395e24c14d02302afbc3b069b9089d25106188df3278d09bc18",
+"s": 283,
+"u": "faily/c19cf96bf39d/d24.json"
 },
 "patchouli_books/diary/en_us/entries/days/d25.json": {
-"h": "71d8769a8dd53e0213f2bdfe98e6a283ece92e75245909be2aa3404f26ca0876f23b23111e672f42380afb3c4051abe5833784fdd9d58039a72d503d43c97b68",
-"s": 784
+"h": "659987273e1729f9bb715ee86e4f5141234096d7a7059f9f9c7f77d6ca3348b8dd03c8b0906dd81a81b7533af97c324a9140c623e66bccb791faf20449215496",
+"s": 272,
+"u": "faily/659987273e17/d25.json"
 },
 "patchouli_books/diary/en_us/entries/days/d26.json": {
-"h": "edcb7a6f4f16a22df11c83debbd2f600b340a3ee01986b11d2ac4929f81756966111c253a2ff22690498dc1935f3ea22924bfbd93b84e536498d9058ff7b09bc",
-"s": 815
+"h": "d3a77621a70802c8fab474b33d7f90a984ae367a1a30a23e7192eae0bbe0e5012dd15839d208f02ddccf430863327e35b6f1d6f5cd0f6a92486607fefa1c6626",
+"s": 257,
+"u": "faily/d3a77621a708/d26.json"
 },
 "patchouli_books/diary/en_us/entries/days/d27.json": {
-"h": "de4d73179e09c03d7ffd40adcaf0918d4aed46a0251ff5eb5c5806633f8b44f35819540331cfbdb932926ad07e0d62b757223c2392d2808ec17199f40b6d46b3",
-"s": 740
+"h": "c360106035667b3bb814c25e0913a0a24d78e868eaa3b417d7d85a0bf5553e90d26f9105d779aa9fdee48c27a1b1b4bd6ef2873ca1305f9a1481c5397b2d4db6",
+"s": 293,
+"u": "faily/c36010603566/d27.json"
 },
 "patchouli_books/diary/en_us/entries/days/d28.json": {
-"h": "2c8e5cdf6a371a1c1c5ebb56ebbecee0c5e4e1f61d0062cc724ad84dadc54aca8278c7a1ecedfd01e3efb650449498603a0af0f9f42577fa352a9c90eb9babed",
-"s": 748
+"h": "45757be80e0fb4e7dc0759034933b309b8750db2a90b8b2736e59b4c06b31caa29c1ae2acc159dc7242326693ea5ef488417c34ccd6500cc6a7a8c17bd79ba0a",
+"s": 282,
+"u": "faily/45757be80e0f/d28.json"
 },
 "patchouli_books/diary/en_us/entries/days/d29.json": {
-"h": "0510a9782af42c7703c98ce32fe0aa34f156ce3e321b81d5708293272444f0640cecc5409150a021f8d1305d898e70af9dbdc6c4d693dd0f817f53d50de21d6f",
-"s": 535
+"h": "97b43bfa933d58d9b3e3dc02de4ae42036b6bb965c13d0bcc650c595d89b9fe05d0add863196a8634a93feb2905712d834cd06e1631c8b0321d20e0d8274fe5b",
+"s": 306,
+"u": "faily/97b43bfa933d/d29.json"
 },
 "patchouli_books/diary/en_us/entries/days/d30.json": {
-"h": "3af192b2a47e8bc51e42ba0767b3c3aa71ad128de7cea90e64aaa61e3782158a03cb36ed37772a1229cf6f0b87645445a439257ea2596c1aa3a3d99c3c6a0431",
-"s": 942
+"h": "d8f88f6312e0b618af398eb0050f631f47076ffd88b37e08150595bd01abf1f35c10cdd72f143b63affba0f221341dab38e13cec2822c567c7e841f3280ff911",
+"s": 301,
+"u": "faily/d8f88f6312e0/d30.json"
 },
 "patchouli_books/diary/en_us/entries/force/a1.json": {
-"h": "f399fc67c7cd61437e2005605156f5ad355b6aab63019b444036bdab4bd3af7099c4fe45d517c7463f26c5aa73f964763764a5e831acb82fc98fa55a7cfa0f86",
-"s": 498
+"h": "ab0b380831d5dfab02075b70738eb156010376111de5a139cafd236050209564ea55384196dfb9056c3d7541f96beb042143521cef3032b7f31e6d4caf279107",
+"s": 373,
+"u": "faily/ab0b380831d5/a1.json"
 },
 "patchouli_books/diary/en_us/entries/force/a2.json": {
-"h": "d59225807ceee2f140c33701a6627051f48bb4f975283dc9bce0bfda89d578002245900017530304b2dd82d8f75166fc3d959b52e8e5cb7c67e62f8193fbe505",
-"s": 547
+"h": "1fe28a2ee86dc0514f0274f5685ff0f1666f366902dbc636cc3c0745aecf17a373e2aa5a3cf5508f6762a65f6cfedd698748a0a5b2ca15b2b5f06fe644d4d034",
+"s": 379,
+"u": "faily/1fe28a2ee86d/a2.json"
 },
 "patchouli_books/diary/en_us/entries/force/a3.json": {
-"h": "5b53fa7ac4f87ee0b3e84f2b9ee565120c882ced5032e988b1d5d8577b548630331e0053e0ab5544345fd8270a6cf21561ff15428270942362398f4c9cc3e890",
-"s": 565
+"h": "b335f107a0ee468ad417152f723f0b9fbc6bd5f8555699d081bf77ebe1b38ec0ac71df20b565937efd56a02ef61e0e80b826bf2e57b6ad53754826e14bf8e2e5",
+"s": 340,
+"u": "faily/b335f107a0ee/a3.json"
 },
 "patchouli_books/diary/en_us/entries/force/a4.json": {
-"h": "92f82708e34445defa2c7b7e2e7f075b0f59e53aff3271ff21943d639ea8ae25f7b47e6c432712ec3f40b75098dcc63e38261154d22db572e21f31d39c761c6a",
-"s": 554
+"h": "04b931e1ef05ad4f8d17b3b47da3b0d380c97f8fdff3a3cd2bdae31419fb48d65ac958832e09b652f3bad71a53df93a3bf083b5bd4689b80dc78d33dd13f02f9",
+"s": 342,
+"u": "faily/04b931e1ef05/a4.json"
 },
 "patchouli_books/diary/en_us/entries/force/a5.json": {
-"h": "f48a7e0d5d7aed1fec07ac64bbc102cc3c7e3a35d8651b55e7feeec9b1b4c986f611ba4468f8e52722a309a1369da07a1f846639ad2a715cd48129462c75e2bc",
-"s": 597
+"h": "53b748ae0265f714d66ae6976216e01ad711260d4154877a232a0ab76cf856cfcbb4521f8be7d3e17b562d9cb5f4dd7af6285f457df2857d90a72e89b4fd1255",
+"s": 364,
+"u": "faily/53b748ae0265/a5.json"
 },
 "patchouli_books/diary/en_us/entries/force/a6.json": {
-"h": "9b7e9ebaddd290650e25711ec09c7920a256c8e24a959e9dd1a4733f7d57cea946f59995e45e1930703eac62ae2f19e187d26328ad1fc91dfc104d11e8fee797",
-"s": 734
+"h": "a56ad2fbe06eac92b76bbb5a036bc966dc24f11e2d74280a21062cd6955f8915f03079362a1eb2d580096815e0de9d681ba099b73169c936d7a77424ca02df83",
+"s": 365,
+"u": "faily/a56ad2fbe06e/a6.json"
 },
 "patchouli_books/diary/en_us/entries/force/a7.json": {
-"h": "304e5f247bd62d4c4674c2fc183f487aff7302616f441e4d2c3a7ebb50ad1a4bdb0e795c8ebed3d5dc0dd17b873f4fc9b3cbd6f0c44996fdf081168dbf9aa841",
-"s": 656
+"h": "c6b129560fdf373a9f12f602bbffd89c073be42299e5e0f5cd1a50b136e1f6db3ea2d31f5f7fd2538824ce1f22c69b2f6d0a817905355d9059fc29d0b8b04883",
+"s": 393,
+"u": "faily/c6b129560fdf/a7.json"
 },
 "patchouli_books/diary/en_us/entries/force/kpp.json": {
-"h": "92eb5e413664f52a4c7ada6298c1f1c10378f33b8246374781752c20e65aa974e2ea6514fe491482dc3efcf8e8503b4516e818fc20068b17a98091385254e407",
-"s": 727
+"h": "e50c07e06c7eb084b1ddba5860be7f876892c91eb1e1c5c82b0988ace22ec8626949f2e28295709c937b159b49c6c1c3367ba2763dd3b58880068e87d8d63956",
+"s": 376,
+"u": "faily/e50c07e06c7e/kpp.json"
 },
 "patchouli_books/diary/en_us/entries/force/p1.json": {
-"h": "5e153d97a394a53f9b6b1bdb08ea79fc0ba7e652bbe68f92987d9067ba7ad61815c4a708045162fdf3a0ae08bb55231b8d26d36be6e7366b9969fd75ba82fccd",
-"s": 485
+"h": "1a0e741e674d18414a6b032d834eca590650f29e55481356674255ba8afea5a7b870147b0b602824c1a2c3afd525bbc1b62e69acb1600f47b29b324bce2b690f",
+"s": 339,
+"u": "faily/1a0e741e674d/p1.json"
 },
 "patchouli_books/diary/en_us/entries/force/p2.json": {
-"h": "1a4861bafecbd9b48262b3bec77054b9c334dced411e8768d6cc6dcdab92bb5c399b7824393ba58b8064195d880fe3f7cae73d802401f7fcac41b5c89f9c1bcc",
-"s": 561
+"h": "65f7113378f7522fd9503dccb244b008987e9b9bd4a1d3ce7b4582994b8cb1a976a6e2acef13cb288efe6d7fdccfe961bff641d5da3784a274726e2b9bce880f",
+"s": 360,
+"u": "faily/65f7113378f7/p2.json"
 },
 "patchouli_books/diary/en_us/entries/force/p3.json": {
-"h": "42627d428a16e0a00ecfa54b93523ad6561d28cc48850c163ab136e83ab7a9a5b735921eabe483f05a6f9e8a711fe563acf220f7e0f9608ea18cac53380229da",
-"s": 497
+"h": "a4ce96c45aba6507f28deb0fcd17d78b90ed6aa86bfb1d9acaa871fe6cbcb376635e988e9e6f5a27628e5f6c2d70551252af390b59b3cddbfc6d7f78aa980f74",
+"s": 352,
+"u": "faily/a4ce96c45aba/p3.json"
 },
 "patchouli_books/diary/en_us/entries/force/p4.json": {
-"h": "acb7108c186e1f48bc0b3c8af6d2834d13eb7672ee8a1b24fe6a74466dec77297a930baaa8979f959e50a3e9f6b676d63212337654bd3adeed1a04e4ff38c347",
-"s": 536
+"h": "a2e51b151b1a3c1864cb032f29fe411804f153080d1bc31e66a0a447cf20a74b95caf579df2d72f29f9a25ba4bc0faad8c479c58dca272dd9c3b2e6dc67d7485",
+"s": 365,
+"u": "faily/a2e51b151b1a/p4.json"
 },
 "patchouli_books/diary/en_us/entries/guide/g_drop.json": {
-"h": "4ed416c2599c8f85fcded57698ef03f4d6f1916a0986452f62a09bf4e1bec01b5b1bb4b0996d87582a0e36c4709545f4c8a6f7a4f5f6619f35037ae420954918",
-"s": 904
+"h": "0b970dc5faf05dd53fe4657c5c3588a93b32f7f68ccc9b961ecbcbf74483d97632e8bf178d863eb02ac9f217fc43eb7a6ac02b28be0b9449dfcbe6ccf556f4b1",
+"s": 512,
+"u": "faily/0b970dc5faf0/g_drop.json"
 },
 "patchouli_books/diary/en_us/entries/guide/g_first.json": {
-"h": "23129a13de62702c2928a10ed4e9b1913302370582dd4e93a1ddf962c4a0f1b4298909f04f76e8989954110ba59e090cda8adc9ce89884647d2ce37d2e04e0ec",
-"s": 905
+"h": "0bbc63a16188cb540dfeb6c42d51d78d50139a89b45f26ab04a6c336b3b11aa46faa835ea70aa2c43c1ff3182540efef58ea24f76f0eb98ea67593e1bdd0335b",
+"s": 649,
+"u": "faily/0bbc63a16188/g_first.json"
 },
 "patchouli_books/diary/en_us/entries/guide/g_horde.json": {
-"h": "ed17ae7cee42065bd7dc12cc7dd96ffa63fa98a58057f4b4f3a6c1a0392f36bde388e2d888c6c345c8c186dcef47beca5da6e0bf4ee8aef9fffce59d9a58cf19",
-"s": 596
+"h": "4007d43e207a39aec740b47f604441b54b3dec8d68100f17ce86013c04dbdd5fe655982b91654421d8b2085f554ecdd9200a3cf5dd101c24011b8ee0d930878a",
+"s": 442,
+"u": "faily/4007d43e207a/g_horde.json"
 },
 "patchouli_books/diary/en_us/entries/guide/g_house.json": {
-"h": "b3c3d815cc76a0ad33117cd9669591fea9497df7ffdc562f5ba0c05c9d67fcb5ab175fd75612480817c389fd7432b35569b39794d48e43bb5130892150b3533d",
-"s": 987
+"h": "f7160b5a73144c015438e8a155b78e0db59c770488df36c28a8e702e1ab8bea55b0f1bd917a520abdc50326b748dff8be1df592b228eed26ba2a4f231de049d8",
+"s": 520,
+"u": "faily/f7160b5a7314/g_house.json"
 },
 "patchouli_books/diary/en_us/entries/guide/g_inf.json": {
-"h": "b7d313c09559dd3a88764aa51c8f3c5bbb6569dfb889f4f3fdedbf0149d8b59f81333e9cb7f50b59df55ad2a6cb5356670944cea0fcebc0e09a43a4f86271471",
-"s": 782
+"h": "8f1adeba22ebe0f112e7d62df7e0180be8cfd80cda161690ff889baba1b00755cee6ec5462b0ff38d3330b6b78602a3ed6a9cb3efe1d9aa6c920eb9077479258",
+"s": 504,
+"u": "faily/8f1adeba22eb/g_inf.json"
 },
 "patchouli_books/diary/en_us/entries/guide/g_loot.json": {
-"h": "f7575bb51eea6ad9152f505533403c1b89b41de1d969cb1fb31ba538fe8391af0b94918cf97ce9e4a39feeebf925b8b5301f7f3775dd7fe59de301404dbc43d8",
-"s": 1702
+"h": "888d7162360b7584d03d24b0c70faf07d4b04053a7865d5f758a4830b3da149d8d15684073caf680dfb6c5afb67727fa05e0054ce5323bd1a9447dcb02f4a1fe",
+"s": 764,
+"u": "faily/888d7162360b/g_loot.json"
 },
 "patchouli_books/diary/en_us/entries/guide/g_team.json": {
-"h": "86841b66130b6839264764df8d8ae6dbcf59a41c48a575f7385d3dd069fa5f359fcce4090f5396ada93bdc8d27ad561b1dfca2af3c6892e038daecd2445cf009",
-"s": 857
+"h": "5bec7d0e7153ec5775790dc698ec8fdb07b6da801324ed1d9f2ee2383af19dd4ba277df43385d57eab52e33294f3acecae6662953e33b8d66c1400d70d52a474",
+"s": 474,
+"u": "faily/5bec7d0e7153/g_team.json"
 },
 "patchouli_books/diary/en_us/entries/home/anya1.json": {
-"h": "4121c64643ebe53477e4a6038b7ee6c7dbadf37e153af353352f34a19cf3bb9c21593adb46a080011b668e5e36d581541978ec067a2817cb9861791a7e71d2cf",
-"s": 444
+"h": "a54cba87b5e4c827394851774e249e12b91f1b66f6f68711cf4180c3835cde82d8b41be7ce12898afe7499622d64de4bc7b12fa0d1166f240fbf9a16e1a4fe0c",
+"s": 350,
+"u": "faily/a54cba87b5e4/anya1.json"
 },
 "patchouli_books/diary/en_us/entries/home/anya2.json": {
-"h": "b6ccb5eaa9956bae4fa9a543e1be36d434738c74533f8d125ec1b8fa454cc4936fed1745b009dd181b0bd0c4dc4b802ffbb9c5f6330142bca00d26cdb8d5d17f",
-"s": 511
+"h": "026ba75d44bdc3e474411957fdb15c237622e94bbf6186e9d1eb5590c1843dd6eae6a1d15f1e251e2db31bfdc40d3e622c228b33e800be3c1fd3593b35dab706",
+"s": 335,
+"u": "faily/026ba75d44bd/anya2.json"
 },
 "patchouli_books/diary/en_us/entries/home/bilet.json": {
-"h": "c28c0d4c6aa3adf0fa37b8042c8f3c37b4f7ab338b3f257b202ef06b7a9c47d7f54e1a91a501347ffcfa51e847403124f05065d6c5031317415c60f505d083f1",
-"s": 709
+"h": "5f59c19a418c3d527fd2f456e7c0fadae4a819b60f46a3730a28f84e46ff417e37abf54366f1fa5ec69ebd6eaed198b2d9d0a186974f55dd881a02d6c236081f",
+"s": 367,
+"u": "faily/5f59c19a418c/bilet.json"
 },
 "patchouli_books/diary/en_us/entries/home/cerk.json": {
-"h": "fedfd48f0eeb1804941dd793824e01b714433f935632e4238e483f61ed6af0526ba0b8001e4a4b761b1c779cce5c7b52a468be50839ee6d2a64ae3b3f9370416",
-"s": 732
+"h": "53c745ab656274b43d0d2d1b3aa26fa0a30c2f7dd55939e9b9bae39960d361e69826ffabc578911758c5ee4e703ee87e397dfbad1cfb7e88cd3e44395f3e0a9c",
+"s": 383,
+"u": "faily/53c745ab6562/cerk.json"
 },
 "patchouli_books/diary/en_us/entries/home/dk.json": {
-"h": "6ad06d14bf578415a822ee6c49da09c7852b7884712071a754b3bc5a46f6c988df0518b606d6a03dac76dcf1505102e4da7eb8d69993fdcdb8fabbbf196652f6",
-"s": 805
+"h": "321518fb5c4655d27fedf4954eba8a9b3a4a23b8aa02f8f130b994d91ecdf292c38f2e310ee01e499bb0799d000b7ecbb597098552fe80d24c0ef712a44bd55a",
+"s": 368,
+"u": "faily/321518fb5c46/dk.json"
 },
 "patchouli_books/diary/en_us/entries/home/l01.json": {
-"h": "25a45cfc230c66f4203a80e484df5a127161648214a42ee0537029d4f325c0aaf9aea06c88f9b1d805a3693886207edfc285fcd454009dec8d480b4d9a97e55d",
-"s": 557
+"h": "c46a6ec342fde74fc3e05bcc60a0a67d915ceb23a92e1a6343271a523c606fc7a41d56303ffad9da1bd94106f68cc87b109831b4ed0e4ff10d0cb3a6bb6c9de6",
+"s": 355,
+"u": "faily/c46a6ec342fd/l01.json"
 },
 "patchouli_books/diary/en_us/entries/home/l04.json": {
-"h": "7219426ef4d47a1d513c1e3a3c664a0cb9a2b0e7cd223d0b880869302c4a50e0fa6a8ed6f41d3e61231fc2c23d26e8eb64caa49040ab460d7ae1bef76e8a2a04",
-"s": 414
+"h": "e99a02c9793d8a69a4ae42cc7002b25a2da251d61d59fc6c533d5b3cbc08a51823084fbe8f1f94ab3ea7cc5a16fdd6b2f39d64443fdd6605edf0a0209510776a",
+"s": 328,
+"u": "faily/e99a02c9793d/l04.json"
 },
 "patchouli_books/diary/en_us/entries/home/l09.json": {
-"h": "e1d75d2d40540f23f7c10a728538c1d2eafeb3dbbe4744795e401bcf91d2ebb0c7665d2d7514a7c53d912a1e451d6bde0c291d26170d371161f9685015e39d70",
-"s": 606
+"h": "49564cc1acb8f1d92e64dddbec5d033085012c526e657e5b3951aa6f60d10c98c93b69813857ea9ecb060e14034bdcadd8b5155e8542c8391b565cf98a630644",
+"s": 341,
+"u": "faily/49564cc1acb8/l09.json"
 },
 "patchouli_books/diary/en_us/entries/home/l15.json": {
-"h": "0f7cde8b7d41dae70bbacf722239d672851ab06c4ec24b0c268b15943b897a08083325ae642ea32d7090f088d0f311c166362a2040c05d38d1493051ffe93814",
-"s": 572
+"h": "bcd067740462e10dff8d8525311ea3bea773418adb7ffa968437c7bc0504a2594b2629b31f208f2078c827b79169e138a8e6182db810164f31ac70deab1cab72",
+"s": 346,
+"u": "faily/bcd067740462/l15.json"
 },
 "patchouli_books/diary/en_us/entries/home/l23.json": {
-"h": "e3a701c5bc502cb61571a4d54d2006b0a22fe30236620b386c974788f3c8218c339294f7b0c956815477b971ca943676c84295298f86e30a1a6d2b8e114a8e57",
-"s": 555
+"h": "9e581c852b37e356d32bbda67ab7d4550fab9782777f41486576d7b5896b2e9b36e20fea967274de0e49be4c102fb3f4ece121281e48f62e5ae92172431be21d",
+"s": 346,
+"u": "faily/9e581c852b37/l23.json"
 },
 "patchouli_books/diary/en_us/entries/home/l31.json": {
-"h": "7fcbfa483788006e796aff821e4b6ab4fb5e04577b6c9b6bc187553a6c657b466ef3f37eeb9cf0f995c205bb388c362ad0e77e309849c4256bd4e380a32155b2",
-"s": 695
+"h": "69e3a7aeda894c3b0f348529ad9e2dda083754608ffd9360f40545a89cb6c0e24579993ad1d422690fc1385f31e2ac48ac151291c2751e568aef21819a7e0341",
+"s": 347,
+"u": "faily/69e3a7aeda89/l31.json"
 },
 "patchouli_books/diary/en_us/entries/home/mama.json": {
-"h": "0cd9645d05da5a4da7f63b3524bc964c7da439259b7ce50b6b94461fe656d8886396e210c1a4c5350eddcdd1feddd84a212d2e00991d5070ec6ae41686743f97",
-"s": 684
+"h": "ef1d38edb736346b7b6c0f858eea1e93ad3cbc36928a2f1f502a6e345aff01b7b54fb621c01b47cc8c1e4ba9072a29dcf78ef108af50098ed241e813397d13df",
+"s": 352,
+"u": "faily/ef1d38edb736/mama.json"
 },
 "patchouli_books/diary/en_us/entries/home/pismo.json": {
-"h": "a5e972c1026a41ab52afa37f74e148caffb87844327eb570219665727cce01a55794a0b69790dd495c79c0b20a33903445544f9dbe4324273efbb57c1b894366",
-"s": 787
+"h": "93c69020673c6792ae17d99cc900f00eaa47223b3abd2533b6f7bd4d396ba2797c944acd6ceef6d9db3ac5c736a9e285f162358376c2e97332a49e55d6782a73",
+"s": 383,
+"u": "faily/93c69020673c/pismo.json"
 },
 "patchouli_books/diary/en_us/entries/home/tet.json": {
-"h": "90bae3605e82063c156dd3f8e7d1109a1c0f1c271122a06e9f1de7c666251f839f576085d00efcd35b1779d944d2009207250a8033dc46a18a745fc376ef7b6a",
-"s": 749
+"h": "48625ac43f0929eb7384f38426a9d12c33b735b265ad317723ef56782aec0b38d9785bb1c3f19e44bf4ef9501620d8ba2020a9a774572f1e2bf5080a09d5798f",
+"s": 370,
+"u": "faily/48625ac43f09/tet.json"
 },
 "patchouli_books/diary/en_us/entries/home/vozh.json": {
-"h": "1ed401f5962d4a72b6449299ad8e27186a1774dca8acd647998fc8ac049ab9c0862ab500116e3b1a70652feb25aadac154ed09a00f3be07b107c71f5c9942dd4",
-"s": 817
+"h": "06ed7b616a027f8f071fa58b87ffe6fd7a21550f7ef0950eb4c08752988f7cf4679963ea9f7217cae1f456b329742f47479f732865a0e9b23003fe9115a79a2c",
+"s": 367,
+"u": "faily/06ed7b616a02/vozh.json"
+},
+"patchouli_books/diary/en_us/entries/legko/z1.json": {
+"h": "0f6cec1867777f4dc287aa3d99fef2a6a1365b24d18b3fbfc63a89caca9ea65381d2d365eaf7063df200fe4e890f72f7c6ba469873c965f48058b62a99169d61",
+"s": 924,
+"u": "faily/0f6cec186777/z1.json"
+},
+"patchouli_books/diary/en_us/entries/legko/z2.json": {
+"h": "0b864c815c8be99ab5cc4655681520148606db76f262b75bbcace78fbb33970020611b01651a4599a94194e1e30b088b675ee8d601436c89b27b901cc5149fc7",
+"s": 1110,
+"u": "faily/0b864c815c8b/z2.json"
+},
+"patchouli_books/diary/en_us/entries/legko/z3.json": {
+"h": "c962a32bbbbce71f73ef73505d724705c7e4caca0d4420604e192366aa3cb92ceb0066e450af60b8924fd63722b72c0abf7677bd9223e87f49ee8973ae09c475",
+"s": 1116,
+"u": "faily/c962a32bbbbc/z3.json"
 },
 "patchouli_books/diary/en_us/entries/medical/card.json": {
-"h": "9317a35fee51e7aaa388f57a8131f2c593b130867db60980493eaecce18d3e883c6e8b6618770c76d0242598f97d0f93565f15069915edebfaaee2eca1128f81",
-"s": 621
+"h": "774c048f049b3af1694d987d4110069d6571da8055e6b4d17a1f7214bd2df7a38e1ef6a57b1d628ae82b46af1e8353a3f3e96c0c154867f831ec01a48daf57de",
+"s": 355,
+"u": "faily/774c048f049b/card.json"
 },
 "patchouli_books/diary/en_us/entries/medical/kim1.json": {
-"h": "a82d3e4edc9a79bd70ae545fc5f3c99fafe8d6420fd7772724f269f2aa53a2ef85eaf88f70bf355e79c607a14963b598ba11829f75d95e959364df41dc7f2579",
-"s": 695
+"h": "517b001c00037a725c5b755ed85b88a086b659ba7ca010c7228dd7c5aaf7b9dee6a53ddc774602d9ed8e87810088e3c6ef3e79a10d5815cdbd81a3d38a160764",
+"s": 388,
+"u": "faily/517b001c0003/kim1.json"
 },
 "patchouli_books/diary/en_us/entries/medical/kim2.json": {
-"h": "8ca8102451784c813dcaa98a9462c5a63144f8296d235788821431be29d0db27236e641c7b7df0a50cb725c494547d4eb75e47f3a905f5f876d95312d3cf64c3",
-"s": 633
+"h": "244fa022b53178baa51c0d3266254fa12a6a4373639a66d46e1a875f350ec721153fd872090b9505ba12318be3ec326c8fc181ba4093835158ca4a068f4414d4",
+"s": 357,
+"u": "faily/244fa022b531/kim2.json"
 },
 "patchouli_books/diary/en_us/entries/medical/kim3.json": {
-"h": "5b11620a7fbb7fc3ff91d42f85430d74ce0f8603c90405fc5fcb5aa0a557f08dbf8c7d713f190d1584b84fc4146024399bdc49e8b890da537c707232da0e0168",
-"s": 644
+"h": "a923629b5ab3e337903bef0df1f0e4dc215890d940d98ddde10189a3cfc32dfba734a77e5ca9689ceb7049fceb24c919b68e156cc42147d704e56884bdb6c66e",
+"s": 362,
+"u": "faily/a923629b5ab3/kim3.json"
 },
 "patchouli_books/diary/en_us/entries/medical/kim4.json": {
-"h": "1357b7dd28abc37ad9a59f9c285fb3ba3cc4625eea6f511d7b4d6d8798398092941fdfd8f18f06a47a983613ba6f239488daaee767648ccd2e18dc9af8d2bdae",
-"s": 642
+"h": "7796a1b21f3113544b5d8a6457c0510ba9e9e6eb999197e0a9f9128b05cbde47e788b3a5f816a798e6bb37862480a674d8f42d50041e6089836e3bcbccd93c3a",
+"s": 370,
+"u": "faily/7796a1b21f31/kim4.json"
 },
 "patchouli_books/diary/en_us/entries/medical/kim5.json": {
-"h": "52b7fa22cff0b7099f5fbd08de4ee40471dc5ab7da68f98a03f7ff31ff916fb67098cc20e3f5f8cb012808701d9d57a82d6500f0256be52b66757f809030efcb",
-"s": 635
+"h": "c8c9f1b8ac3d7769f6175081fc9d1c3d628fe442a77ea9d4b10aba2f455af3499dff5d79a6e4124aa214ca0a8c7e78a32d8340f5b48356a7f45b73c5a73cbd81",
+"s": 354,
+"u": "faily/c8c9f1b8ac3d/kim5.json"
 },
 "patchouli_books/diary/en_us/entries/medical/m1.json": {
-"h": "0988580e52dd695a10cb19591613fb6b6fede52167394eb9712c986d0db16c1f6721d1cc5395417056cbcc518f05a1ed5f58ae4ec50f237b57faebc89feadb76",
-"s": 504
+"h": "aaf72bcc953354d549328ea2fd863bbf1f2cd7b3260af2140ad166054318d6c389cca16bbc2008aa5e2ea81849294cd754ea27f30c1d6b80332ae49b7588d168",
+"s": 332,
+"u": "faily/aaf72bcc9533/m1.json"
 },
 "patchouli_books/diary/en_us/entries/people/s_lieut.json": {
-"h": "2ae0019129c9ede3bf81fb9c74cfedecaa87b6ec2a6177e6ef8237cdcd4bcd1fba63c0395cfb7a63e3c2d9c45b9ec5ab08a4880ae7f189a58d4771611e43375a",
-"s": 526
+"h": "9edf9a1ad69a7d6b3db45dc7c82e7406f02ade0c27ad15a280b4fb737511cfb666d690dacfb65d2889de650e2e759b8bb5cc7389e3e88be6074cdbd85a03e959",
+"s": 320,
+"u": "faily/9edf9a1ad69a/s_lieut.json"
 },
 "patchouli_books/diary/en_us/entries/people/s_nurse.json": {
-"h": "c4c2e4f4c3bb5148e57c588e83b89f6696f6077d42cbeecf75bc2b643e081c7d5f4b0be9343c2d9df425579b325b6803bd48e71e81eb8a6eb102703512f65ac6",
-"s": 564
+"h": "87629cb317a75001cffe61906df8a0566be65b1d54e345339dc906836670262b147b14ace9c496a60672676dc3aefac3c117c4456a4ad16f5b898ad83213365f",
+"s": 331,
+"u": "faily/87629cb317a7/s_nurse.json"
 },
 "patchouli_books/diary/en_us/entries/people/s_pilot.json": {
-"h": "837cbe1c5e70f92e371037b5d206d14497ec47a2e376cec6c48bade75c43a052a67d53e142ed69448f7034e6324398e0bd1cf089ff2d72b55d267ce665519554",
-"s": 556
+"h": "cb46fa4c6d3d4dca445bbfb24a3e8a55eb7ab7f8ab6f7118079fc5796914b69e084778192a228abb94b143a9fe88d63850474da2e19d3f80cf09ad7be99827c0",
+"s": 313,
+"u": "faily/cb46fa4c6d3d/s_pilot.json"
 },
 "patchouli_books/diary/en_us/entries/people/s_rustam.json": {
-"h": "9abd4ab9288a7730de21293a545c12135dc8aac70be13fce1ba37ce20aa9af9da2992f3bdcb296a680e65d3bd616bb212b3571c23289a3d25ca74828f54e8e52",
-"s": 458
+"h": "c4170ab00635e3325aaf415127872bf6041380ffca468766418ef42a7c53bdcda80cbc3f325e2a3be82a94547891590f5d1cd64d985a6ef05f1807671cd892eb",
+"s": 296,
+"u": "faily/c4170ab00635/s_rustam.json"
 },
 "patchouli_books/diary/en_us/entries/people/s_soldier.json": {
-"h": "fb0940a1357ec77fa3ec7c3a8fdce0f64e1253b57e294284bf88cdca32f1258241e7e486632789ca89db3c603777cde40ec2866342b4c0a268d76f3740ed11f9",
-"s": 553
+"h": "9bcbcbb426c4d15266a82c6a4508937a0855f067d3816d601b5fc8df8ce264c9cad884f85f875643bb47de8158eb7d903b6cdd2be94f7b4d8c84da0593f97c8b",
+"s": 305,
+"u": "faily/9bcbcbb426c4/s_soldier.json"
 },
 "patchouli_books/diary/en_us/entries/people/s_teacher.json": {
-"h": "c037d375a3bf21fba9633cb418bcabd46cbaf3bcda07137a31d2df2d00eedce53ed6be4ba3ff385f402bfd1672c76a2e0dddc4f708dda9f2ddf5d5c7a3b48e8c",
-"s": 626
+"h": "5e93a9933921295e366abd7eea6685dc0d77c97bc64584bb55d620f949ae42768f7dc29e76bbaba14ba692e979ecd980535b002ceb5f24eaa3da9ecd65e26931",
+"s": 312,
+"u": "faily/5e93a9933921/s_teacher.json"
 },
 "patchouli_books/diary/en_us/entries/people/s_timur.json": {
-"h": "301349cd579ec2c32baa3cc07f769c52c5b9b7a41236b5afabb172a83da1790c1ebbd5523471e26ab4dae00b7a209cd115eeba18240ef3ca22e60539756f1b7c",
-"s": 582
+"h": "f9feafc6f017bb8b618cf0c23301969d9e67eedd71213e525aa36b1da4be7a0651cf57d2ef93f5941769f16d4e8ff1fa177de621be1a70999de6b26a605c9de1",
+"s": 275,
+"u": "faily/f9feafc6f017/s_timur.json"
 },
 "patchouli_books/diary/en_us/entries/people/s_valya.json": {
-"h": "d8d3be1b17e1990509c71407df296fcd17b98c58714569ef625d6ee7d3ac38c953308f5b44803a27024684df755773661e7f929e1ef4b196f4df6ac1fac7365d",
-"s": 571
-},
-"patchouli_books/diary/en_us/entries/radio/log.json": {
-"h": "6ec6d7bea30224f9ed16f477079b16eca8383c79e26d280f42ff2bda84df293aa5e6bb854429e1aa710ea08bae1f34ab03cdca5523170696968dfef49460b4f1",
-"s": 5202
+"h": "b06c37df8a35fbd44040de0e09dd3e42987b4122a5d012824e600d28179408d3a0e798968bdfd65ab3a4e3030fad1d84bbc92db3b117d9985c673d254d6927a6",
+"s": 308,
+"u": "faily/b06c37df8a35/s_valya.json"
 },
 "patchouli_books/diary/en_us/entries/story/c1.json": {
-"h": "4528c848493e765b74f2dffab8768de970c9a89dc2585f96a72f011e84edc0964a5b1a361b637a25619735576a6ee99feb8cdd381b818f23beb2705e087dcc87",
-"s": 2070
+"h": "ecacd9b784626d4b090e8ca2f67e017d444e95c0b9940e9a4ff4b0189792ab6e5c0613f7ffaf661ddcc9878cb1b47e8da25a0c892fe6aa793986c4bb021b8f89",
+"s": 952,
+"u": "faily/ecacd9b78462/c1.json"
 },
 "patchouli_books/diary/en_us/entries/story/c2.json": {
-"h": "e301b2ac9477a2cafb09535c827298ea220f9edf6d95ce7a662c3afbc8501630921e2fe43c31a142d9856041cee13d5fd2ba58bc43578ecb5869c3a81553c5fe",
-"s": 1770
+"h": "e811b1f0e6735be566d22a60f24ce3ea72906a8c6ed515509de6ba1da0064640f102bc8ad717df51a3312997d996537297cdb6d56a8a7dcf80938f15ddb07ff7",
+"s": 991,
+"u": "faily/e811b1f0e673/c2.json"
 },
 "patchouli_books/diary/en_us/entries/story/c3.json": {
-"h": "40c3d09a27f5a4487a6f0a55ad91de7b5ea4dbc7921c3773341a6f5d092415405b0200acb6521ea7f017e2345ed1f4212e7c5331499ee83c00887a29231e550d",
-"s": 2113
+"h": "bc0e5ed3b6e94ab51783c957c645be7230fcbf4a1d688b85cd88935da5c56106f4cb109de25fe7fc22bb9f862bec76542015ec09918c06ce550e40a8b66dce15",
+"s": 1131,
+"u": "faily/bc0e5ed3b6e9/c3.json"
 },
 "patchouli_books/diary/en_us/entries/story/c4.json": {
-"h": "75bcb187c7bc4a81a53f909285ce1f4cd9a9d23191c86a2bcdefe0e6b99b6c3fb30b7b2a067278084f29aaf700b8e051be0ca92a9456a91d7a1b30625ade1746",
-"s": 1656
+"h": "e0b04d9b3694cad341a821b9c51eb8e5703e4df21d9d47b18ad0d9df04f355cd8e68a40adb72d918149d35d88fa6fcad29140d8d910172d37a076750b9891fc6",
+"s": 898,
+"u": "faily/e0b04d9b3694/c4.json"
 },
 "patchouli_books/diary/en_us/entries/story/c5.json": {
-"h": "092529a18b5710cab8b9ef6e9f49812ea012417cb01079e0b08078744f9fad8391b938c39ab7de2399d78226b8383a744aff70e406244a88dceba9ebcd8cd550",
-"s": 1354
+"h": "6bfcd584f50d7216b2ead44920a07a828f5b6286bee854b3a4c626b573c82c9a72076e871287cc8fbee22d70d37145e41b41902df29afeb253d5723eb49e3ed8",
+"s": 641,
+"u": "faily/6bfcd584f50d/c5.json"
 },
 "patchouli_books/diary/en_us/entries/story/c6.json": {
-"h": "a1cc7f06617f48ae3af9d4c6dd811ab2fee21ae08ce00cd191da6b881f7c353d46beaef19eb60ea69c7e4557496f495d7d22213a568334c1a99afd7d24098a82",
-"s": 1295
+"h": "8209c5970a9436164c9aa2f098791515bc1865c1d8f7bd2af7f203579096650c55a0bb78030cd7c7ff03a10afeb0ac117daab6d6ef5e0893a57a0332609cbaad",
+"s": 607,
+"u": "faily/8209c5970a94/c6.json"
 },
 "patchouli_books/diary/en_us/entries/story/c7.json": {
-"h": "9daedbe697778ed02e46776042fa89aed4a6b0a738840d784fbfc38edad0a66a7ab3250d78490a4df6c4146369920395c95a39ca0a25981356696083a8ea5090",
-"s": 1525
+"h": "bcf7b439557399346dddc64ff22414ceced65ac71aa4488611be7c841eb594d5f8217f94e27f27ac27fe41d903ac0797d491d9bfa97e069205a200415279c5d0",
+"s": 603,
+"u": "faily/bcf7b4395573/c7.json"
 },
 "patchouli_books/diary/en_us/entries/story/calm.json": {
-"h": "6342cc4c5f7de2b9d564e7c31f5910b548d76d4fd9fdc8d09c349748ee902053fe3c6ee66f8ceb1da544b6b6907fb47ecc12c5a05e3ea6b7389699d8425d8194",
-"s": 1922
+"h": "011bf006321d10da468212fef5fadc9a74fe85e6a9d1d1e77235a9ac57093b7c068564626d396420aa6188d0ffd88f2430c6ec6cdd1cb95317095b5f5b896acf",
+"s": 466,
+"u": "faily/011bf006321d/calm.json"
 },
 "patchouli_books/diary/en_us/entries/story/chaika.json": {
-"h": "f52ca401fad9273892bfd6b2c970a37cec8c32caa4ae2e6f988c69486ab52973944490cedd416f167257e183aa3cee8b0c71b89d61a1956974a0e25458e150d6",
-"s": 1286
+"h": "d09153ca617486a840a0638e821cbacf333d5792f8238a22f035f574a1e88fe9e00f7204721a9c508a34e50cd211bd3fbfa750525409e7006f88b50a82d682a1",
+"s": 622,
+"u": "faily/d09153ca6174/chaika.json"
 },
 "patchouli_books/diary/en_us/entries/story/memory.json": {
-"h": "85afb9ae8df45353b220582ea2362cc0d477831e6f24cde7ae1ea40a26f4930cf20c6625fdd7b12f752793382ca85244d585f73dd818f4c69e10d14d3188cbe7",
-"s": 1843
+"h": "149f4de1a01c71d12e0aca08d8edb4fd77b3da799c4b4752d2e7c335102ad050ba5abbfab437591ef199bc9304d596e70396950b1c9729aece9ebdfd65a57214",
+"s": 1134,
+"u": "faily/149f4de1a01c/memory.json"
 },
 "patchouli_books/diary/en_us/entries/story/poezd.json": {
-"h": "47125088d718a3a97b202a7af88a48b6c159469fd9aeb0281a8beb94c78cfd8f230708bc2d03d501fb2ccde4d29676ddd2df1584f59ebeab4c73182e6919990b",
-"s": 1534
+"h": "ee16a248426105b586e781077c49c11b0d9a043ddd46ee984757a387c5c8a41c38f23f7c82a51038d1b041f87289f7944d5d807366b234af27a891652029ceb0",
+"s": 846,
+"u": "faily/ee16a2484261/poezd.json"
 },
 "patchouli_books/diary/en_us/entries/story/prikaz.json": {
-"h": "14f09ce2dbdcdea49951c056e81861d810d8be56ece6ac8751f2d614855be0a4d1c279d59edd0773b6503420b1be3761ae55c27bb0df431ee0f1fe4fe3b986e3",
-"s": 1551
+"h": "9fe8163d0a8de17c0b42919d50f11d3928bb96a7197034822911a24dd598b5b29f7042e4d3aeecdb55f9dda318372b8e35b1998d5ddcbe7b64c98d2f6ebf9372",
+"s": 758,
+"u": "faily/9fe8163d0a8d/prikaz.json"
 },
 "patchouli_books/diary/en_us/entries/story/road.json": {
-"h": "5709673213eb6c149459da06e40e3fa842c22448e0cfc041c60971967f79048475a555e18bb41edc935891d485a2295e55510d9187e8a1b9df5218dd59e34451",
-"s": 1341
+"h": "64e3e130e31341d46d9d3ffb35fbcf6080cb9670f17db50272a74556ea7d27efb7118e530a2d33879976ddfe6bdf6b855ba91ae36c22a25f74c1efe3007a22a6",
+"s": 650,
+"u": "faily/64e3e130e313/road.json"
 },
 "patchouli_books/diary/en_us/entries/story/shahta.json": {
-"h": "db4eb85948e58d7438d7b7b8cf42062282664443902db7e956ed7dda0fadcab32e7aa0a88520dfed62fa90fdb8324707987967fc374df4f8c6478b1181d90b77",
-"s": 1438
+"h": "8d58b0b63cf3963a30ced9e68752719fdf23c66e71987ab08d0cf2c0b445b6eae218b18af3a502202340db6c96c9a75b21f936aa62b29001013e3334e778ff4e",
+"s": 691,
+"u": "faily/8d58b0b63cf3/shahta.json"
 },
 "patchouli_books/diary/en_us/entries/story/zarech.json": {
-"h": "6012e0a9efd83cc41ef768d7c38874ab22cb92c8f0170101afc2dc2945fcbe7d1f206dd49e3d146236e00104cf2ea6da42a776bac3a4ce07444143374739992a",
-"s": 1488
+"h": "467d2c6b857aeeed1ff61f24cd83798ee6118da3211d2cc1359a2ad5dc1f13e3768a7c990d76bfe2691981ae62bad2bf8553a7e67d48ace0d0b4b6bdb327e478",
+"s": 793,
+"u": "faily/467d2c6b857a/zarech.json"
 },
 "patchouli_books/diary/en_us/entries/workshop/mash.json": {
-"h": "4aa17a8ecf0b8b97df8f778aef9c8671d15b2bfbb3c9be08ba918bfdd9cc686a91bb310fcaea23b5bbeddf52335f7d7d8243834f436da7ef17eccf0fc43797a0",
-"s": 682
+"h": "2730e6be2da77334ef9bdd72dc17d892bba1ec5e4fdf2d137ad945bdc4fd0393279c58e4da29cfd5b4f50539fa002f6f2373de3c9399a7dcc0b8ebab8b518739",
+"s": 355,
+"u": "faily/2730e6be2da7/mash.json"
 },
 "patchouli_books/diary/en_us/entries/workshop/sh1.json": {
-"h": "01a9e0eb44a1420312b3e90dcdb4e38861ea7af6fc22838ca82c6c62f97fbe93e384316311f39c8319b6361228da82affb9b258f91693f89f46ed78119732bf4",
-"s": 770
+"h": "c1964a663bfde2bb901a090989316777eda0b1b6bb33e24e76e0f6d4ae2b147557a6dd7ea67fe7ad1c62e083bf2578de57f87412931862e9cc132cc195684ea3",
+"s": 387,
+"u": "faily/c1964a663bfd/sh1.json"
 },
 "patchouli_books/diary/en_us/entries/workshop/w1.json": {
-"h": "1fa9d1b00c53ebb4be6268c9fdc98e9594efc03ea3b6a11dbe27b332aef7e1574b8caffcc6c4ab9bd872375eed46224c2443fbfbbde900dc52484ddb04079ac6",
-"s": 608
+"h": "1c069f0a5ccc0688e07a5b2ec6da74a50adcdeb934d6fd6e43c065851a8990aaeabf771563dbf25cc94a560c99bc2e6ed9584de2c575622e485e3e59e5b92375",
+"s": 329,
+"u": "faily/1c069f0a5ccc/w1.json"
 },
 "patchouli_books/diary/en_us/entries/workshop/w2.json": {
-"h": "3eef00842a3067017e150a6893a0d9e1ad421bdbdafafea40f37fe3a8038c43e939a6d8a80444a2d0d7b13d6237eaf1af05368f9b72fc6413146c969cbfb7c91",
-"s": 517
+"h": "81e89d5f90e2bcb2a83e01615057fdba6df7c7da62f5973abcf345a03a00dcd5894cc6fe0169d639110b7342e441308dec87851bf203bc8f036ce84f789f05e6",
+"s": 311,
+"u": "faily/81e89d5f90e2/w2.json"
 },
 "patchouli_books/diary/en_us/entries/workshop/w3.json": {
-"h": "00a17cf10d2ebe4045c2e3f0595a417cbec71bacc9007c27f40cddc2edfb2b07b81d7e06a724a4799c1e1578d7e91531da99989dd279443c96021ea1b7ff3023",
-"s": 554
+"h": "330cd71e66e7293059ef436ed0d8d64f46dd4411f5e79387ccbc905410140d2b2699b18f57d81213b46352b9652e87a85d52b096308345e5a750d12c3f0b248f",
+"s": 315,
+"u": "faily/330cd71e66e7/w3.json"
 },
 "patchouli_books/diary/en_us/entries/workshop/w4.json": {
-"h": "19f9832761e02deb873bd3cf29a0ae326fe306f3fdcccb244e82be1e7dfbdd8fe6ef0a391df1966ae38cae93b3e3951095e45d1e5a131bd1a45df52c79c3d4a5",
-"s": 504
+"h": "65d9c388fa7a596278da0f73b416edfb9654ef2ca536e4d81d0abb520be60c08a7f7e515410fb1425300984f72d329775c0410e13e23df279f82f6e74640c5a9",
+"s": 326,
+"u": "faily/65d9c388fa7a/w4.json"
 },
 "patchouli_books/diary/en_us/entries/workshop/w5.json": {
-"h": "674df3d1af4eef7640130f86e2dba8990bc8a6a51e980889fe11746737f4a063125bc023e92ea0f7e78a2fc4ee898464770751811a2755daf55a3affdcfe69af",
-"s": 790
+"h": "eb04849cc0b75d0d249635774b5c8aad5958cbecfd341d8977d712641cccb0746035621d334421a58503188f23504116c10619e1ffc36c19f1fa1a1518d9a695",
+"s": 346,
+"u": "faily/eb04849cc0b7/w5.json"
 },
 "resourcepacks/Blues_Better_Zombies_v0.13.zip": {
 "h": "c973333bc1193094a8048888bde1d4cf1999af0316283ec84ab9f507b25872e4ea0ac929e8365170830ba3c05c00031716948bc6e99d892609e82194ed9f6130",
@@ -8314,6 +8588,21 @@
 }
 },
 "history": [
+{
+"version": "5.2",
+"date": "23 декабря 2026",
+"added": [
+"По краям карты стоят Альпы высотой до 700 блоков, в бесконечном режиме и в сюжете. Их видно издалека.",
+"Лёгкие задания в дневнике: 14 простых дел с маленькой наградой.",
+"Строить можно до высоты 768 вместо 320."
+],
+"improved": [
+"Дневник стал почти в четыре раза короче: на запись одна-две строки.",
+"Раздел «Эфир» убран: он повторял рацию из чата.",
+"Горы и новая высота появятся в новых мирах. Начатые миры не изменятся, задания в них дают только опыт."
+],
+"fixed": []
+},
 {
 "version": "5.1",
 "date": "23 декабря 2026",

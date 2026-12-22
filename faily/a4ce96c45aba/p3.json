@@ -1,0 +1,13 @@
+{
+ "name": "Красная каска",
+ "category": "patchouli:force",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 21,
+ "advancement": "zstory:n/p3",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Сержант П.$()$(br)Красная каска кричит и зовёт всех. Бейте его первым."
+  }
+ ]
+}

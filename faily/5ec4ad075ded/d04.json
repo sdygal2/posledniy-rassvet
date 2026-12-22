@@ -1,0 +1,13 @@
+{
+ "name": "4. Треск",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 4,
+ "advancement": "zstory:d/d4",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Радиовышка: 90 секунд у щитка."
+  }
+ ]
+}

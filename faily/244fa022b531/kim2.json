@@ -1,0 +1,13 @@
+{
+ "name": "Четыре части",
+ "category": "patchouli:medical",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 11,
+ "advancement": "zstory:n/kim2",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Доктор Ким$()$(br)Нужны: кровь №0, груз 118, моя формула и сердце Хозяина."
+  }
+ ]
+}

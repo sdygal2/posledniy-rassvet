@@ -1,0 +1,13 @@
+{
+ "name": "Сменщику",
+ "category": "patchouli:workshop",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 16,
+ "advancement": "zstory:n/w2",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Рустам$()$(br)Потолок заскрежетал дважды? Бегите."
+  }
+ ]
+}

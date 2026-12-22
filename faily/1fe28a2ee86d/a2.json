@@ -1,0 +1,13 @@
+{
+ "name": "Письмо домой",
+ "category": "patchouli:force",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 24,
+ "advancement": "zstory:n/a2",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Рядовой К.$()$(br)Мам, тут тихо. Девочка на крыше машет нам каждое утро. Я машу в ответ."
+  }
+ ]
+}

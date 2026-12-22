@@ -1,0 +1,26 @@
+{
+ "name": "7. Чайка",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 6,
+ "advancement": "zstory:ch/chaika",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Лагерь у озера, на севере."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/vozh",
+   "title": "Вторая смена",
+   "text": "Большой корпус. День 12."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/pismo",
+   "title": "Письмо в бутылке",
+   "text": "Там же, у другой стены."
+  }
+ ],
+ "priority": true
+}

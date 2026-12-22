@@ -1,0 +1,13 @@
+{
+ "name": "Наряд на смену",
+ "category": "patchouli:workshop",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 51,
+ "advancement": "zstory:n/sh1",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Бригадир Павел$()$(br)Нас 14 и женщина. Двенадцать ушли вниз. Отвечаем на три коротких."
+  }
+ ]
+}

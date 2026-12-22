@@ -1,0 +1,13 @@
+{
+ "name": "18. Красный закат",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 18,
+ "advancement": "zstory:d/d18",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Красный закат: зомби много. Закройтесь."
+  }
+ ]
+}

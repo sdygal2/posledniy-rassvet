@@ -1,0 +1,13 @@
+{
+ "name": "Журнал дежурств",
+ "category": "patchouli:medical",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 9,
+ "advancement": "zstory:n/m1",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Мед. пост 3$()$(br)02:40 умер. 02:41 встал. Стреляйте в голову."
+  }
+ ]
+}

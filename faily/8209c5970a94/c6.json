@@ -1,0 +1,20 @@
+{
+ "name": "14. Три минуты",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/item/vaccine.png",
+ "sortnum": 13,
+ "advancement": "zstory:ch/c6",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Поставьте зельеварку в крепком месте. Все четыре части у одного."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:end",
+   "title": "Последний рассвет",
+   "text": "День 30: продержитесь 3 минуты у зельеварки, не дальше 24 блоков."
+  }
+ ],
+ "priority": true
+}

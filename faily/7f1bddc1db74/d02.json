@@ -1,0 +1,13 @@
+{
+ "name": "2. Колокол",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 2,
+ "advancement": "zstory:d/d2",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Идите в церковь."
+  }
+ ]
+}

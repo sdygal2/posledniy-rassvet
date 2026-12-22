@@ -1,0 +1,32 @@
+{
+ "name": "10. Приказ",
+ "category": "patchouli:story",
+ "icon": "zapoc:textures/gui/ic/story.png",
+ "sortnum": 9,
+ "advancement": "zstory:ch/prikaz",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "На 30-й день город сожгут."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/a6",
+   "title": "Приказ 0-18",
+   "text": "Горотдел в Заречном. День 19."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:c/air",
+   "title": "Аэродром",
+   "text": "Там формула. День 21."
+  },
+  {
+   "type": "patchouli:quest",
+   "trigger": "zstory:n/a7",
+   "title": "Записка механика",
+   "text": "Ангар, у входа."
+  }
+ ],
+ "priority": true
+}

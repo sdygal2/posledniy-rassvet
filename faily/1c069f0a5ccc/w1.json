@@ -1,0 +1,13 @@
+{
+ "name": "Накладная 118",
+ "category": "patchouli:workshop",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 15,
+ "advancement": "zstory:n/w1",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Склад$()$(br)Стабилизатор остался на мосту, в грузовике."
+  }
+ ]
+}

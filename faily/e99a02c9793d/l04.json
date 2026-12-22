@@ -1,0 +1,13 @@
+{
+ "name": "День 4",
+ "category": "patchouli:home",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 2,
+ "advancement": "zstory:n/l04",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Лера, кв. 42$()$(br)Сверху кто-то ходит кругами. Там никто не живёт."
+  }
+ ]
+}

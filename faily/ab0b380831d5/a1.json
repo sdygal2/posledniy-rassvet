@@ -1,0 +1,13 @@
+{
+ "name": "Приказ 0-17",
+ "category": "patchouli:force",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 23,
+ "advancement": "zstory:n/a1",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Штаб$()$(br)Лабораторию уничтожить. Свидетелей не оставлять. На 30-й день город сжечь."
+  }
+ ]
+}

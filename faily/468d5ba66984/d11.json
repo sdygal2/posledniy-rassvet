@@ -1,0 +1,13 @@
+{
+ "name": "11. Ящик с неба",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 11,
+ "advancement": "zstory:d/d11",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Самолёт сбросил ящик."
+  }
+ ]
+}

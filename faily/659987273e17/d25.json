@@ -1,0 +1,13 @@
+{
+ "name": "25. День рождения",
+ "category": "patchouli:days",
+ "icon": "zapoc:textures/item/scrap.png",
+ "sortnum": 25,
+ "advancement": "zstory:d/d25",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Лаборатория: кровь №0."
+  }
+ ]
+}
