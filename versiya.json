@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.11",
+"version": "5.12",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -455,6 +455,21 @@
 "h": "ddf3414dba5cf38ff1a1d7448bd8daaebdb3cfa27158840c7deb53530bcadff3f90aa2b61789150a310ba404d21fdc3ad5412ce2b510eb66fe31152a73300a57",
 "s": 3301
 },
+"config/parcool-animation.toml": {
+"h": "d62911b11413550e37476be4782be2b575954fc4b54fce56515f8e1da98c7ca0fd678481f54968d91646b4131dfcd11346be8930f361998de086455d45f68754",
+"s": 1364,
+"u": "faily/d62911b11413/parcool-animation.toml"
+},
+"config/parcool-client.toml": {
+"h": "02d3272e7ec6dcb9e26c95e886beaa979da7f2d2e35a17023241b298fd77dd7114df98300b6742a845a6567ea59e7297162c5a82796ab5dddf0a8fc345968bf3",
+"s": 2013,
+"u": "faily/02d3272e7ec6/parcool-client.toml"
+},
+"config/parcool-server.toml": {
+"h": "9fc8f7a325a7f215b6dc9489e9ff8ab7a39eab159e5647380c9efc5bad257fdedb39ccc6105b49b9e71430cb45b9b98fa5b28df47b660e314d5e709c2b9d1351",
+"s": 10206,
+"u": "faily/9fc8f7a325a7/parcool-server.toml"
+},
 "config/patchouli-client.toml": {
 "h": "8f50a9633e852380bb85e2d770a3180beb3523b4a07fb6709af7a60e9b61ef5ed9cb9844124492adaa4a456723621094add590c1f71c6f8e24c6731e4cf9d49f",
 "s": 1089
@@ -471,6 +486,11 @@
 "h": "f12ca60c9ef8c71d366ed8f67a9bb93bb4e30a5e02523ecd52cd48c9e0b63e122594a7b8f7a965ebaa1c668c39c31a3bddb97b9c2686d8dc0b7ac8d770fbbaeb",
 "s": 177
 },
+"config/paxi/datapacks/zapoc/data/lrtactical/index/melee/baseball_bat.json": {
+"h": "f1192b760beef9486a17ac276f0cec8bc4a8a5b87fce6ebcc0e1f92ed3b5c442af28217cd79aa76fca349520a7b075583d457cff93be3ab54d9d7782239ca59a",
+"s": 901,
+"u": "faily/f1192b760bee/baseball_bat.json"
+},
 "config/paxi/datapacks/zapoc/data/minecraft/tags/damage_type/bypasses_cooldown.json": {
 "h": "bc1f622cb4da215271c4045bd7ec9ac8af70d341286b7e82a574dae5747879a1a6d382351383cb00e27472b5ed7a1c997859ac5c8cbd95111035476e67dbfd23",
 "s": 79
@@ -478,6 +498,11 @@
 "config/paxi/datapacks/zapoc/data/minecraft/tags/function/load.json": {
 "h": "c7892ab75f5cd3c4d4e73fecd9c55ec65e9638993657d6a38843a2e6b35f3be2611a93d0660b7664a15fad9ed41d3b1afd05f3e0163b0cbe37bc108becb17886",
 "s": 46
+},
+"config/paxi/datapacks/zapoc/data/parcool/advancement/grant_parcool_guide.json": {
+"h": "69d28af0185148d434f0b31e2298b72a6ba9760cc6317b064a6d4377a95fdfded112e4c8bbb47903868881d150eebf50a6d21f843f48030ed844010fc16762c4",
+"s": 74,
+"u": "faily/69d28af01851/grant_parcool_guide.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/advancement/armor.json": {
 "h": "5ab9146588921613a5b96c87132b0b7cbf187abe757f5ce03e953d6bde8c894379ab103853d77a6a9c7771886616ed701b18f32b3dd0ebea4d21f954271e028a",
@@ -7584,6 +7609,11 @@
 "s": 73938,
 "u": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
 },
+"mods/ParCool-1.21.1-4.0.2.0.jar": {
+"h": "9616bfac6f6385dbb4de46a2db1d0220911cf066559f10aa89b8391412dae9a15faa505626198981233dafd4dd7a37845003143b94eb618ca15643ea33b4fc9b",
+"s": 1265497,
+"u": "https://cdn.modrinth.com/data/Fsvx2bdR/versions/kMBO0X7s/ParCool-1.21.1-4.0.2.0.jar"
+},
 "mods/Patchouli-1.21.1-93-NEOFORGE.jar": {
 "h": "0b5c172db9a6eeecb5ca44b359a83548c3a60be7ff313959acdfc1e5b8039736c18e57e947d435b52d06da31159d2d02ea36e5742668dbc826308a4c99e4039f",
 "s": 646777,
@@ -7899,9 +7929,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "e6b7e4c7e9238699ab3aa77a76caa0865f5e5fb40fe42321df862b1bf55c111ae7580ee01a51fcc19ca22ffc436694edd79cb2b58baec5c267c0ba0bf5569061",
-"s": 860184,
-"u": "faily/e6b7e4c7e923/zapoc_start-1.0.0.jar"
+"h": "cf5ae5fcdeaa43bc28a12f205b2c93b6d53153a6a465b266856f37cb9d0394bf030110cf28994f893d33c2dae53bb49cd24b9f055360e5f2ea5ff0f5eaacbc1f",
+"s": 865511,
+"u": "faily/cf5ae5fcdeaa/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -8635,6 +8665,21 @@
 }
 },
 "history": [
+{
+"version": "5.12",
+"date": "23 декабря 2026",
+"added": [
+"Паркур (мод ParCool). На бегу через забор и невысокую стенку герой перемахивает сам, C на бегу делает подкат.",
+"Почти весь паркур на левом Alt. Стоишь на земле: Alt и WASD, кувырок. В прыжке у стены: держи Alt, и герой уцепится за край, потом пробел, чтобы залезть. На бегу вдоль стены: прыжок и Alt, бег по стене. Падаешь: держи Alt перед землёй, урон меньше.",
+"Над едой появляется жёлтая шкала выносливости: паркур и бег на Ctrl её тратят. За рулём и раненым паркур не работает.",
+"В «Изучении клавиш» новый раздел «Паркур»."
+],
+"improved": [
+"Бита бьёт на 9 вместо 12, сильный удар правой кнопкой на 13,5 вместо 18. Биты, которые уже лежат в мире и в карманах, тоже ослаблены.",
+"Обновиться нужно всем: со старой версией в игру к другу не зайти."
+],
+"fixed": []
+},
 {
 "version": "5.11",
 "date": "23 декабря 2026",
