@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.7",
+"version": "5.8",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -7864,9 +7864,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "53c4f775c0f3d8ccb31c603f0b6d0bf9289a395681c8e96d89f93cd2f13945bc95226d4cb56304d8a37c8fdef00bcec299947fbb75f889b363cfd485c225358b",
-"s": 832370,
-"u": "faily/53c4f775c0f3/zapoc_start-1.0.0.jar"
+"h": "0d7156e896a8e3cea0e8c9abddcc4ce5065bc47812bb2aa096348ea4f396eee21b043c687e9731e8caee98b263648709759d5c16ee5572c88812f15a954bd95a",
+"s": 835616,
+"u": "faily/0d7156e896a8/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -8600,6 +8600,16 @@
 }
 },
 "history": [
+{
+"version": "5.8",
+"date": "23 декабря 2026",
+"added": [],
+"improved": [],
+"fixed": [
+"Кнопка «Смириться с судьбой» на «Кошмаре»: игрок не умирал, экран трясся, здоровье ломалось. Теперь он умирает и возрождается как обычно.",
+"Кто уже застрял в таком состоянии, умрёт сразу при входе в мир и сможет возродиться. Обновить нужно хосту, друзья с 5.7 зайдут и так."
+]
+},
 {
 "version": "5.7",
 "date": "23 декабря 2026",
