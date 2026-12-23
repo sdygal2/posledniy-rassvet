@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.2",
+"version": "5.3",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -7852,9 +7852,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "ef924b8026ad32a5f0d1c87b1c4187d2fbd0543502edee67b31bcd03bcc6c10df9670381863aea8ca4004e70da799facdfe3c97f4eda469a0a540b4cbf79f27e",
-"s": 839790,
-"u": "faily/ef924b8026ad/zapoc_start-1.0.0.jar"
+"h": "9e1d416a40535e543a9318d61db8ad5c70d22b02f3580e278075f36f0724a81fe5a3cfe50d38e69e7ca252e113703b1edc292d64171514f8b521edd7ec8a7b22",
+"s": 827751,
+"u": "faily/9e1d416a4053/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -8588,6 +8588,15 @@
 }
 },
 "history": [
+{
+"version": "5.3",
+"date": "23 декабря 2026",
+"added": [],
+"improved": [
+"Альпы больше не видно через всю карту. Они стоят по краям и показываются, только когда подходишь к ним."
+],
+"fixed": []
+},
 {
 "version": "5.2",
 "date": "23 декабря 2026",
