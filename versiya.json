@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.4",
+"version": "5.5",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -1047,8 +1047,9 @@
 "s": 18301
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/workshop.json": {
-"h": "498bde612d843ed0c7a2b2d4becd6d7c88c2bfce78600d2202e74a02d2990038c93345807f25d8feb54d095e40ec3479ef28944a09a4888f894f95c52c464dfe",
-"s": 7968
+"h": "2d746756cc1f7ef175587564d7f7eae86d34bb087632570af4d11485bf12480be0eb7e17361b1502eb5ceef622734784976306a3f6c22e9d0a1dc4fcaddec0b0",
+"s": 8384,
+"u": "faily/2d746756cc1f/workshop.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/part/a.json": {
 "h": "885b16ed1e5a41a6bcaf4fdd655b4e7c6313f23e247631633f3847ff2341a2def0650ee81128866f375946f26d603d6801face5ede5c248f1a472f1ddd36e849",
@@ -1247,28 +1248,32 @@
 "s": 785
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/army.json": {
-"h": "1331658f5357ceb02d3a03ede31e6d8a763e5a61b68e5421c0ec4875c00733336956f0e98fe320bbeb9d88d6ed8d2e5cf77af650668639ae179a9e55441de8b4",
-"s": 1977
+"h": "2648d4aa78f506dae583ad7a5c0b692f9ba5129e98df3dcb159577e8bf14c5e0e6c978ea974a0b42e1079b7ebfc5bbd414a16739f16e5ea7434fb4879b760650",
+"s": 1961,
+"u": "faily/2648d4aa78f5/army.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/burnt.json": {
 "h": "3a391d7d3e13bd1eb411285fd3ab6f06fec3d2b226615c35557ab87b552f206089f92dbd55018d33c660b052f95192bac5efc55058f02f2a66771bb9e73808c9",
 "s": 756
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/bus.json": {
-"h": "4a6aa36eca8e1a36c0e44bdb14a293f7d1d073ce456515b2ed14b7cccbbd28de60ba885da3217f8a6c21d5ab5f80f70b3566a2257f2220112460bae8ed7cf682",
-"s": 4636
+"h": "08fa6e864d8d0d7645add981b88a2f416f42450ba7d4de75d2c29b58cfbcc8846df1cde56a7ac766de82c9e772c4586f3b68d6ff942b5a8804184deb28d6904d",
+"s": 4621,
+"u": "faily/08fa6e864d8d/bus.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/car.json": {
-"h": "f82cda321f4c861ff95a2e4fdb5f069e8b7b7a707df0929f8e3b342de236292ac1f759eace40ab4c51b118d446e8a628359706bda64b3135d5ac8d87a1ea0a40",
-"s": 5226
+"h": "a272e777fc661e56437439d68aece6f38f66c2c3f9a234f3a3f500781d273a362bddcd9ff0e763dca287273de336fbe5fc186321f14b1349a71b06877f78c4d0",
+"s": 5209,
+"u": "faily/a272e777fc66/car.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/medic.json": {
 "h": "4270675b81b82847128048578dee5aea655273e7e63372563dd3de6d249ba035b98468bcdf7ff3324594dc3076e0dabf92505852de48eac84c7df5b07069134c",
 "s": 982
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/van.json": {
-"h": "f21f27f51671f15e6bd27a10f71f37ccd23ed242af2d7cb0ec37a1d4d61d7d5eaff5e514bb53d98327b5c2165326a982111b47a5eb9f81476f355a63e2c318c1",
-"s": 4610
+"h": "31aad60cc1c0496ef5155e40b5655330ffe310d2651b08cc3ea4249049eacbc4987d2251a43e0b66787f5b2f74c9d3b42741e207906bce78baa373cff8c3919f",
+"s": 4594,
+"u": "faily/31aad60cc1c0/van.json"
 },
 "config/paxi/datapacks/zapoc/pack.mcmeta": {
 "h": "d16fde37cfeab939e4ede87a813cca09e773e3bb2e9ced6f892bfce4c65e89b23c1f9710178cd2483373aa1ac0b2b64380b53021862640c7786cff3bdac51c78",
@@ -3491,6 +3496,11 @@
 "h": "6ff213270c2c402154032952f2f70236b096273edba17c1a7b71cae07aeb9634ce525b1e1bf969e651b2ccc07067e3000e0276ec1b7943c01efc1af4d248efdd",
 "s": 529
 },
+"config/paxi/datapacks/zapoc_story/data/zstory/function/map/samolet.mcfunction": {
+"h": "b78f4e55956436afd100981e33b61ee4613cbc6f02a65fb1c4cbc40f2bad517cd70a7cbeee9ab0d111482a29f24a3aac03f395cac9a7006ee38dc8a682fd8459",
+"s": 271,
+"u": "faily/b78f4e559564/samolet.mcfunction"
+},
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/air.mcfunction": {
 "h": "dff82e449d971e6e6065b0e339ddd1c98a724f740c1ea9e2ff322a7fdbbedf53188ec396661e3a58f3c05cd9e35f199940f6a8f006a46afdeb7eb2f97214ce92",
 "s": 396
@@ -4616,8 +4626,9 @@
 "s": 215
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/second.mcfunction": {
-"h": "5709e7043d8c390428b5945c547aa38867627848d723d3bd8329b886b0e01810bbd4aff4859755b8cda0a799f78050326d1a981bbc0e763758db75666b816ea3",
-"s": 1843
+"h": "6c54638e6b3ec752415ed1f30f69020c4e1cf23726e2d20e6510e36c33375929d11aeb0a43a0cf7f4f3d281f25e40fbac24ec111795fcf1e545292aa40499b9c",
+"s": 2065,
+"u": "faily/6c54638e6b3e/second.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/camp.mcfunction": {
 "h": "0b6292307cac0686c70ca84c805aebc04e517b80805392e5d6321940ce2bc128a19cd9472187434e8bed796c08515a21dbd32bfc71873fddc83a77ef54154b03",
@@ -7842,9 +7853,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "a0adece979477825f3b9ff2b2472595d0cc8166068bf5a312a3f347c89e99350a1a57fb80834e99a4b8c948f12ec0da13b532089bdbadfcfd16d842ab82f6958",
-"s": 1918613,
-"u": "faily/a0adece97947/zapoc_auto-1.0.0.jar"
+"h": "8cd406e3247457246c0f169b095d448e47842f9caf5a960f824948282e2ff590baae13f9d500e5a61df6e8e56b39fcc6470460ca1bbeb21d18f372418d7aa3db",
+"s": 3703072,
+"u": "faily/8cd406e32474/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -7852,9 +7863,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "69d744f8e9953d7c4be6216eeeaf74f63dab7a67f0cf475f9d725d5406f7df476bceccdf0f8ee90e21b63d987c7723bf32f1af0564edf30b8764b0c4f07a8b0e",
-"s": 828052,
-"u": "faily/69d744f8e995/zapoc_start-1.0.0.jar"
+"h": "9ab79f7a96c4dbcc50a5f9f6dc8147fa48ec338e67e299b5517f8e49981c7c823ceea307ad8b1f6343a3edbaac9ca269e211e5d37d186a117b3142dd9434139a",
+"s": 829307,
+"u": "faily/9ab79f7a96c4/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -8142,9 +8153,9 @@
 "u": "faily/c8a9b7829589/d20.json"
 },
 "patchouli_books/diary/en_us/entries/days/d21.json": {
-"h": "32bd434eecab915e13504dae0f9ac843c4cbef1ffc100ea995bab4ba5696c466330167cc6e544e71191e5d5da21d0671d1afbb58939cbc9e0897d38235e5b093",
-"s": 274,
-"u": "faily/32bd434eecab/d21.json"
+"h": "542dcc1df36ff2e9b0834a88cff8b23b773745ae6fb962a2349ce3d42db13081c5e4686a6e65e091e8ec7eb754406d943bbf20addbc7ff3851cc8dfe2195ac25",
+"s": 311,
+"u": "faily/542dcc1df36f/d21.json"
 },
 "patchouli_books/diary/en_us/entries/days/d22.json": {
 "h": "76b576733e31113681ca424f1f2e72e0170256a5430ed2cf582e99be35085ff86422e78ca727e19bdcb41c4f4b1387f1eeeb4138e13e5f24170cd3b8a4bdc187",
@@ -8507,9 +8518,9 @@
 "u": "faily/ee16a2484261/poezd.json"
 },
 "patchouli_books/diary/en_us/entries/story/prikaz.json": {
-"h": "9fe8163d0a8de17c0b42919d50f11d3928bb96a7197034822911a24dd598b5b29f7042e4d3aeecdb55f9dda318372b8e35b1998d5ddcbe7b64c98d2f6ebf9372",
-"s": 758,
-"u": "faily/9fe8163d0a8d/prikaz.json"
+"h": "e30f4de4e31d7342bcb98b33a0d87a2dcc554dd44a41c82fd9a193f123a8df98b8c4519099872012e9fd6833f18556391c34c61e700cbcfe2bffb2808cf06b4e",
+"s": 787,
+"u": "faily/e30f4de4e31d/prikaz.json"
 },
 "patchouli_books/diary/en_us/entries/story/road.json": {
 "h": "64e3e130e31341d46d9d3ffb35fbcf6080cb9670f17db50272a74556ea7d27efb7118e530a2d33879976ddfe6bdf6b855ba91ae36c22a25f74c1efe3007a22a6",
@@ -8588,6 +8599,21 @@
 }
 },
 "history": [
+{
+"version": "5.5",
+"date": "23 декабря 2026",
+"added": [
+"Самолёт Ан-2 на аэродроме, на шестерых. W газ, S сброс и тормоз, A и D поворот, Пробел вверх, Ctrl вниз. Садится на землю и на воду, разбить его нельзя.",
+"Из самолёта можно прыгать: парашют раскроется сам.",
+"Настоящие бензоколонки: в каждой 60–140 литров. Нажмите на колонку, и она зальёт транспорт рядом или канистру. Первую канистру колонка даёт сама."
+],
+"improved": [
+"Мотоцикл сделан заново: Урал с коляской, три места, колёса крутятся, руль поворачивается, бак 20 литров.",
+"Канистры чаще попадаются в багажниках и мастерских, бензина в них больше.",
+"Всё это появится и в начатых мирах. Обновиться нужно всем игрокам, иначе в мир не зайти."
+],
+"fixed": []
+},
 {
 "version": "5.4",
 "date": "23 декабря 2026",
