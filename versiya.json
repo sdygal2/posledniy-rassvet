@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.6",
+"version": "5.7",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -7854,9 +7854,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "8cd406e3247457246c0f169b095d448e47842f9caf5a960f824948282e2ff590baae13f9d500e5a61df6e8e56b39fcc6470460ca1bbeb21d18f372418d7aa3db",
-"s": 3703072,
-"u": "faily/8cd406e32474/zapoc_auto-1.0.0.jar"
+"h": "6215ff9379de9a84c8290609a19ab8b383e4fe60ce3aae7bb52bbc81210f70414c34f1cc748c9367a4a96968a3d83994d4921d2d567ca7f5a4c12e4281e9cc2a",
+"s": 3703075,
+"u": "faily/6215ff9379de/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -8600,6 +8600,15 @@
 }
 },
 "history": [
+{
+"version": "5.7",
+"date": "23 декабря 2026",
+"added": [],
+"improved": [
+"Самолёт тратит бензина в три раза меньше: полного бака хватает на 7 минут полёта, это около 11 000 блоков. Обновить нужно хосту, друзья с 5.6 зайдут и так."
+],
+"fixed": []
+},
 {
 "version": "5.6",
 "date": "23 декабря 2026",
