@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.9",
+"version": "5.10",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -7889,9 +7889,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "6215ff9379de9a84c8290609a19ab8b383e4fe60ce3aae7bb52bbc81210f70414c34f1cc748c9367a4a96968a3d83994d4921d2d567ca7f5a4c12e4281e9cc2a",
-"s": 3703075,
-"u": "faily/6215ff9379de/zapoc_auto-1.0.0.jar"
+"h": "7f27a2163d21f2f283f5e18970ecb484309839aa465a8a1fd3956a00dc945dee857568dc5cb689ee8225a21f6371f1406fb2fdb4f9a2c1c89771d44a1f3cae63",
+"s": 3706664,
+"u": "faily/7f27a2163d21/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -8635,6 +8635,19 @@
 }
 },
 "history": [
+{
+"version": "5.10",
+"date": "23 декабря 2026",
+"added": [
+"У мотоцикла три передачи: E выше, Q ниже. Первая до 15 км/ч, вторая до 30, третья до 45. Передача и подсказка, когда её менять, видны у спидометра."
+],
+"improved": [
+"Мотоцикл едет до 45 км/ч по дороге и до 34 по бездорожью.",
+"Пока ведёшь мотоцикл, E не открывает инвентарь, а Q не выбрасывает вещи. Клавиши передач можно поменять в настройках управления.",
+"Обновиться нужно каждому, кто садится за руль."
+],
+"fixed": []
+},
 {
 "version": "5.9",
 "date": "23 декабря 2026",
