@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.3",
+"version": "5.4",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -7852,9 +7852,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "9e1d416a40535e543a9318d61db8ad5c70d22b02f3580e278075f36f0724a81fe5a3cfe50d38e69e7ca252e113703b1edc292d64171514f8b521edd7ec8a7b22",
-"s": 827751,
-"u": "faily/9e1d416a4053/zapoc_start-1.0.0.jar"
+"h": "69d744f8e9953d7c4be6216eeeaf74f63dab7a67f0cf475f9d725d5406f7df476bceccdf0f8ee90e21b63d987c7723bf32f1af0564edf30b8764b0c4f07a8b0e",
+"s": 828052,
+"u": "faily/69d744f8e995/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -8588,6 +8588,15 @@
 }
 },
 "history": [
+{
+"version": "5.4",
+"date": "23 декабря 2026",
+"added": [],
+"improved": [],
+"fixed": [
+"Патроны с боссов, минибоссов и громил подбираются пачками, а не по одной штуке в ячейку. Работает и в начатых мирах, обновить нужно хосту."
+]
+},
 {
 "version": "5.3",
 "date": "23 декабря 2026",
