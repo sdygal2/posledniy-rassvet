@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.13",
+"version": "5.14",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -1021,16 +1021,18 @@
 "s": 3534
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_burnt.json": {
-"h": "9505c061af90a77c3e19c021cde06ea0129ccbd11342e8aaaaf2079a396a62e98174de3de4ccf0fe2e8633b61e2ca78388fb35c32c626d109d9bc95690e73840",
-"s": 18402
+"h": "f799613064e645d59e3399807ea13a13bcc20e9579cdedfba5901a79ae2223e03249f0ef824641de46f286abbd4f1668cbb7619de731c9e42fc4ae225d4613a3",
+"s": 19097,
+"u": "faily/f799613064e6/city_burnt.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_capital.json": {
 "h": "e837fdbfd581a25508a5d35e1a4833f5c4a8b0b587f92d7f769e2fc380e04fce1cb8fdef519d240fc4c8dad08739927adaffa54d8666214d788b5a3d2309f12c",
 "s": 15102
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_desert.json": {
-"h": "6deae77855ef3fa4816569ec9ef93d67c700890a0b9158bced982d69a05a2e0cb4a3a49be68466d91d0574bcd82a76621e9f74153bd0ea96f19f2f727859482b",
-"s": 15152
+"h": "dc7520bd44bb12e4456740b7860ea61c4227a629a44028a7104c1223f9c8b9bba2199c5a950a54f5c1f628ce13924a77e0cc298c08f4d88bd73eef01d5608834",
+"s": 15154,
+"u": "faily/dc7520bd44bb/city_desert.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_factory.json": {
 "h": "f48740a439ebabc39ac4e2dd2ad0dc1e527f31e5346765df86cb6f31c7610fa5aec7f239c4b231a43dc48bfeff6a686ba6b0c062e6b93dfdab9262ac0da8c128",
@@ -1041,8 +1043,9 @@
 "s": 3825
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_port.json": {
-"h": "1903b3531699112461a5f1d4d48a46c7205da568bddc0a0826d146629dce057a150cb276bb0c213e2464e158f63ab2f1719d6b58cfefeee68873c9bd8ec167a8",
-"s": 13529
+"h": "3eed0d3bf08b1440ff495c66689169eee64f06639b07149e3095fe0117ce68c59953d4579558f19c3518d7305859e799ebe46a6e911b1e2a72f344b830801b9b",
+"s": 13528,
+"u": "faily/3eed0d3bf08b/city_port.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_snow.json": {
 "h": "39312cd28d20c80513198a25a8889e4f87f42d85e8290b353a7b01b5b1dd660852911a7bd94ac718d9f05db058eb96c5a235fcd288ce033772ea211da3905cfb",
@@ -1053,8 +1056,9 @@
 "s": 10916
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/elite.json": {
-"h": "8f01227725778ff91cf5e155741e6835d1d0baf144cbee1053ca4e2c7378dde8cb7e165e2a3984c512a65cf01287acbfb40911b402da3207d51d5470190b55b7",
-"s": 45353
+"h": "4649dd1d8c1c44b06cbd6e803ecbcd100a9db997acd434bef7408649feb5ee02b0b8d9b0e3208da465fcc7133d21094760af4ddc691c270bc817ffa3185daf8d",
+"s": 46049,
+"u": "faily/4649dd1d8c1c/elite.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/home.json": {
 "h": "37f0f150c045a362a88d656a8958dbaca653b2e592e2c89530b10bd75631602329e5fffbab8d06303d3f655cb04542e380fd1b197bcb0e3cf60eb8a9ef6f1045",
@@ -1065,12 +1069,14 @@
 "s": 7642
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/military.json": {
-"h": "a13c6b980312d581e242a4ebb6abf9ba50108a388bca12a589d748aceb084cadf72b004fbac51114da6042c1bc9a705aab9bb562e0d137367e7dca414bf63049",
-"s": 44249
+"h": "75e03a1e8a1a3dbb5c407508f2169dbb04c3e1343b6ad934a29fbd41d1288f839cb597cfa143b499995b04dd19835d55d4ed60f7bbe077fe456211ade380b981",
+"s": 44250,
+"u": "faily/75e03a1e8a1a/military.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/police.json": {
-"h": "9c6bc2ebd60bdeaa8555b0869524191487d49ca03a106c46e0f860b7a5b6caf15818aba36a0d879f9c4cc16280ef10df32c17b2121e79028d39ba9a4d4a80098",
-"s": 18301
+"h": "14d39d6948d5026a643f331e74b52b835068b832b1317ef09e5cdc94c7b8081e74e44a1f4d2f7a1ad77e3f674ef90becf8330a7a239de348627084bedfc74a1c",
+"s": 18996,
+"u": "faily/14d39d6948d5/police.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/workshop.json": {
 "h": "2d746756cc1f7ef175587564d7f7eae86d34bb087632570af4d11485bf12480be0eb7e17361b1502eb5ceef622734784976306a3f6c22e9d0a1dc4fcaddec0b0",
@@ -1090,8 +1096,9 @@
 "s": 908
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/rewards/ammo_heavy.json": {
-"h": "1f5d989245cf4b3cbb38a91d910d3f11ae618badcf78dc682b77a64e6a6776a6daa8f0b39c62bc4064158bf9525c55fc70cb82489de137eb9ed581685cff5cba",
-"s": 906
+"h": "19aa55eccdae6f57c20237c45dac11e7c3c7b074e53221512f00e11d7521aa0ff7635dc803997740e79ca6fa49f2c0b04465e17363f1316c3a27eb323a76ae9e",
+"s": 906,
+"u": "faily/19aa55eccdae/ammo_heavy.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/rewards/ammo_light.json": {
 "h": "30a756e0505863b1e31e1b5da1a51ea86d137e260876712d9f7845f3b574db4f18a966e11ec8b830867ff6e2500bbabf2be8e448750ede6e4fa165634e8aacc1",
@@ -8665,6 +8672,22 @@
 }
 },
 "history": [
+{
+"version": "5.14",
+"date": "24 декабря 2026",
+"added": [
+"Громилы и полицейские ящики с 9-го дня иногда дают патроны 7.62x39."
+],
+"improved": [
+"С минибоссов и из лучших ящиков теперь падают в основном патроны 7.62x39 (АК, СКС, Тип 81, РПК), а 5.56 втрое-вчетверо реже.",
+"В военных ящиках и в городах 7.62x39 тоже попадаются чаще, чем 5.56.",
+"Награда с тяжёлыми патронами за задания: 120 штук 7.62x39 вместо 60 и 60.",
+"Менять что-то нужно только хосту: с 5.13 и 5.14 можно играть вместе."
+],
+"fixed": [
+"Со 2-го дня сыпались патроны 5.56, под которые ещё нет оружия, а 7.62x39 в той же добыче почти не было. Теперь 7.62x39 идут со 2-го дня, а 5.56 с 9-го, когда появляются стволы под них."
+]
+},
 {
 "version": "5.13",
 "date": "23 декабря 2026",
