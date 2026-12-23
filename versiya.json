@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.8",
+"version": "5.9",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -6347,6 +6347,41 @@
 "h": "592f9d70090eb0c27dfc196a51821ab0887b8135e48f8ed0cae0a8e0b186c76c660281c1688a853016f9b786fe6a0113c3ce38598e5b0773d20830fc93e1feb9",
 "s": 31890
 },
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/fon/aerodrom.jpg": {
+"h": "8510e6809a05158d8f5adcee8132d4b632407b17728fb7c8cd5d303bfbab379c2f841a7afd1c1d67cc066da840e38f7af27d9984161f3339c52c6b94d018400f",
+"s": 442594,
+"u": "faily/8510e6809a05/aerodrom.jpg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/fon/cerkov.jpg": {
+"h": "d1e6a21227dc83e58e8c5b75a2ecb34b2ea31804f3034e77b282f25eb0147624ec86a8ac887bcec2f0c75bc17da77c2f7a6e2b3079e339d6c47c209c65167540",
+"s": 482358,
+"u": "faily/d1e6a21227dc/cerkov.jpg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/fon/kostyor.jpg": {
+"h": "c9525656013e86395322daa00e0be7d510815ab013c8bd3f0091f78ce1b12761abf87df9834a2b43ba91d4cbf532e55c0a5feb1cc2a93640d3d7f8974c9f3b6e",
+"s": 523853,
+"u": "faily/c9525656013e/kostyor.jpg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/fon/moto.jpg": {
+"h": "fae59fd39159c2aa0a9259a48ee2f64d82311440d44afa2011258fbc1336bec04a8846f519ada2c42f3f0e1eb7a0e4d69796ce68dad40f8fbc5e504fd8cc0e0b",
+"s": 507184,
+"u": "faily/fae59fd39159/moto.jpg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/fon/moto_orda.jpg": {
+"h": "a98ffe46633c8ab413e19c6f5a205ee74c114215050f4006c7a199dc2367fcca9620c71e491f74adb8944f7038227cddbeb5826219d809fdf3ab81812f701a08",
+"s": 484336,
+"u": "faily/a98ffe46633c/moto_orda.jpg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/fon/orda.jpg": {
+"h": "1f8a1ffde60cd25ed9c0ae3d60d44c3dd7507413394eb30216e6a71817f34f8e2ca28f282176675ddabc2d44ea7a8791b068a3c88ef0f4a81bcd57bf8c3f9960",
+"s": 847905,
+"u": "faily/1f8a1ffde60c/orda.jpg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/fon/samolet.jpg": {
+"h": "6fbcc9b0ae5f688f305bfa8333a2402f1939e04718bfe4c5990ac8bab6e12ad87544568fdd34d151dbbb41ad93a479c83c97d1f7ad129d064e1bf0c69e540c7c",
+"s": 434538,
+"u": "faily/6fbcc9b0ae5f/samolet.jpg"
+},
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/ic/army.png": {
 "h": "2af854993d85624532e5a6fa4e9f9e72ad1c38ab8013055918a37989a136de4293edf439f4610a9b1ba89f4d83336e836efd8bbf582bb9ca69d9e0e7467302a7",
 "s": 2623
@@ -7864,9 +7899,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "0d7156e896a8e3cea0e8c9abddcc4ce5065bc47812bb2aa096348ea4f396eee21b043c687e9731e8caee98b263648709759d5c16ee5572c88812f15a954bd95a",
-"s": 835616,
-"u": "faily/0d7156e896a8/zapoc_start-1.0.0.jar"
+"h": "26169b4077d391601bcd25f786d0930bb272f4f407d7ff3977f0633f3631c3cd3e8d1e5bc4319562716dbf7c76e9dcebc3a1f44b5b150d41349d661edd13a0eb",
+"s": 842745,
+"u": "faily/26169b4077d3/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -8600,6 +8635,15 @@
 }
 },
 "history": [
+{
+"version": "5.9",
+"date": "23 декабря 2026",
+"added": [
+"Живой фон в главном меню: семь кадров из самой сборки. Орда, мотоцикл, самолёт, аэродром, костёр, церковь. Кадры медленно приближаются и плавно сменяют друг друга, порядок каждый раз разный."
+],
+"improved": [],
+"fixed": []
+},
 {
 "version": "5.8",
 "date": "23 декабря 2026",
