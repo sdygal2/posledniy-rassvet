@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.29",
+"version": "5.30",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -11554,9 +11554,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "56de6637cd98b643a5b3078af96a3ccd6c8215e9bdced1d92a4541cb68170f9bfcf4d8926822e48b80345d77cef18ad5d642f82fe7549799ac6d23a5bac7a1be",
-"s": 1708550,
-"u": "faily/56de6637cd98/zapoc_start-1.0.0.jar"
+"h": "72efceeffa2e303923c57945f8505be5eedb4873ea523918d6d12371e04985a6a211ef9deab3a6560a5415b7f6e55055ad6daeccd3f543e9ef55dde564da45b6",
+"s": 1709016,
+"u": "faily/72efceeffa2e/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -12356,6 +12356,13 @@
 }
 },
 "history": [
+{
+"version": "5.30",
+"date": "24 декабря 2026",
+"fixed": [
+"Вторая глава: вторая миссия, больница, больше не убивает сразу при входе. Там мешала граница мира первой главы. Архив, эшелон и «Объект Ноль» тоже исправлены."
+]
+},
 {
 "version": "5.29",
 "date": "24 декабря 2026",
