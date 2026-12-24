@@ -1,0 +1,13 @@
+{
+ "name": "Ночь у ворот",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:campfire",
+ "sortnum": 6,
+ "advancement": "zgl2:e11",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Воронов пригнал к базе лес мертвецов, а за ними своих людей. Мы выстояли."
+  }
+ ]
+}
