@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.19",
+"version": "5.20",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -8495,9 +8495,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "569caf4512f52a30d3602b84d9054460752734b957f9080ab9c4170e37afa2b973b85e031cde116a9875514facd76ee2ad51a57bfe40ba8e07341c6312ab2264",
-"s": 902303,
-"u": "faily/569caf4512f5/zapoc_start-1.0.0.jar"
+"h": "0b62fdc3dd54cb700b7a3392ae31645e19e039c0e66024ff81afe1e8d6f90012c4b2e495d7ed189af1d6138a76fb55051185bdb3d47811efa77eb53b4dd9dc86",
+"s": 902953,
+"u": "faily/0b62fdc3dd54/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -9231,6 +9231,14 @@
 }
 },
 "history": [
+{
+"version": "5.20",
+"date": "24 декабря 2026",
+"fixed": [
+"Зомби больше не кувыркаются вниз головой, когда стоят на месте или лезут на стену друг по другу. Кувырок остался только у тех, кто правда падает с высоты.",
+"Это видно у каждого, кто обновился. С 5.18 и 5.19 можно играть вместе, миры не меняются."
+]
+},
 {
 "version": "5.19",
 "date": "24 декабря 2026",
