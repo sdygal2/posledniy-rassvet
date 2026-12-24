@@ -1,0 +1,47 @@
+execute store result score #radio zst run random value 700..1300
+execute if score #cook zst matches 0.. run return 0
+execute as @a at @s run playsound minecraft:block.note_block.bit ambient @s ~ ~ ~ 0.5 0.5
+execute as @a at @s run playsound minecraft:item.brush.brushing.gravel ambient @s ~ ~ ~ 1 0.6
+execute store result score #r zst run random value 1..22
+execute if score #r zst matches 21.. if score #on zsv matches 0 run return run function zstory:sos/spas
+execute if score #r zst matches 21.. store result score #r zst run random value 1..20
+execute if score #r zst matches 1 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "...кто-нибудь... Нас двое. Мы не укушены..."}]}
+execute if score #r zst matches 1 run advancement grant @a only zstory:r/r1
+execute if score #r zst matches 2 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Не ходите к школе. Автобусов нет."}]}
+execute if score #r zst matches 2 run advancement grant @a only zstory:r/r2
+execute if score #r zst matches 3 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Станция «Север»"}, {"text": "Минус четыре. Живых в эфире: один. Это я."}]}
+execute if score #r zst matches 3 run advancement grant @a only zstory:r/r3
+execute if score #r zst matches 4 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Не идите на музыку. Её включили не люди."}]}
+execute if score #r zst matches 4 run advancement grant @a only zstory:r/r4
+execute if score #r zst matches 5 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Мама, я на крыше. Тут видно весь город."}]}
+execute if score #r zst matches 5 run advancement grant @a only zstory:r/r5
+execute if score #r zst matches 6 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Проверка... Раз, два. Ладно. До завтра."}]}
+execute if score #r zst matches 6 run advancement grant @a only zstory:r/r6
+execute if score #r zst matches 7 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Они ПРЫГАЮТ! Окна не спасают!"}]}
+execute if score #r zst matches 7 run advancement grant @a only zstory:r/r7
+execute if score #r zst matches 8 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "В красной каске бейте первым. Он зовёт."}]}
+execute if score #r zst matches 8 run advancement grant @a only zstory:r/r8
+execute if score #r zst matches 9 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Продам генератор. Шучу. Засмейтесь уже."}]}
+execute if score #r zst matches 9 run advancement grant @a only zstory:r/r9
+execute if score #r zst matches 10 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "...их восемнадцать у двери. Девятнадцать."}]}
+execute if score #r zst matches 10 run advancement grant @a only zstory:r/r10
+execute if score #r zst matches 11 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Доктор Ким"}, {"text": "Кровь спрятана среди лекарств. Это важно."}]}
+execute if score #r zst matches 11 run advancement grant @a only zstory:r/r11
+execute if score #r zst matches 12 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Доктор Ким"}, {"text": "Стабилизатор ищите у рабочих, в ящиках."}]}
+execute if score #r zst matches 12 run advancement grant @a only zstory:r/r12
+execute if score #r zst matches 13 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Доктор Ким"}, {"text": "Моя формула у военных, в подвалах."}]}
+execute if score #r zst matches 13 run advancement grant @a only zstory:r/r13
+execute if score #r zst matches 14 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Он на площади. Мы зовём его Хозяином."}]}
+execute if score #r zst matches 14 run advancement grant @a only zstory:r/r14
+execute if score #r zst matches 15 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Назад дороги нет. Идём вверх."}]}
+execute if score #r zst matches 15 run advancement grant @a only zstory:r/r15
+execute if score #r zst matches 16 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Я научился спать стоя."}]}
+execute if score #r zst matches 16 run advancement grant @a only zstory:r/r16
+execute if score #r zst matches 17 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Не стреляйте без нужды. Город слушает."}]}
+execute if score #r zst matches 17 run advancement grant @a only zstory:r/r17
+execute if score #r zst matches 18 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "У меня есть кот. Он передаёт привет."}]}
+execute if score #r zst matches 18 run advancement grant @a only zstory:r/r18
+execute if score #r zst matches 19 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "Они стоят и смотрят. Все. На вас."}]}
+execute if score #r zst matches 19 run advancement grant @a only zstory:r/r19
+execute if score #r zst matches 20 run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "...тишина тоже ответ. Конец связи."}]}
+execute if score #r zst matches 20 run advancement grant @a only zstory:r/r20

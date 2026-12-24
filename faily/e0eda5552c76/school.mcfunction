@@ -1,0 +1,1 @@
+$tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "", "extra": [{"text": "Учительница увела детей на крышу школы. Координаты: "}, {"text": "$(x) / $(z)", "color": "yellow"}]}]}

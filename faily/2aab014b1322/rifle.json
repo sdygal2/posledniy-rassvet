@@ -1,0 +1,115 @@
+{
+ "display": {
+  "icon": {
+   "id": "tacz:modern_kinetic_gun",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "GunId": "tacz:ak47",
+     "GunFireMode": "AUTO"
+    }
+   }
+  },
+  "title": "Серьёзный калибр",
+  "description": "Добудьте автомат: АК-47, M4A1 или SCAR",
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "ak47": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "tacz:modern_kinetic_gun",
+      "predicates": {
+       "minecraft:custom_data": "{GunId:\"tacz:ak47\"}"
+      }
+     }
+    ]
+   }
+  },
+  "ak12": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "tacz:modern_kinetic_gun",
+      "predicates": {
+       "minecraft:custom_data": "{GunId:\"tacz:ak12\"}"
+      }
+     }
+    ]
+   }
+  },
+  "m4a1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "tacz:modern_kinetic_gun",
+      "predicates": {
+       "minecraft:custom_data": "{GunId:\"tacz:m4a1\"}"
+      }
+     }
+    ]
+   }
+  },
+  "m16a1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "tacz:modern_kinetic_gun",
+      "predicates": {
+       "minecraft:custom_data": "{GunId:\"tacz:m16a1\"}"
+      }
+     }
+    ]
+   }
+  },
+  "hk416d": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "tacz:modern_kinetic_gun",
+      "predicates": {
+       "minecraft:custom_data": "{GunId:\"tacz:hk416d\"}"
+      }
+     }
+    ]
+   }
+  },
+  "scar_h": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "tacz:modern_kinetic_gun",
+      "predicates": {
+       "minecraft:custom_data": "{GunId:\"tacz:scar_h\"}"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "zapoc:gun",
+ "rewards": {
+  "experience": 30,
+  "function": "zstory:p30/rw/rifle"
+ },
+ "requirements": [
+  [
+   "ak47",
+   "ak12",
+   "m4a1",
+   "m16a1",
+   "hk416d",
+   "scar_h"
+  ]
+ ]
+}

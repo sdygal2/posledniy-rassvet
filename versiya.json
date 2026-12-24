@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.22",
+"version": "5.23",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -249,8 +249,9 @@
 "s": 13285
 },
 "config/improvedmobs/equipment.json": {
-"h": "2bdc108c125b31275cb53f7face2cd9f63dc76c01584e2257b314f8f31a765bef2049b2026ac5bb64044a0c1cb316b26a4af5a99cfb1696b0477476ccfb29887",
-"s": 38592
+"h": "cf8d66697543cc20a21975ae08e377e14ffce469d9dda069c44d16443d404541f887a0739a2491616deb835d5cef548269314879fccc41270cc4cda8dbd9186e",
+"s": 22144,
+"u": "faily/cf8d66697543/equipment.json"
 },
 "config/incontrol-server.toml": {
 "h": "ac059de7231f28e6997903c7f3d5000dd03cad83dbe8311861d71ce2269b405e4fabc571df8f6f17875eccf9adf2fcb2771a301d542033bcb81094ffe62160d9",
@@ -505,6 +506,231 @@
 "s": 74,
 "u": "faily/69d28af01851/grant_parcool_guide.json"
 },
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/ak12.json": {
+"h": "8fab7b4ab8112c1d019e5ea44c950e48c5fc2be6895bf4e80e39af672afcc787a9e65bd21f5dfe18e8b42e0958fffceb308818fe3fe4c9bebb9fda5631d50c8a",
+"s": 147,
+"u": "faily/8fab7b4ab811/ak12.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/ak74m.json": {
+"h": "f6e71f7f73d9ed12eaafaafa1bbc8257e6b890ab3ad88a984fd0e6496f36074ea965b02f99985784d80ca6e4b0d5893c76c38c606bca9a4d6183e7b9faf12350",
+"s": 148,
+"u": "faily/f6e71f7f73d9/ak74m.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/aug.json": {
+"h": "89d5b03479ca0f4458531e29c41a8f8a0b7386fbbbad61b0822a33ee9dd2da6fd15abad5ebfcdc2887b2ae1fcdcdd27d2e069d7bd65992bfe053544e5ee2f7c3",
+"s": 146,
+"u": "faily/89d5b03479ca/aug.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/b93r.json": {
+"h": "c1a015d85b63ed66f656759ee17e35dadcb962b816477b985664e88c3f621d7e0f16c834e4792848c835c77bc6f8a3f42e24b100b0712f359db4604be6000f12",
+"s": 147,
+"u": "faily/c1a015d85b63/b93r.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/db_long.json": {
+"h": "d0bb4d17c5030e6f5ebcc7b2d63120ba6d194bbc5d83fe3d649684359f6f34cf8cbb6d7524c78888ccd9264f3f4e8f185036a8abe3c94401c99acc1e456da779",
+"s": 150,
+"u": "faily/d0bb4d17c503/db_long.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/deagle.json": {
+"h": "fa1f91a916cb85ab54082d7f12e725c8758e5761244fb639d59e3e2447d4f41e2988abe8053162076ea9eefda8c536c250d01aad1f0d6d71940080cbfc31b576",
+"s": 149,
+"u": "faily/fa1f91a916cb/deagle.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/fn_evolys.json": {
+"h": "f25db346e805be274dc3f83d0f98749e679ed767cd33a73cc8a4595c969ebfb0620b827b35a485e148090ae63c7ae99017d7031bbe4226bfd16a336b685c6e5a",
+"s": 152,
+"u": "faily/f25db346e805/fn_evolys.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/fn_fal.json": {
+"h": "ce4a5a76106d4871e85d7496ac2c29d9c7bd440448fad011ede7c394c0210e8858932d09b46e8cd93775e46bac70139e91f6f8bd38224644483d5cc579e2740d",
+"s": 149,
+"u": "faily/ce4a5a76106d/fn_fal.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/g36k.json": {
+"h": "1a30add2fcfd9b4e1cf6895bf9d696e5760088603327712a4c9d44b5666c96fd3c195c12b50ffee5b411e6aa2fb96a53bd15e048948204d382ff74a26e0c369d",
+"s": 147,
+"u": "faily/1a30add2fcfd/g36k.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/hcar.json": {
+"h": "3d7b00e3def44d85e306037ffe93e9a51c661c7df3a183e4bd4f2e0eed04a2c46d36632839b1c06b499737481b917fbda545b05b51e6f0dacf6c5123ea1dd191",
+"s": 147,
+"u": "faily/3d7b00e3def4/hcar.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/hk416d.json": {
+"h": "c8c67ea0e11fab69fc4418b2c9f820c941fbd22f7af9541f32995ed052bb51d899f88426137087559373f92f47c6de0d32e392a1edfb8a93920b7d3559e28a64",
+"s": 149,
+"u": "faily/c8c67ea0e11f/hk416d.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/hk_g3.json": {
+"h": "8d50448fdbb3c074ab18c952f729385845d44375f01c1d5e25ae4eef1366f0276b47a12208271b24a431c79404baccefc5afe70b14837d082058d57b93bc0216",
+"s": 148,
+"u": "faily/8d50448fdbb3/hk_g3.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/hk_mk23.json": {
+"h": "5ef3f4bd1df2522161c9e144b5f6eff7d57815cb838514c995ed162f8fc0801a29737a2b23e6d6435c82e9b11740b52bcfcd7a706b0be5468cbedf730b5c3e15",
+"s": 150,
+"u": "faily/5ef3f4bd1df2/hk_mk23.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/hk_mp7a1.json": {
+"h": "8c9023d8b0ab5506bbce28a75f01af943a5c0b5eb82abb9669ebb11276ba7c49865c92c9c00bbc6b9bb1827ea40d5d45a3b976b7b36f2171ae41bd227774e8fb",
+"s": 151,
+"u": "faily/8c9023d8b0ab/hk_mp7a1.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/hm50b.json": {
+"h": "2317b512e4145a408fd268f2b24fa07244ae488481565624bf086af99372f11ff7f0ccf64d350c0dcc321b665aca83cff92f7db784dbf2a8bed3083f62d79afd",
+"s": 148,
+"u": "faily/2317b512e414/hm50b.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/kar98.json": {
+"h": "718b38e45cc1ccf3cac92eb61d461b69348af1eb4a2151d9cc9482d0bf45c865ebc9a92de8b63419cc32ece715e0098beec2b1b3a9084683a08d3f5ee768fbf6",
+"s": 148,
+"u": "faily/718b38e45cc1/kar98.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/lonetrail.json": {
+"h": "2b900c9144e541e992d795c69068d88071b0d81059d9b76c8dff8089088a1fe3b23e628542445da052c2a2100e9bc7705265f507f09f50f34567f93a060e3158",
+"s": 152,
+"u": "faily/2b900c9144e5/lonetrail.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/m1014.json": {
+"h": "c34a6954a6233c79f4988535760f3ddf04823816a8004e8bd0dd0a8409880950ae4725646978a6471c87c42b150af1f8732854c89dc4c1f45b4401a079c9c9cb",
+"s": 148,
+"u": "faily/c34a6954a623/m1014.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/m16a1.json": {
+"h": "1c88993b6f8296c53a1b471fdc7c1d16c4d1f600d64b63266d78bfbb6ef919da550814219129ba35dd8c3f190d74b906ade1eeabf6c28fc4415a05a2c62b84b6",
+"s": 148,
+"u": "faily/1c88993b6f82/m16a1.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/m16a4.json": {
+"h": "5c3de820e087c2426f01b93ed6d392d7bdb5ebfbcd2481edacd45b5686ed1ca0bdc1407e813581f0fab5e130f8cf308a783e93d1c9de2da9fbd7177fc75415ab",
+"s": 148,
+"u": "faily/5c3de820e087/m16a4.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/m1897.json": {
+"h": "7b6647173f6c30da20dd975d1e669455311f998f8971138021511dcab9c9fddfdafb9f0c42dfe105731bb5a477f20714f601cdcc8dc98611407b435da3e8c5b2",
+"s": 148,
+"u": "faily/7b6647173f6c/m1897.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/m320.json": {
+"h": "9517e43470398653e02729f141317f7c72e82ee01727f25233e6f0d6b30b6226bdf2c8590c2b9c35e3a4fdb92c6ae3f20f1407fc47560298b9638941de1e3846",
+"s": 147,
+"u": "faily/9517e4347039/m320.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/m95.json": {
+"h": "09d60ec0fab1b502ec80bf0108afdbcbc7e1521d1b01829f6ec522551da2979124c351585e55c905d134a20ce739dc3d31744d709025584f4d14039fdb669095",
+"s": 146,
+"u": "faily/09d60ec0fab1/m95.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/m9a4.json": {
+"h": "66ddecaab981f54a71069bf1504bb37c47e7ddbc1b6db30a1e1febdf6bb3feae3f134cb02d115fb049db5f664deea9bdd3806c45dd7b19cd3d99c4c8be6fd149",
+"s": 147,
+"u": "faily/66ddecaab981/m9a4.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/mcx_spear_lt.json": {
+"h": "48da35a1bfbec8594fa0b2096febdb16b963aea4dd3c0e8f21fd737a034234504abb105b8b32755506612674eda5e59e797b91c3b51b577f438bdf1b2b7edf60",
+"s": 155,
+"u": "faily/48da35a1bfbe/mcx_spear_lt.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/mk14.json": {
+"h": "f2ff87f43d63d567ca7c9b5acc869eb3b2863ae563ddab23099cee7be5b3c7223ea14c454e5e17e2058d2093c2eb314971a7a6912076617fb434493b20619c8f",
+"s": 147,
+"u": "faily/f2ff87f43d63/mk14.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/mk18.json": {
+"h": "0f3b19331e138058219f57007417866a193600bc95e8609186a1940c1a69606459def6829f33e65d1d120cc7beb414b06e51b982cae366874c55527dbbd38322",
+"s": 147,
+"u": "faily/0f3b19331e13/mk18.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/mrad.json": {
+"h": "1b26488b69b00f7e75abb5772096c0b02e96768434642b940a2b66340b913dd4cceef040b2b41635c381101bbdf0da3a68a9a6fa5ebf986edc520ec952c5194c",
+"s": 147,
+"u": "faily/1b26488b69b0/mrad.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/p320.json": {
+"h": "19ba22f9c88f569c5ba04c4d2cb2dc82950d735ec74c0f03198270453580ac7ec7ea0f38f07e3f30f96f8d7d56e4f4625187b27617e5fa3dfb0139ce7669bbb3",
+"s": 147,
+"u": "faily/19ba22f9c88f/p320.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/pkm.json": {
+"h": "58088d4e53d62ca9849365d83b9e3d7d5341659525b6b7af32b3eef9a2461b60136918bfc5b51b00bb3d61e2d629d025307a08e15d47540c7c38a069cbcf0997",
+"s": 146,
+"u": "faily/58088d4e53d6/pkm.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/qbz_191.json": {
+"h": "7ce3b03c79139a96cf7dd9f927be4663c46432ef6f173313066e154de05886afb288451338207b1d3271523060299f9fadc0391f2ebc43c6d09ac893cba3b00e",
+"s": 150,
+"u": "faily/7ce3b03c7913/qbz_191.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/qbz_95.json": {
+"h": "782aa4f4f3a103adad70cbc6a04e58e61db95e6633428f93c289fd3e09954dfd697ecbcd26eb5e9cd900cb1c8c9a86799c405a5f4e97471dcba4dab5198f7830",
+"s": 149,
+"u": "faily/782aa4f4f3a1/qbz_95.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/qr_24.json": {
+"h": "e83ac1be68eb33b4ed5aed112af149f787979dc574bdb9bbabcd77f55c687e963000fc17358f48a7ecb55af6fbcd3ce2fb68f3f90927cdcd82f09b4b79645ec6",
+"s": 148,
+"u": "faily/e83ac1be68eb/qr_24.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/rhino357.json": {
+"h": "949ed97640d2f77e6de6f31b61fa1b66bce7b05beedc6f8c4c1384d124d88cb1f26ecdfd39d93c843cac82d27abed5d4d80599a84efdb69fc0ee0f593844e3db",
+"s": 151,
+"u": "faily/949ed97640d2/rhino357.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/scar_l.json": {
+"h": "870cb4168eead39628acaaca197379272fbedfbff8c34adef016c1aea7ece6810d2c373c02399b2c9d40841579ab1f117c8c8d19cb5bca2e18b1bb15655016b1",
+"s": 149,
+"u": "faily/870cb4168eea/scar_l.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/scar_mk20.json": {
+"h": "67f72801072ee68b528d1d93b1b0a16fda1c1b7cbdaf76df8ee2f6faaf671a2aee59c5dd6f735be338bdc06a8b3e57fcec27acec73a7be594a5ba3a3e84f2199",
+"s": 152,
+"u": "faily/67f72801072e/scar_mk20.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/spr15hb.json": {
+"h": "60891cd89829e06420ae974f63f8f76affddff9d52d688b8b8abbf5c84ecc91f5a21a1e967430bc4d19a15a6f74d1afa57c3d6e9530868781a81bfcffa2aa0bc",
+"s": 150,
+"u": "faily/60891cd89829/spr15hb.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/springfield1873.json": {
+"h": "68ba509fa83aff58ed7a8a6bfb01c6de36117fc72262d4f41b24257acf365a37c45b9b775ed2bc6362e7c11febae3052494671b23379f0e80d2175ac6a398449",
+"s": 158,
+"u": "faily/68ba509fa83a/springfield1873.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/taurus500.json": {
+"h": "8792e948afaaf1ddb1579e10a3cf1ddf6444584907f2881beb4cb216d2b5387f4a3cc06416785edbfb649e0059c42a77aaa85dd2b3ccee1ec4be18f49308e496",
+"s": 152,
+"u": "faily/8792e948afaa/taurus500.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/taurus943.json": {
+"h": "22591ab3b929eff5665f79a211a3385503f0841cd4dbbf0eaee9d8efcaa2dc0876c185ad4f1e0c0cf2fb096d86f72fb6e044e3572138a0f92ac78a87b498d13d",
+"s": 152,
+"u": "faily/22591ab3b929/taurus943.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/tec_9.json": {
+"h": "12fd5b3b97bf535ae0caa9884222f797ad39a3e69b83ac90b5fe56f8a536331968cba3e4f8f7bec5c49ab91524612bcf7cd03cbc90c3db59a063f42c9f90fb4c",
+"s": 148,
+"u": "faily/12fd5b3b97bf/tec_9.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/timeless50.json": {
+"h": "de3807bdea5d427c138d70f53e756c2dd8ade1f8714f74e0ae8d719618c2fce1446add1619848a4c0aeb3f3b8da4d3cb34e49e0e9fc4a7d9ea153dfadcb60543",
+"s": 153,
+"u": "faily/de3807bdea5d/timeless50.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/type_81.json": {
+"h": "337346aa7657e2a6e746db71fb202c2fe774b1294926b0a39b55a45e5fd7064e7fa414acb10c5ee62836b80da7914024a7115d0ca8386a202f9afec138b35517",
+"s": 150,
+"u": "faily/337346aa7657/type_81.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/ump45.json": {
+"h": "bb56b4381b035872ace25288cdaaf6070f95d26ea1ed1d4ac625acd5e4482024c7bc039a1efa9f4af143c421f06a9bffbd003ace86107b63d1a46c307bf1f9db",
+"s": 148,
+"u": "faily/bb56b4381b03/ump45.json"
+},
+"config/paxi/datapacks/zapoc/data/tacz/recipe/gun/urgi.json": {
+"h": "16105721351a6891bbf567c3a777ae20994cccc4ef4c8fdc2448e105f4676474a22e086783de79e3ec27fc1cb38627a24d473ecb907c587645995d9bec7284a9",
+"s": 147,
+"u": "faily/16105721351a/urgi.json"
+},
 "config/paxi/datapacks/zapoc/data/zapoc/advancement/armor.json": {
 "h": "5ab9146588921613a5b96c87132b0b7cbf187abe757f5ce03e953d6bde8c894379ab103853d77a6a9c7771886616ed701b18f32b3dd0ebea4d21f954271e028a",
 "s": 878
@@ -570,8 +796,9 @@
 "s": 57
 },
 "config/paxi/datapacks/zapoc/data/zapoc/advancement/rifle.json": {
-"h": "494966dc553d2342f6748e5d43c1fcaa8a62c4dfb1b333c5331bb91c1fa51e865e55fafb9eb171e520a8b03b017c76a5d9864ee379350a0496ec5ea4e345ecaf",
-"s": 1885
+"h": "2aab014b132299d5fd2bd66c4360a2b314d2db4a570eadc7d87163e7d7ba1d7b98fcd14f6c4c43c539207462d5117520d447b0d76422d29525a13696a91938dc",
+"s": 2137,
+"u": "faily/2aab014b1322/rifle.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/advancement/root.json": {
 "h": "4a9574ee6bfb74047add6da1ba54837f8bc7995af040093efd92bb55e52b3b73c3e85809496cf71a4f380406e91c98ca54d50d065176677077ecf5cd96dfe1c4",
@@ -686,8 +913,9 @@
 "s": 192
 },
 "config/paxi/datapacks/zapoc/data/zapoc/function/boss/won.mcfunction": {
-"h": "575ffcb7dc2dd5c683baaefccbfda27499bb59ef812f1c6aa45010d1f1815506e11860d41cb40803c4f264f043c4eb6d30a84078dbc5033861e9c4ee46eb75b3",
-"s": 394
+"h": "ab6e9e296517b04b85a97086a009645394a4aa07e2b8ebaad2536063dc76f9c12e7ae6681f5c508c57200e4fe1a92a536c334e2e80ea002d4273b960e60fba88",
+"s": 383,
+"u": "faily/ab6e9e296517/won.mcfunction"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/function/boss/won_reset.mcfunction": {
 "h": "7b396daf5e78cf9c0c49b1ad06a5da7a827b7215d8b19542d6192fdeee0ad4920fa3698b78d371f7aada148459c024dfdd45f13a578179208e08b8eb62553bb2",
@@ -1022,18 +1250,19 @@
 "s": 3534
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_burnt.json": {
-"h": "f799613064e645d59e3399807ea13a13bcc20e9579cdedfba5901a79ae2223e03249f0ef824641de46f286abbd4f1668cbb7619de731c9e42fc4ae225d4613a3",
-"s": 19097,
-"u": "faily/f799613064e6/city_burnt.json"
+"h": "02430c855cee8a5bb1a7560aaad4740653934dc18d91a658680d2bbe7a37dfebafc042710de1a203be6fb0c71dcd72c9e40077dce705a23a1aa698b2d0f6ca9d",
+"s": 17938,
+"u": "faily/02430c855cee/city_burnt.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_capital.json": {
-"h": "e837fdbfd581a25508a5d35e1a4833f5c4a8b0b587f92d7f769e2fc380e04fce1cb8fdef519d240fc4c8dad08739927adaffa54d8666214d788b5a3d2309f12c",
-"s": 15102
+"h": "ef7a7f0ae2563eda3a146794b1f3ee52e45e91c0872705328ebf9ff88fefeaf80316f3f41ce72384391520ae3bd7f3821fd6c351bc735c51bd3fb1ba2f94d464",
+"s": 15104,
+"u": "faily/ef7a7f0ae256/city_capital.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_desert.json": {
-"h": "dc7520bd44bb12e4456740b7860ea61c4227a629a44028a7104c1223f9c8b9bba2199c5a950a54f5c1f628ce13924a77e0cc298c08f4d88bd73eef01d5608834",
-"s": 15154,
-"u": "faily/dc7520bd44bb/city_desert.json"
+"h": "8a1efe111affdf69a98bb69c7a852a23f387751aaec09135d29f483bbbf44ea885ff3cd77205a6659911bd942dab249a4aa027697a9471ff379a394d12991aa7",
+"s": 14689,
+"u": "faily/8a1efe111aff/city_desert.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_factory.json": {
 "h": "f48740a439ebabc39ac4e2dd2ad0dc1e527f31e5346765df86cb6f31c7610fa5aec7f239c4b231a43dc48bfeff6a686ba6b0c062e6b93dfdab9262ac0da8c128",
@@ -1044,40 +1273,43 @@
 "s": 3825
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_port.json": {
-"h": "3eed0d3bf08b1440ff495c66689169eee64f06639b07149e3095fe0117ce68c59953d4579558f19c3518d7305859e799ebe46a6e911b1e2a72f344b830801b9b",
-"s": 13528,
-"u": "faily/3eed0d3bf08b/city_port.json"
+"h": "e33d817e8207a67af03bcb9586045aa3af4980f83ddc2a2b792ee02ffdecc5390466f9d1f362fc3110510950e64022607e05145ea347c3c28963206ccdacf407",
+"s": 13530,
+"u": "faily/e33d817e8207/city_port.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_snow.json": {
-"h": "39312cd28d20c80513198a25a8889e4f87f42d85e8290b353a7b01b5b1dd660852911a7bd94ac718d9f05db058eb96c5a235fcd288ce033772ea211da3905cfb",
-"s": 11357
+"h": "383bf19f70b7e07616a2febf28e06a32af8585a4e51515ed89a272aa8338c8fe4c0bc9c43eb768ba0dc7f451392435fa18e6bfef700d9c69779b9740dbf81d14",
+"s": 11359,
+"u": "faily/383bf19f70b7/city_snow.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_suburb.json": {
-"h": "a3df26ad793421d68ad5ac6c43f68cda231faa928cddf68688013ca4b71a8929eea285a1d76095f02d4b1ab61ad4c784ab6d4fab48029eec294956ec4ae2bf6d",
-"s": 10916
+"h": "ca8b6d963a2c0571d8b171b18025f157de79802e7f0866771bd10ed785bc4814c8ad136e335270ee0c9c15d704bb23043af599749baf650b7f0af8953ce340a7",
+"s": 10913,
+"u": "faily/ca8b6d963a2c/city_suburb.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/elite.json": {
-"h": "4649dd1d8c1c44b06cbd6e803ecbcd100a9db997acd434bef7408649feb5ee02b0b8d9b0e3208da465fcc7133d21094760af4ddc691c270bc817ffa3185daf8d",
-"s": 46049,
-"u": "faily/4649dd1d8c1c/elite.json"
+"h": "29f035d32e9ea4d769b2ec2fb3829127672de195b2b36b859a540e0329f3d2ec873afe9df81686f4283842dee6390cfc5bdb9e5dff0c35b081fb009f41cacc66",
+"s": 45931,
+"u": "faily/29f035d32e9e/elite.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/home.json": {
-"h": "37f0f150c045a362a88d656a8958dbaca653b2e592e2c89530b10bd75631602329e5fffbab8d06303d3f655cb04542e380fd1b197bcb0e3cf60eb8a9ef6f1045",
-"s": 13180
+"h": "2026b70e12ecf73d75de2ef0058b8f96e66ad9669d199420bc5d7a36cff7438f8c087368649c8a66e67d9a48776d8e016e4876165e52d3f79ad91299a9c83d77",
+"s": 12589,
+"u": "faily/2026b70e12ec/home.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/medical.json": {
 "h": "be49a9d19d7da612c71909a415e3699f088cfaa05b2d5c8fa34003e72997d8c9a6a6b2599033d951c7f7dd983d3a70fa7557ed28c4f73cc9832d1110bfe3dfc6",
 "s": 7642
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/military.json": {
-"h": "75e03a1e8a1a3dbb5c407508f2169dbb04c3e1343b6ad934a29fbd41d1288f839cb597cfa143b499995b04dd19835d55d4ed60f7bbe077fe456211ade380b981",
-"s": 44250,
-"u": "faily/75e03a1e8a1a/military.json"
+"h": "caebf6e1377f0f93ed8510da74df05ee4c759d0169cd8d6254f1fcf0328cdbb923d5ce48be8d2f71ef9d36e628ef30d9a832607dfe1413c1aafc615827854e4d",
+"s": 39215,
+"u": "faily/caebf6e1377f/military.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/police.json": {
-"h": "14d39d6948d5026a643f331e74b52b835068b832b1317ef09e5cdc94c7b8081e74e44a1f4d2f7a1ad77e3f674ef90becf8330a7a239de348627084bedfc74a1c",
-"s": 18996,
-"u": "faily/14d39d6948d5/police.json"
+"h": "c914932969ab59460cf4db7d608df85ef0065e18b640cc751df0b7b4c7807b35defa361677adc8cafb88b75316877ae7865e920d146c169811cdbde311161bbd",
+"s": 16532,
+"u": "faily/c914932969ab/police.json"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/workshop.json": {
 "h": "2d746756cc1f7ef175587564d7f7eae86d34bb087632570af4d11485bf12480be0eb7e17361b1502eb5ceef622734784976306a3f6c22e9d0a1dc4fcaddec0b0",
@@ -1502,8 +1734,9 @@
 "s": 36
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/air/come.mcfunction": {
-"h": "a6dd125c3b0fc56c069eeeb3dc050d0e71f377cad0e23893e575b5818e40aa9cdb8b03df36e50ab989f79bf10bd5bfec77366a9da186272898ad3d94c1e62b4f",
-"s": 529
+"h": "5442cb4d7767e283dd448b949bb0e4ad7bdbc0d74e73d88aa7b7f0a3a864c737dd3c0bbc6e56b823f3b4b57936511d873c0afb33e59a4ba1bdd26df9673c0e69",
+"s": 514,
+"u": "faily/5442cb4d7767/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/air/dead.mcfunction": {
 "h": "cc8c9fe42133900f610aba9fc26bdc51b50e5649eaaac4b8608ffc5bdb3c7eef1e4fbfacc953e4864c5a9ae8fc584e416421a7721ebf2c7312cb7001053032b5",
@@ -1522,8 +1755,9 @@
 "s": 937
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/air/mysl.mcfunction": {
-"h": "e98f3faae24a0c355423ced6a7018cede81bbfa595fad8c7f0f198393fb46c7b20b2545da12f4aabf212e8cb688e59fb2b41f6170c24dd05a770c3d576b28890",
-"s": 299
+"h": "67b8728ed509c1745f00dbd234a5747aae110040157adedbd1a8ffcb965a8a856ad5602ba9103ccec4e5da8225babbbb2e6e8f7a66baee6a9c85c9f47297a265",
+"s": 284,
+"u": "faily/67b8728ed509/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/air/run.mcfunction": {
 "h": "5c73f6597fa1f8b3437517cf8671cb9a5987cedbd2ca6c9ff1d78a88cd714a22f033fc901fb8b58be136b40175fda949382ef29d9bf5ab586c34186e97017f0c",
@@ -1534,8 +1768,9 @@
 "s": 485
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/bridge/come.mcfunction": {
-"h": "afb60b955520ccd7e7688d0673dc9cf91e8d4f66a4a17fbc03f78b7ac53707c558f7e01e2e44092603be35c823403b9c4c30d345c679bf431f93754525740c3a",
-"s": 524
+"h": "a3ae65ccc0d6e86cf2bf78e28fc6f1b6756677dc62c5ae825565e5d9175a0816ca47bb6fbf2f3f2cdfcb1ea6d83db872242291bf5309d4a210bca48b9d438436",
+"s": 524,
+"u": "faily/a3ae65ccc0d6/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/bridge/dead.mcfunction": {
 "h": "e1285ac630699748b3e1208bfd74afc37f6a5add25a45614a54456a64ca9880e288530ace772359accba0090e23c7d338a96813e01cff930f37c46a52cbbcd0f",
@@ -1554,8 +1789,9 @@
 "s": 825
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/bridge/mysl.mcfunction": {
-"h": "2b9e6d56faa58764092da3210c1869bb2a1f56f050abd41ba2814a12fe73aad45dbf923410cabef2f0ed15e656945932dab48364f70e565736331821607535b3",
-"s": 285
+"h": "0bdfc3b896c80755f963f97dbe980eaf9dccc02e069b32fb53fbe25d579d5e5e1213ef66474166a46980e663cac799e2755688a5ad86b71e36c781e501ae1a06",
+"s": 285,
+"u": "faily/0bdfc3b896c8/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/bridge/run.mcfunction": {
 "h": "e26589728cc1f786e6b16f93c3ef6a0423fa3d435a0964d89273251c6611d8cc488626c745a3cbbf941cdb5cbdb828da7c8567c434d3457d485d3f3391748bff",
@@ -1566,8 +1802,9 @@
 "s": 498
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/cerk/come.mcfunction": {
-"h": "880dc2b2a12af0dfc93ebbf2ad39b4efdfec0e069c0b6479dd8c4da3f35d6aa888cbd56a297adee1fda36a4cc59f1dc8895bd695fe35554fda0faedf1bbafc6c",
-"s": 514
+"h": "f5f557396c128a811a980be4d4b433afbee263c9b9661252876f0a8af10f21f9fed6209f61b06fe7a1d5803865a8f75d194479e6e2616df24a4866df0428b9c4",
+"s": 529,
+"u": "faily/f5f557396c12/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/cerk/dead.mcfunction": {
 "h": "2790a6e2b1969948846b613c7e2d946ceb600c52601fa13bec7644d248d93164e6b2f4403ca2f241520e6ab03cfe44175178a1386ca2921493876c3964061965",
@@ -1586,8 +1823,9 @@
 "s": 931
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/cerk/mysl.mcfunction": {
-"h": "5303f9989f3513d81ab11fbaf0880eb44569b379c5424736e1ef1d20e7b2f887be9ea576d42e2eddf4a2012b51ebdc4637e42f13fc22cb72c72892756dc0f419",
-"s": 281
+"h": "e0e709d171a36949299963ff81ad46e3ea4847664c0d4c169463239c322941ad621a7aaccb0e2c30d7ca236f8b4462aff6f7f5b5143e2b7430d6a18e94952a21",
+"s": 296,
+"u": "faily/e0e709d171a3/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/cerk/run.mcfunction": {
 "h": "e2bc38e635bbe8c2bbc943841d2ace18759b28481eadf3f2c6e22ddd97a824d5170137a8a6c4449e2a850ce2d274c9adbe246b0ae0b69f90a7fe0cfdafe88684",
@@ -1598,8 +1836,9 @@
 "s": 484
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/dk/come.mcfunction": {
-"h": "6e8867bafba8f25686e30539416eba26cc545b42cec3e60814a452dd5b9c495b775303c4834cf21452f0f3152cb1b1b19b390a64f18ae578bcd905764b6cc431",
-"s": 515
+"h": "f8ce3dbc96fe1c0c923971caba7303e928d6226cb87bd3faca080a9b37c99b902ec9b44db84ca013b10da601c7458651ad023589f9be22e3c935ce47d5e7d787",
+"s": 513,
+"u": "faily/f8ce3dbc96fe/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/dk/dead.mcfunction": {
 "h": "160699c3a73751c7d26e61ba96a409026443afc0ff9e84a95bcd376476d28b10f1cbc95512758c93dc6e7930b861e337a247e4383e6ceac7d4ba3aa72463c3c7",
@@ -1618,8 +1857,9 @@
 "s": 1410
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/dk/mysl.mcfunction": {
-"h": "daca68635136989d3e673c1529e340daca55af34c42d9dac0a066f8bde352bfbfc21a319a16614415e4e6210f6033e62c16fc0ef597668fa7006371eb3b53506",
-"s": 292
+"h": "d116f8e8651adaf09d28f3f99e88aef166fd44c3f562d45f91b9afb98cd28fc1606652b51f136082d02c55ba553041f8e4e80a543461587dd4a73584c171cd11",
+"s": 290,
+"u": "faily/d116f8e8651a/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/dk/run.mcfunction": {
 "h": "0010ebef293d70b3edd6faed9b928d69cbf53a838872ebaf1b2ec06012257a870c874aa49ea15c52e9acca9d5c6c6fe027e851cc74bd164d02d861d1f0f58b7c",
@@ -1630,8 +1870,9 @@
 "s": 474
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/gorot/come.mcfunction": {
-"h": "1b3e261d9d915107fc9aadb536d8c404ec1affefd8525e72eaba384276c5df6666c2cb97c6f872c9a01379fafdb08f2f967c01264ddaf46d45dee20a51b66f7c",
-"s": 551
+"h": "bb7ebfeb8722c00bb0ab90b147ce9f1f80285ef915b9743e8613dfcb1baa9ecc1fc3de1da12a99fe7457f9dc8e94884c4627dd54c4bba7f51cfec7e91c3e52e9",
+"s": 534,
+"u": "faily/bb7ebfeb8722/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/gorot/dead.mcfunction": {
 "h": "b3fd2a5dec37b6973adfc0a245576aab4dece421fdfc0ff7ccb22264fc637cd80e2545905766e7263ee59d2a58eb39412a47389f8e35d8ebb75382607a3a1f32",
@@ -1650,8 +1891,9 @@
 "s": 1037
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/gorot/mysl.mcfunction": {
-"h": "66738999dd3fff1352f62d7be53f264dbebbe5bd4081d16a7e01b443396ec81f34800ea48d0a5f36ccf7df519da40a8b46d482042ad717f0976200797f6e9dfe",
-"s": 311
+"h": "6fbdce45032d6e40fde03520e6ad525e9691c6e1e6e7e35a053b6f5894500c1a9b075725bb587d8e3d378bb86e0f6f374bccfa7801d6be488f0cbbaf26c22bb0",
+"s": 294,
+"u": "faily/6fbdce45032d/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/gorot/run.mcfunction": {
 "h": "58a756d2f11a428fe20337fd408f2ad33494b23fcdbf7e027f0708b3792fc55e7411e8bd18c2cdb92d69803487b0fce620bb7e1723a35c92eca74812e61b6dfd",
@@ -1662,8 +1904,9 @@
 "s": 485
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/hosp/come.mcfunction": {
-"h": "aa2ccf69828eefa750774c52162dc0f1b31ed7cd333e57b38eaf28ca482a5321941a660ee37004279b8be051039ba892badac7be4122819383a8571f06b329c2",
-"s": 542
+"h": "eb4a5651cfa2d18f8522c02332db48a6325a8256733a46a8c21eb1f0893cbf5456e80f80273a11e3608e32f5f1b405faef1efd71ccd11ebfc62124d443c56252",
+"s": 528,
+"u": "faily/eb4a5651cfa2/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/hosp/dead.mcfunction": {
 "h": "62f70fe0abbe2318a9db21430bc3ae1a1f82751fa2a81148dbde7f095f0496c72fb35e853de15af0a2e78b24abefd8229a34ce9dbeab8d9fd0a6226fa7a02a56",
@@ -1682,8 +1925,9 @@
 "s": 997
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/hosp/mysl.mcfunction": {
-"h": "f35131659ee28131863be3ad0c27736e8ed26a21fbd936c0e7e34b90cde576faa72e9f7929b3444bf05092269ac92227e200d7c4cbe528e94eb89bb1291ea944",
-"s": 309
+"h": "417bd80e847abf382112d5f61b18a81160ba9d8963b7d621d4a70ea5b4d8fe941aadbb44cbc57a42a0a485a930b7f4d464a435dc411077c8c6b67c00daa29679",
+"s": 295,
+"u": "faily/417bd80e847a/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/hosp/run.mcfunction": {
 "h": "67a909214ccca70ee88bc5abe151c5dfe29f831f50e0fbf8d2dbd73d5945fce88f483a931b77e8b81a6a4d910c935f0f3ca333ffbfcb2a8852fc7f7d80443b71",
@@ -1694,8 +1938,9 @@
 "s": 486
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/kpp/come.mcfunction": {
-"h": "087bb81dbd2dbc7cd6e0acc8a86cf249798764879efd1f5e7f7abb9479409ffa621c3ce5a479c5b4cb1eb0f070de2c84218ce987028045c334377eca2996b92c",
-"s": 507
+"h": "91ca347b88c2933d41b79970156c64ab818fad6a3b6716189704c00a7188448ef792d2dfbdcba9ad9d8e37a952d2cccf4acfd611658a0fd9ccbe3df8ef7d80d7",
+"s": 522,
+"u": "faily/91ca347b88c2/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/kpp/dead.mcfunction": {
 "h": "0548096e3601a4bbde738f45ffc4496a2a7d4881695539422e8d3cf93b398682284117085e3ad2951cbcdfc4a60d3313910620402f67601b207eebc0e276da03",
@@ -1714,8 +1959,9 @@
 "s": 1146
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/kpp/mysl.mcfunction": {
-"h": "4fd471c42981055c5d82fd63adf18a24c34bea983fe6c687580f72733c47e184c9386296a9521ac6ce11d1ff4a342fdc0878e629db71b86dacf08b07ab475756",
-"s": 279
+"h": "84ad397a9158f6f729f5d1ee0a5783d4f517b6004501c064fd2da773d1008f0aec804d440c96ee2ba694e5bce225e9cfad98c61f90af1f4fc6864a554b2972f1",
+"s": 294,
+"u": "faily/84ad397a9158/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/kpp/run.mcfunction": {
 "h": "194e0fb915857ee8dae1afff2593d370d7f618395ba0b3d151634a9423f4395e8efc9af080847a54ad2511a862b2abb7c78fb4408bf41fcd825703356e6122cc",
@@ -1726,8 +1972,9 @@
 "s": 494
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/lab/come.mcfunction": {
-"h": "99487e55c817521125371e6eff0aea6b7942911eab9bf0f08e207990361887ed7b4656cd05ba421bdb8a04ffb8558392b6cf87b950d322ec25a73c766788ab4e",
-"s": 533
+"h": "4970da637995f15de6623e37204f14366ae9fdf2cd2d8ba5b450d943b754756e58ef710a34478e7208b279cca64bed23d94e04d860a012f4dee39925909ceedc",
+"s": 521,
+"u": "faily/4970da637995/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/lab/dead.mcfunction": {
 "h": "b4fc2e5f75af22f38d4bb0d4d641beefb4dffceb15b3f7e264f3a3d2607171cd39f8b8b34f1cced903f05dcdb11f735409d452b83032fe183a725b4ce039c37c",
@@ -1746,8 +1993,9 @@
 "s": 833
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/lab/mysl.mcfunction": {
-"h": "f29298633c3291e45f01f45dc38c48ddde63bd1d98c4d29bad3d856e664b81603d5bd79a24355ba7c9d651352b06ee151c740a0331e90cfb342f54e87560117f",
-"s": 305
+"h": "33aa2fcd9468dae5ebe755a273664a31ee64d832c8aa00bf4e1f4617b245164ac39127a1d674190ec6137d7b364735a2237c8abf9b80ffc4883a3da4ad6f96ba",
+"s": 293,
+"u": "faily/33aa2fcd9468/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/lab/run.mcfunction": {
 "h": "ff0c1aa0ce8524a9b12a46b9e54e2eafbb3edea332fd65537c76e6e97ceebbd4b082afbc694e964cafcbeb160c2bdba0d987d1dae0443af1e880993bfcd0cf2b",
@@ -1758,8 +2006,9 @@
 "s": 488
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/lager/come.mcfunction": {
-"h": "019d267e362d302181b4adc72b305c6bd9249d825a91e0fc246c104db00fb6b0cb3595646ada321e5701a82d79284dcff4bb55810790d63e47cc93f70445f638",
-"s": 549
+"h": "2aa4f508ac76a28b3b78d9ca3108eaa64f3164ccc7d61622da18c9674472fdbc9f89c25ff45b88254b679a10c5184571b9473074265e4ea8bc220708e6c52ca4",
+"s": 531,
+"u": "faily/2aa4f508ac76/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/lager/dead.mcfunction": {
 "h": "ebb58dce269e03f54831372ce81b4c795e7d7e446e3b4e0d4dc495afb09012ffda34a5d3b41249b732ff57b40185c06ecf788f9bd4fe7c1fde5cfb58522d8113",
@@ -1778,8 +2027,9 @@
 "s": 981
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/lager/mysl.mcfunction": {
-"h": "685c059d479b8a0a5a098141b05c6d582039a646dd16e3df56324de3e3d10fae9b852eff8c6c6c8f7a6e63fce8c3f04e8108a5a70e17c0ee9d668e4ffa527740",
-"s": 307
+"h": "1287409aa9b2d8cdd1429228f061c322d452ad5aa74c84923793f1d18da07a031dca36d1fc51189853fc850b70376b02da5bf1ec0d9c9383a36abaeb31bfe339",
+"s": 289,
+"u": "faily/1287409aa9b2/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/lager/run.mcfunction": {
 "h": "85e2399952ef0007c6ca27ee9da7e9abcb2da109326a41ed7771a1dc8bb2f7784824be10438439d6e02a03e90b76162e0d7bb4cf7276fea0dbaccd83c184d213",
@@ -1790,8 +2040,9 @@
 "s": 489
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/pila/come.mcfunction": {
-"h": "ac81144dafcb7df8f75567ffd4f0af44c126dea7a2b2f9a08f1d166590795a89ae1d97837f7fdb9ccb01ad35e572b15ad84a52e8c5b58047944fe8cf467ff0d7",
-"s": 527
+"h": "52c772695a7836518447287df81b23be7c7f0f157e8653160fc706737aec8a6233a46bdb20b997aa0324ec392a50dd8044ba1c103b7ab8a74626fcdf19e8128d",
+"s": 502,
+"u": "faily/52c772695a78/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/pila/dead.mcfunction": {
 "h": "0500364d8a8cc508bced04c871e053e26b0af33b2bbe5393ae2fbe5635e75e9fc6ab4c01e87fbefc6751cb3ee505ca51b27ed07adf5583a840f8193209bd8399",
@@ -1810,8 +2061,9 @@
 "s": 1147
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/pila/mysl.mcfunction": {
-"h": "539d3ec17fc7584040ea4e973489cef5b7729f5957d97d8efc47e2e90fb3e6f960d9fcf0afde7c8d34bea517d9684c4b0b416b7709938d54c8f1ef06453eb36c",
-"s": 292
+"h": "887b29cac9ea456938bdff2cf53d643db9a9bde6430d9e8bbaf8e91990b6ccaba33f8529a6463d8bf58a91eb02ebb9585f51bd96ed332768548ac48a1f2cc1e5",
+"s": 267,
+"u": "faily/887b29cac9ea/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/pila/run.mcfunction": {
 "h": "ab7b487dd12a14327104399e6d48b476490c4d966b7d90a9bd9c439e70c59b1a2c5a1f476b62a8fe40bee7e21fc53d5d9123a64a3ac7e7e5365c2a103c61e6c9",
@@ -1822,8 +2074,9 @@
 "s": 484
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/school/come.mcfunction": {
-"h": "02935fdf8e8594f564978b618075e3a545e4c39c6be7fa7c72dfea3ecc638c5a0e7baf3f62a15cf67041c8bc829c79025a22c23e845ad29182e6b644205667a1",
-"s": 556
+"h": "83499d15ec62c54df21d78206b261749a9235821ba2c91d3e70d3ab7288c379010e11ff9a72509820e25d82422959de2f3ae529d5fc647a400a8fd41309e317e",
+"s": 540,
+"u": "faily/83499d15ec62/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/school/dead.mcfunction": {
 "h": "ec688a1034a71b3ef8db88bad5f436b8fb843f5c3d5de31d4ebc7e103c4d3064a8d41adfd087f0d14b1d842e5242cfc304e621c12caabee700eecdcaf3374bb2",
@@ -1842,8 +2095,9 @@
 "s": 1227
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/school/mysl.mcfunction": {
-"h": "33f05dc0f5f78ad6a6ba3decfb4e7449c8dca98081966e33259fd833c4f278d6ad32abc964f4e9a61c36a520d4407379bf80d624139f48c75c40095ef590992a",
-"s": 311
+"h": "890ecfa996b8ceb0c413046a455fcd8b5f3669cc4937de3ea22eab4028e06a2841c386c76997986cfd0897a323079a13b0965ae6f31188424c025d5e8438a539",
+"s": 295,
+"u": "faily/890ecfa996b8/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/school/run.mcfunction": {
 "h": "913edaeba5842885da4bf1a0d844817d68954edbeadb8691ce817ca36aaebfae84a2f26163fff806f8286068d23ae1d77fb5661400eb8a2ec252ab735c9697da",
@@ -1854,8 +2108,9 @@
 "s": 492
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/shahta/come.mcfunction": {
-"h": "34e618553e3f0ec3d67c4ad6de6ca59fa7a28398a03953ccd995b487bd5ada50ab2fddfc916ba6d5e96583d926893e1a245879c4111dd063cfd7d32c339860c9",
-"s": 541
+"h": "0951d561989457d509a637866f64cd7da73d0f6be37438904e5cc8a1a832051df39b22eceee4cf634c03b1418691a3d7e91eb2e8d0c356f19d27ce8a7309c02e",
+"s": 531,
+"u": "faily/0951d5619894/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/shahta/dead.mcfunction": {
 "h": "f905e82e334dd7c96ba6ffa54ba51b9f46de89ec5cb92455e5a00b6ffdbd9342c7e5a8109d5eeb183539bb31310589f3ce37349b4ecd555c0c7f9b32324b5963",
@@ -1874,8 +2129,9 @@
 "s": 992
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/shahta/mysl.mcfunction": {
-"h": "e022f1b8f6fffdcd5859cabc8f884a0f9938e803e1820d30a167cf9957f46118dcac4c46ee40d91517106d042c67b643f2892d1199f6d25c74aff63be659f9c5",
-"s": 294
+"h": "4b9711af0313d345d89696b77b03f8aa73f1e8dedb2065bd7cd09c4306dd2b34f4ee090ba3d815a77644adb81600344c4041dcc98a733d1f369340fef6980bb2",
+"s": 284,
+"u": "faily/4b9711af0313/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/shahta/run.mcfunction": {
 "h": "567c6a77080d073d17f03fd04121712975bfa1b06f66aa3f88e3f2c70c1cc516f9790c9780cb0b38caf8f9ae87e3d6fef570ce970f73a2300807f6b7a8462199",
@@ -1886,8 +2142,9 @@
 "s": 498
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/stan/come.mcfunction": {
-"h": "16fcb356dd7917eb84dcf5762941f15b742cfe7e9f73403b62fa8da4a508b543b8982968d5bfc54dacbac279ff046c1f2c67d06a5658aed0b93df77e0b10434f",
-"s": 506
+"h": "0097348b727a35445995ccbea9826b6f83ee3276d6b4c159870751d26b20f34000ff32a5a424d0a60c8450644bc62e616daa73289f127c357484237d5441c0c5",
+"s": 521,
+"u": "faily/0097348b727a/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/stan/dead.mcfunction": {
 "h": "f48f251990641537955cfda6d005ccce2d516483137418742e7d3261066bee5552effd954d81b507983c4a667a0829d9d25b2dc91e2d434bbe73f59e8f7f9cfd",
@@ -1906,8 +2163,9 @@
 "s": 852
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/stan/mysl.mcfunction": {
-"h": "a2dd5b9f93783c72128afde7daee035ea6b9ce98a9a75af3049e75d5cdb71f9e8813cc3a91e8ca98d97d8667c18009ba4e05a5fe4a7d99de38ca5bf529c7e9cb",
-"s": 271
+"h": "c4980d2804898875e8835597cbd1a66fa792eb1b690af1c9a0f81750e28fcdec4a54bc428236084e78b975ebe8fb689680dcc09ffe981b24603ff4c780dd4185",
+"s": 286,
+"u": "faily/c4980d280489/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/stan/run.mcfunction": {
 "h": "c593adb031a9c23eb0f8c076f54ee928aefc59580e705d2ce3a22ff6f44240bf8942f63aca0db41bec83f3bf32758970a3ebfffd6186c3fb8c14641a8800902d",
@@ -1918,8 +2176,9 @@
 "s": 486
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/vyshka/come.mcfunction": {
-"h": "44ac93dbf98fb278fae66ec082ab56d23bb1767e8a9f93ef820ec47436b353d1916f7ae2d4e1cc81756235b15b90792db1a540ccfa2ca3a6a85e7d5209944074",
-"s": 565
+"h": "00b18c3cdacef669e8be74521c9717c6dc087bc2e16c5252d5f62804c322d6b2f9f5e09e5e1fcd76b57ca5d663376eda5fcae5d7c3cd903d858868ef89ef8b5f",
+"s": 536,
+"u": "faily/00b18c3cdace/come.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/vyshka/dead.mcfunction": {
 "h": "b438aa7e4f36eee40204e24b0709aac97e0a21f72994dbbecdb6b4fb8a9553ea48ef24c452071b6e6a2b1997389f268513444d5b8192730c7307b0fc87d68308",
@@ -1938,8 +2197,9 @@
 "s": 899
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/vyshka/mysl.mcfunction": {
-"h": "fa642938d8bd968b086fa02ead2a51d4a087c73cdb7b21abdf7d09661529e3df3c23d5ae62c1d0401e3801a145d63e52240f5de43570ce51aba92d06abbf3542",
-"s": 316
+"h": "04791e9b991724f930b3c9f410a2dd5a13e381fa724a66bdf8ce58dbfbb65ddbaa80470eb4c969e5e91ea9d08ea85010187a0698a28f972873d3892486ab2f90",
+"s": 287,
+"u": "faily/04791e9b9917/mysl.mcfunction"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/b/vyshka/run.mcfunction": {
 "h": "98a17d40a908d31d512e7e995494501fa3e692757622538b0b13a1ace9cd8ede9b435993fad68283766966e51d8484eb18ebe8d3190b31b0a877e1c045c0b843",
@@ -2848,8 +3108,9 @@
 "s": 41
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/infect.mcfunction": {
-"h": "fdd65f6c51d8ca0debf538a7efc29ff1d6ca70c9c71d0a37a5fb2e9fe8373fa5f46bdebfcdea1d3f59890ff97b0880892088ac61a30e417a849fc25514c9a886",
-"s": 436
+"h": "0b11f967cf5cfe9695cdd37a9a7dbbafe8e8b0aa66fd55304af36a819371b9268adb40110885c34aed0b493aab006ab36a5ab1ca2ac9aa9a1691354a11f0ecb6",
+"s": 333,
+"u": "faily/0b11f967cf5c/infect.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/kit/book.mcfunction": {
 "h": "d7d3835b59c8a89e22463f525b6cfb450a14e1f3957e6db13975aa12de7dfc7d06aa62b19a342eab251e105f001120e083aecf788c80415a9e7367498893d0cf",
@@ -3536,72 +3797,89 @@
 "u": "faily/b78f4e559564/samolet.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/air.mcfunction": {
-"h": "dff82e449d971e6e6065b0e339ddd1c98a724f740c1ea9e2ff322a7fdbbedf53188ec396661e3a58f3c05cd9e35f199940f6a8f006a46afdeb7eb2f97214ce92",
-"s": 396
+"h": "6b74d8d72076e8c98f7a2d02476b523a8a967717c4b0fd1a3d0295d4bde33b5f05049e2cf8b9e2b34925a99db64474a48f92c8f79990cd67f94cbb58e8d15ef9",
+"s": 290,
+"u": "faily/6b74d8d72076/air.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/bridge.mcfunction": {
-"h": "06d846d6499ca56fd35c2986c1787f3ef36c9ce64de16214846bf8197c8423d1f8099935df49e1814a67d1592097bb23ea4b8f40b9b4a9b76ea39fbf22733518",
-"s": 395
+"h": "88753df910e19888b1057d7c9aecccd52d3b79a9d1c7822cac32d33cf6d2180fb2936b0379dc668213b937873b0a0b0811e832ee7629e71960f684e1d983aa08",
+"s": 283,
+"u": "faily/88753df910e1/bridge.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/cerk.mcfunction": {
-"h": "1ae283bb857139f3741b99c293afb75b20c5bed7c37c96424f35c291589f6600978c51c7c770460524ae619988419cc01c8a1e3fd77cd0ab275565a6bfe9a561",
-"s": 389
+"h": "4d17334b126eaeca77b7ea3ccf5103d33e3eafa9093b4a7de7f3a27c9a28a1d229cfacf3dc0d7d231a5e41c1c99414a22c125e23c0495d8a076deade6c91dcdd",
+"s": 285,
+"u": "faily/4d17334b126e/cerk.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/dk.mcfunction": {
-"h": "6c547f140c6df2ddc7a3a4262ead9e8d6a15968e0ed59b462adb7979a8fd0198e6975d26dc1cb818a8b8102a9beb392574d6ebc6e95bff144b40f8e604d7476d",
-"s": 381
+"h": "822803a85722ba099b7ae9005d51ee824c2a9e1dc99c153074d22dee8355440c870149257fb84d410bb06870db0dad341ad0764c056e4145746ccbefd14ebccd",
+"s": 296,
+"u": "faily/822803a85722/dk.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/dom.mcfunction": {
-"h": "638609afd36b2308381a82fcf37f09a939ec3e6d7d4007219566abfcba44f65c7766eb1d9724a54ca56490cc82010d121b5882c879fb05d4ffc040f5ad6c4748",
-"s": 394
+"h": "5b8d444ea00bc053bce53cd7b0aa4c7d452519a70236a98e9946b9080b948fc189948f7f1170fd758291049b2b9155b18669a59dda6733bbe6bda04e2ae8ca53",
+"s": 276,
+"u": "faily/5b8d444ea00b/dom.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/gorot.mcfunction": {
-"h": "3895d8c6a213810966ed99ea612a03123112c586954dc8382d1db844a409507c7aabbc6eca5c4b78494cacf2725513a592bf9f17e5d65285460b855673263203",
-"s": 413
+"h": "336c56449b9745f956afec31d591f126a160746f1afeb07505913b50903ee3efd4a732972ff0e5bc898902521e7313a63a45c9f9cc25526d0618401f20f6f05b",
+"s": 290,
+"u": "faily/336c56449b97/gorot.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/hosp.mcfunction": {
-"h": "e56dd3dbfb5867ae7b343219f20b68903e325d8d7018a93625b4cc4d10aab7ec945917bea12be9191db1cf3b18105d900ee4c1ffd141a7a4a3b20919179576a7",
-"s": 441
+"h": "0af4e9a94ff18cda093ee15287ef586df5c0ee0dbe81692b9a260e7a06f19a0b84e8bc9d743aa674a3e88196abea724735821ddbcbf87d992fbd67e87589ca36",
+"s": 283,
+"u": "faily/0af4e9a94ff1/hosp.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/kpp.mcfunction": {
-"h": "5c9c774372568345b6e3807915aa8ddad3a4f954f6f59e5f45614f557be79327138fede0da14ba19dfb8d1e2f43b1b17234370381eec231b95aa926124ea080b",
-"s": 349
+"h": "9c520a50262176bf94ea4ca29d92a2d6d4c423ef882ce708f4a2ff5bc38826b9c8aa81018e9e881ce214fce724eda6ed67eecf6389c77d09a037f85feeba7e0a",
+"s": 291,
+"u": "faily/9c520a502621/kpp.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/krysha.mcfunction": {
-"h": "1d5fef6713273c3fb07e9ee6f27a3cf2aac666bdc096c4867c5b8ca8a0e56a5fff45d1b5ecb5d8a900befe4b17b79767c57d886fea82d4fa2ee857ad14f929cb",
-"s": 341
+"h": "61af2d91db76ea341e278b111a6e24b4244d895cf4bd70ed69177a37b52ad789d016526d8d558c156d2f7be36054b4ddcfc0721035f057df7b47917edb8381d4",
+"s": 283,
+"u": "faily/61af2d91db76/krysha.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/lab.mcfunction": {
-"h": "565614f89d83d0a4cb924485fa95452ef2ebffeadbdcb872d608e162ccef8072eaa01f709269b741e45a98e91a1b6e3b8444f4584542ad80e01d2dbdaf3f04c5",
-"s": 418
+"h": "5b1a7a5266bc13358d4c8c39677f9116420c66ea4d65d24dde67ae276646f8dfccee344a738b009f5926d1dd70a012604dde8b70bc5adff66ed33846f47916c8",
+"s": 291,
+"u": "faily/5b1a7a5266bc/lab.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/lager.mcfunction": {
-"h": "346889fceb7c62398fe81ac566c8f0b2c8fda06309a410006344f91a74080456b37348232063e67cdd2e88bf3c114825fc251683b384f0a69c73ad8c5687618b",
-"s": 400
+"h": "651568e402d0c0020fbeaa71a5f3f7c8239a4e687460604ec43b740a07c4de81201eb9e3b0a7fb6b69e24a6a17fcc8cef522829a6b5f0cefb881eeab1f2639a3",
+"s": 292,
+"u": "faily/651568e402d0/lager.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/pila.mcfunction": {
-"h": "84b6edeb716ef2f85b7d028632eabdda1ac30e7a97ddf1e5fb1d6d5dcb5f9675e0dd80e86ce09c630c5ae90a47353edabec04a3c9ef07bef2412cef2c5fea2ed",
-"s": 415
+"h": "616a5271d001e2e32bd3c599706b176fea739986da52f8f3b3afea2eacdb452508dc6121e61c43516f7e7b71f2f78aa1cbff946d6ae05e5ba7e0e4ea28eb94e7",
+"s": 292,
+"u": "faily/616a5271d001/pila.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/school.mcfunction": {
-"h": "4ce6109f72f05aef030a4fbc7c52ddc8bc853d300e14b2892d48cd26e2c7483efdd735b09357c9bd30469f59924c89ecfbd6c799f351e67261ff0348d7809526",
-"s": 381
+"h": "e0eda5552c76c3c517203d61985043c471c55caa421da59ec3ce7fc5c27d1a9017645c6083bab4ac0798845c20a0a7d0249cdd75c413b8a9b1e0499f7f9f99e6",
+"s": 290,
+"u": "faily/e0eda5552c76/school.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/shahta.mcfunction": {
-"h": "295724b56d82a7c51e8667fb5e2832beb4d8385a680d13593e311ad103ae9d5ca0de0c3add0dafafbba28fba36ed17f04813e9017d62fce308eca8d9a4309e13",
-"s": 359
+"h": "076e13eee173106f0533b7aeccdcf3762f38250d2c29133badfeef2c55e37bbfc43bf22e03ecc4104c1c8f45a6737a6add0460aa336e4048b7a69a53d3cd3541",
+"s": 285,
+"u": "faily/076e13eee173/shahta.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/sq.mcfunction": {
-"h": "15b4876259ffc24c19ea70396c1a1bb8ef35b809931d1cf19c6cc69bd95ff596badb5c95bc0711ac931520e0da992e95e94c81694c51c9f8b7ef1ef615ed7da8",
-"s": 399
+"h": "0d9f220e72b10e1de04949da1bafec3590e72d6d49f2b2ea4e8d82e3147cdc841dd94b7e70a0b06e0a49535c357761584a335a943c5716a8d0204408d6b9f9af",
+"s": 287,
+"u": "faily/0d9f220e72b1/sq.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/stan.mcfunction": {
-"h": "870a9781327fa9e3621dd93d6ad7044f7dba880238f4444c6a3a68680b3a19a29989a7851f1df3ad77094fa74e1982c59146c8c620de39f8a94d3b6a4a925704",
-"s": 365
+"h": "54eb0f9e44fff48de9587b6b32b1d2b8ed5ff76a70fcb10c89fea038186c94bb5e8e0ab9a39b0045905b7497620109ffabd3ffb77b9080cc0fe10e5cb47e2e61",
+"s": 275,
+"u": "faily/54eb0f9e44ff/stan.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/say/vyshka.mcfunction": {
-"h": "e25ab4f5986685da253f59a6177bdfaf1858110d426e75d73529c1ece682b894fb8f6053c76a5cb2e8b90fe04a3195abb81b329afd9c5decf52feb859ab9e325",
-"s": 339
+"h": "0e4fa63f88229ef9511e8fad71a596b6e0b34ea376b2b2d68049d8e42a60d65fb10938bb0072af3a35e034ce5fe4f899c40a120e36873cf1076edc00845f270f",
+"s": 272,
+"u": "faily/0e4fa63f8822/vyshka.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/air.mcfunction": {
 "h": "36cf395970a4b0ad47ee68fdcec1dd378597259f7acfa5240f073cbc9b31916932c5abb98ba22fd762f3d4765384aa2f8233d95fb3c696b6bed3a04b1814f843",
@@ -3612,44 +3890,52 @@
 "s": 773
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/cerk.mcfunction": {
-"h": "4b1615ae7973a7b2008a18662465045bdbd84cbe1f9a97244ffababbda49b186403eeed565d49d5f0319b8e500df04ee59b50f07a525b558a0e4d22691bead90",
-"s": 933
+"h": "c4f56f5eb26f0169b1c3ac298d8b2bdec3a294956dec64f508e1dc9fbf70c09cb819c5c1f28385149868c9f05f7ea679c66aa21c71bfbd58435746665b4a3804",
+"s": 919,
+"u": "faily/c4f56f5eb26f/cerk.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/dk.mcfunction": {
-"h": "89f33bb53b9669aff4d102984dfc9f67e9826cdc6b98eb68f50852ef5aa4e7bd591a39234797222adb4dfe19fff0e6c2a21acc9f4bb06ab8a413bf4d8b11dd31",
-"s": 951
+"h": "d47be99604e0035bf267d6eb1287f6e50ec8c57eed25a4c9bebd10bdb5d3a99d021b9809987fb8b209e5eede1326c6491e19d8a50a6ec352f00bd6a3ce97b110",
+"s": 915,
+"u": "faily/d47be99604e0/dk.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/dom.mcfunction": {
 "h": "17849c6231a9cc5f240eb61f61764fd3ed4dca27eed2c6ff3908839d4d6a44b6446e2b6854e046fac6633782ecba7899ddeccf0beafd70d7ba46d9ed7523ba23",
 "s": 762
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/gorot.mcfunction": {
-"h": "c02aa2f78ec5e064c8a9209f931952e665d69c03cbc59dba7adcdc081840b4b6a9ba714ff0a7e7f528266ce42d5d3210101c0e6615fa0965be42d78ecdb1ed9d",
-"s": 938
+"h": "8729752d4b564eddad7766efbcbcf6fbba516e56584a3e9e76e7d02e52f922a10127c3beefb94f62576d5f50a2ba7e9991d308e873d8c4d4e0da20d2b7bb3031",
+"s": 922,
+"u": "faily/8729752d4b56/gorot.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/hosp.mcfunction": {
 "h": "86bd222a4324f670328aa7a74b4aab8bd85ed2e93f004ab0e762c1cf457a3c194a624215334d2cd85397e2003f39f4379286af5eafae85cc8985411864da734c",
 "s": 780
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/kpp.mcfunction": {
-"h": "33bfc163777858b3b278341e099bb39e79d861b572f18d8338ee9285773b3f4743986c8e1006cf3877d9b6a3504ba46f2036c4128a228733a606e8c3923c1800",
-"s": 985
+"h": "9645f5bc0e6d6d1f0814acad528db3489355eabd3e38eefad98d07fade389c23139e1eaa90fe62dfafc88c0fded60ff04d22cd05d2e51c25c6716547fcc1ee80",
+"s": 946,
+"u": "faily/9645f5bc0e6d/kpp.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/krysha.mcfunction": {
-"h": "397e7e9ec2d37a40291909d515e60c3c7504697159aef192698d7a66c78baa319db80b7efae08005fb9cd8a6775f080903766c16d585dc4f6fdf7e7ce1d191bb",
-"s": 1104
+"h": "120df2fabe49d925f46bc2d2424a3935994be8008eed00035dab97efd32e5ee0d3c7784ba2328d544a36387f5caa701097413fa486f09914f222ce5187db9699",
+"s": 1034,
+"u": "faily/120df2fabe49/krysha.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/lab.mcfunction": {
-"h": "9dfc9e52042c5afb096a49a7082b794e8d73e1fb4f28d6eb2ef9e78731a6acd2a1ad676b0cffe2f6e15f2092f1582aba0f321bcc1af718b717d8ae512270ff7f",
-"s": 970
+"h": "205dbf6e68be7bceeb632161de242b97b847071ab743fd6a81bf1058765eeb6117411369ddb279f51696a9eca2549b2cd5403618e52dd4226f9295f0b1ff80f1",
+"s": 942,
+"u": "faily/205dbf6e68be/lab.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/lager.mcfunction": {
-"h": "91abf62a71fb12159e97590e653fcfd06cb807b67739356f515f6c5fc64e31ff8257b31d0c32023a2392a5aa83d547cd84364ad60813bc5ebc65713114333d91",
-"s": 967
+"h": "310ce48301ef809314fec1b52d418192682abdd956f515e999c6ea82c1afaaa2bbfb61570714af64c9cb87d082af9d34978aa554e8121d5af2655d57511b41a2",
+"s": 942,
+"u": "faily/310ce48301ef/lager.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/pila.mcfunction": {
-"h": "8850083860b818b26be5aa94f6d379944c4810dc5929da0ae80f2ac882026718389bd76f83367ca1040c0d21ffbac5bef04fde190b8529ad35095e8f5ca522cb",
-"s": 974
+"h": "774a45821eb8723d0cbc0d255f59a23883e85d1f96685b8918ed200b612fe362f0cf7ff636694e50ba89fefbc603d51a9498fee5635a2adf05dc0492077dabc9",
+"s": 946,
+"u": "faily/774a45821eb8/pila.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/school.mcfunction": {
 "h": "4e43707a8f5a982ca4d027ccebd13db943905cb309b8d7ec11112dbd3cc2d693bb8172adbc2c6ccea203ca3880a4a1f6ec6044b3f8f45385cccf6a7f1b462242",
@@ -3660,12 +3946,14 @@
 "s": 746
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/stan.mcfunction": {
-"h": "9edaa0f3e943e32448dcf32bb3acafecc35b61bdd6e28c3348305b5b87c52d84528b7fcd88b7d745da8987edc993b57719190ca17e3bece7191ff54ccf301549",
-"s": 939
+"h": "1d0f485cb701bf58c0a577ab5c226471a1e03e39aea1a7101e95c7bd1c7551d2e04c94f0594c2af620870b11949f7aa55387ef8bc3bb68042a95d79245605eae",
+"s": 918,
+"u": "faily/1d0f485cb701/stan.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/seen/vyshka.mcfunction": {
-"h": "74993e9fb60e6434e0cb3e6c31d11a8508d398e2a97ce7606866b3df017aed71f467b5bf92abdd211b99dd83dcce00adc064a2129081f978e9f6cfc50808fcd6",
-"s": 973
+"h": "fdb98bf275cf3c2ed7a3359f5611f618b88234aec97e8657e6741d6b491f1600c3613cffb83789ea98e06339291a18c9e7d079d9a32789d3e6321aa340f19d37",
+"s": 908,
+"u": "faily/fdb98bf275cf/vyshka.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/start.mcfunction": {
 "h": "915e182e3d9876c3a186da1b47e9a10714ca0ac8d6bc1091b7722b78f2e7b313eaac386f0f6c5a7f95dd1905efbc60d391a8dc9a121e49f94b6820fe48ca5a38",
@@ -3884,124 +4172,153 @@
 "s": 479
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/1.mcfunction": {
-"h": "eb630b6fccd028f6f2a798b8652c53183c2c48288f690c27bc3329042fdd42d28e4c386ab0153905dee907fde1db6eb8e98a689614372366b06c4097848d74a5",
-"s": 391
+"h": "0e2a9799721b2a9d7a89c9156301ae09df5fbf9c337a0a15e522aded9b0f3c0b0f30d3ca38c2ab556668c9d181e14339462dadce0859dfedd042e9d681e26f70",
+"s": 320,
+"u": "faily/0e2a9799721b/1.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/10.mcfunction": {
-"h": "de3ec1202d9a31f353a2ad8c3dc2b62357f6bd8260ab74bdbe24841e36263580415b79b0f1b8dd49e4dc2ec7eead90ead7e346d48f0236e73526d3492a5d5be6",
-"s": 394
+"h": "9e3e8ac3a5add6932b10c2b865a74c17ee8abad70436fba6d635fa7af9296a08a5eb04b9721b5105a32bf811240bc4e0bc529d3c6d72e3a6b5b0a11d24778dcb",
+"s": 329,
+"u": "faily/9e3e8ac3a5ad/10.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/11.mcfunction": {
-"h": "5453fcc4eddaf85f0819954636447f454752f3047f02c17cd380f2fd06ce84eefa48c5e3b123d8d554bf7bd03cbc822163b36dc666b781aee18bbc23598333b6",
-"s": 372
+"h": "3e79e024534cde86b75bd202f22f41182f8c440035e23301e77c5979ae67354611940b2246a9377aa1788e6d528d8d51358367f4d64d8d8b7cbeaecaab6b1f09",
+"s": 322,
+"u": "faily/3e79e024534c/11.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/12.mcfunction": {
-"h": "6c94316779d59731f3dfcbfed8de1cb64c171ec07dbf4a795711dfba60d7ae34f9b23dd97a82d01f3df92f17f0f92b340a9d6220ef51a215bc0b18d87baffa6b",
-"s": 437
+"h": "8298f80915db09aec35f0ef7654ee20d8b6014e61d5710ca555a58298eb5c2255e41d4d1eb572281380f744bec764e5d0c4be1fe2d1d02e0bca0a75f5fc28043",
+"s": 331,
+"u": "faily/8298f80915db/12.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/13.mcfunction": {
-"h": "a16ad3d9a70ee86d28d13151cdb64e8107a27965a29f50a4aa07a7af3ee98a918026e9ef28a9c798f51df3cd7042704090dda1c0626778fb4966d60249cab5b8",
-"s": 377
+"h": "b6ae4b9c385b81ef182e2927246fc693f598aec624594ebd6f80dddf5f3c74ec8f253cca5b817cd27cb6a83846acbb0a35f67227da047bc958491e5261815d08",
+"s": 316,
+"u": "faily/b6ae4b9c385b/13.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/14.mcfunction": {
-"h": "5e65ff3aa912036a9658d320653f4d1080a6cdfee55656029d533b58ad528e2260459641d2753c7df469a3a5a6e4bfb6f2722cd0182d307fb85325207c61f068",
-"s": 418
+"h": "38f7784bbada1fe96fe1e9dc7fde8fb52f9f668e50fea2ff9c1f16647df47a0cf46d370df7b80b569c89ee85514620f9187ce48ef26b53436e59b6e7d65f0f96",
+"s": 326,
+"u": "faily/38f7784bbada/14.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/15.mcfunction": {
-"h": "36371be128cab83c061df4f7886a5662d4ca193ff283db7e53ff9781e4bced9b90608476e0212b26bfcd582345c41b31c65cce694a7a9b975f557f4d81368712",
-"s": 402
+"h": "895c6171359ebb1edf18c294c3f1672f9c669a4ad80ef4f0072cade436218c0b47d175b20571e6839fd8a6e31ffd5f07849964a17249452713d3943205be2d10",
+"s": 325,
+"u": "faily/895c6171359e/15.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/16.mcfunction": {
-"h": "d4d4d2c46927a2538245b6f2dc9236c2afc152e461d3c9d09ce01c30121ddd49bfc19af41d5012a3e1ef52c7595c49646b019b5285b7d362de7ec3798fa59034",
-"s": 410
+"h": "b88b1f5927c8c88d7287a89fc6fc7902c94f8a6ddc1cb6b1e84b7691df218350b0b7f68c923f7b8bdc88c9e19343bb6d3cfd76d57478048d56f581482c560abe",
+"s": 339,
+"u": "faily/b88b1f5927c8/16.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/17.mcfunction": {
-"h": "6ad9cbb11624e2cd5dad370c060560b2b9d2b9bb9d7e5b8c4ad36b2eead9b5f915bea927800e4e6917e46d65fd2a4f53e70699cfcf74188fa3a4baf0f8f848d3",
-"s": 415
+"h": "3197badd32afea34046541e794ffe21296f7efa4e96abf7290bbc37ab89a6b2954951f41f94909533b86e2943597768b285d38a0afbca90f56e9a6d5045fd6c0",
+"s": 320,
+"u": "faily/3197badd32af/17.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/18.mcfunction": {
-"h": "357d4c9cdfda0a441fa656bbca50399850a5c6c248ada82cbe9f78a748152c7e4177f1cb6cd5dd1dd1fff49615276f6814b64acbe5cb5dd6f59831179887e233",
-"s": 358
+"h": "edeab0f9c77629a6d5b4cd3b94de4e81cd15b4b14bf45dc461cb5effcef91953908588d8c458ebb6991b0756dccdeb4ab69d01b77d13695b7b4292986f282483",
+"s": 334,
+"u": "faily/edeab0f9c776/18.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/19.mcfunction": {
-"h": "402dd1efe6f52a95360e4acbeea98752276060b3b48625da65ed4c36a0819d22d1550466a95eed7ee48b769e83f1f67a4bc13c7c5f2e75dc57ebd489f3bbb898",
-"s": 574
+"h": "e03f04ea8b604d4c5af6fcb2f7f48f07b8cc5d6c24d44e0e65012ed5e79aa14a434b8e1879099afd3900f33b732ca9af9a658f099a70cdb494492d966e546e34",
+"s": 518,
+"u": "faily/e03f04ea8b60/19.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/2.mcfunction": {
-"h": "817001161598a2bc958e3f801eb5877fa30cf461ee80d3f4a1e13d90188946a39f7164b572275eb7eafb9af6e40707bbf581509985a7958ee5e0bb7db964f302",
-"s": 437
+"h": "f1641a244d2936db48e7f9e05466506d89caf5de8096c503c2f0e6b55b3205875b5f9b248c6297a4c4f7f29a02560542b1ac47e7dbfe6a66b14ae39964218b59",
+"s": 325,
+"u": "faily/f1641a244d29/2.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/20.mcfunction": {
-"h": "0c5b658ce4854a554fa26b306080bbd0c285a8af77ff45a4f6344da51c4d2f802c90841f5197a0cfa8eb417180d808e4ad99f7ce3362acc157b5212a499c5818",
-"s": 428
+"h": "c1c33302402a624c939db948e0103eb9cd1b52f3da43899229e5196cb3f190b0514163b54f01ac1ad7d94516239ce0ea82ed8c617baf46ddcb61dc7f3aff3696",
+"s": 344,
+"u": "faily/c1c33302402a/20.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/21.mcfunction": {
-"h": "4a24fba7841d505c3a56ad4db6c47fd645956914ca02dbeb5985732344e6e5bc7159eaadf8c015916cfcdd23281b4a82b5c84ba9cc5c305ba765193eff54cd73",
-"s": 425
+"h": "5466433021ed8e5be918b1c10b9cadf3122d5b93598e5dd62c8d9e85019748cc9636d76149a9ef61a80b3c8b8ac5d2c535241a2de814caa24650cd608ac02bda",
+"s": 325,
+"u": "faily/5466433021ed/21.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/22.mcfunction": {
-"h": "e9bb4f51b08a47eb22d58877b28791e532c1f37e7c7a1e2a7fa063cb52967d3edcf5bf3faabb4d4390711ffdeed138fc914d5482063ffc636a8aecb9c5e5db46",
-"s": 357
+"h": "e516422e1375c08c803d79cb8ce82bd8d2e7f2473f8fa13e2ca27c4a86bbe0353b87f71ec9406178e5bf08ce0f07a61b0b37b0ad5992b88494670f98e2fe6b97",
+"s": 307,
+"u": "faily/e516422e1375/22.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/23.mcfunction": {
-"h": "1ef07b0597157a68884129f5b1d9e5900a9ad3dbfca52e9202c6f08cdc093fc5055b833e720efb6613f349ae32916e4d6db04e631d4bf396fb4804be9c409472",
-"s": 422
+"h": "6594e35f87ec0508fdfef41c32c72c38f9cfb4fc1052b85e7f2d0767bb837a3d4838c567ab44512eb4617e828a37ea6fa95cddbd575af0e6c0493c861b8b52a3",
+"s": 337,
+"u": "faily/6594e35f87ec/23.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/24.mcfunction": {
-"h": "df36ac7c07e41f8dc21edd53f97454cbd637d0a3dfcd7f4f123298f8dca506c10410968c2fe76d3a6308975bad1ffd27b66a686b953e93fc99fd7cc98c436d1a",
-"s": 734
+"h": "6c92219bdf98ce8d964270c698ceaf36bb9be83279eabc2ece6c7d9dd2ecffd8ece4c5937c052dd1bcdb28f009a67f2cff67b8890527adcbc299099bb9bd1b68",
+"s": 558,
+"u": "faily/6c92219bdf98/24.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/25.mcfunction": {
-"h": "19f1e6dadae5b2e32cc7b33bd1a6dd3a0a6a85be8d27075fdce8fedbf923d4d9fc4e9cf063a5cf37207d074bae9a67de5e7f66ee0ce53afe10c182074bdb9dfe",
-"s": 436
+"h": "bc83a9e3d3c9b734971a06cafc35466a14f64f826bf4fea0302d1c9d01eb5d0a17f958a4fc6c02ba8d833645eac3fe73900ad65ca0f2a611ec36dc7c7e8cfe9f",
+"s": 325,
+"u": "faily/bc83a9e3d3c9/25.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/26.mcfunction": {
-"h": "3c85a26a56a7307a386309a8c46616e86f4dd4bd087dfe329adff03733cfb930c4e38d1c46c241009fd9c25dad9946b948808cd7e22637b4c603ee958686dd46",
-"s": 387
+"h": "e9c44da3c657097847af687f14dd5d0449865a6e2fff5ec717fb283c87c1ca05e2a708582ba25ad441577c8395137072b9d3ca3608d06b16814698b350abacbb",
+"s": 315,
+"u": "faily/e9c44da3c657/26.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/27.mcfunction": {
-"h": "c973868359fdce18bbd1aa04bba8b5f77fd07b6095ff9f45373a0c3821d34992fa1c66dc335b98c73193f35965df7375ac45a97f479e4a7fbea94edd1140f1cb",
-"s": 378
+"h": "c734ef4ccead32d7e2a8c5c7df88a1a54117319a2016372591d2bb1d6fc9d8bee4f5903fbab7d4dfdbdcbabce16da7d7d4b481c86cc87d95c1d2f88c5fe0d532",
+"s": 307,
+"u": "faily/c734ef4ccead/27.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/28.mcfunction": {
-"h": "16527b845a9191eaf5ecc02f2626ee472f4dc85d97c5bea9e3218818f5a3c5616103c8a265063c4ea3ddf03f099080ad671f78218d6f738915b0dbd012af8297",
-"s": 392
+"h": "51cfcb30a7103f7f4425613c31a741a64f0fce8b9401d150e817e5a22371e7f399ce38ba31db0f82f1d6e526d02e97605b345bc098c8bf3eb26a48e44ac22da0",
+"s": 324,
+"u": "faily/51cfcb30a710/28.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/29.mcfunction": {
 "h": "d7848198515ad2ad3a81e9d7af42ac82614d90f0e0eced6c1d18898d06029744b93e9ef85da7e34dfddd523a9a57db92172b8ab50ba247f182fedb4e4438a58b",
 "s": 179
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/3.mcfunction": {
-"h": "e4359b7b42f85089c0792eaa20b1877a4219486c2480e4e21493d5084f5f64a1800ebf5241ed4e3d8d377f3908c5e71f6b81018e6847676c7d6e597c7826fe29",
-"s": 383
+"h": "c10bf9ba46e310f8f77ffa48dc4c28f7415941cfe28708cdf455bb892c0436d7c0836cf05f261c47e7479dc0c19f8f34c0bdc0211e1cb2f538f942a6e09d5658",
+"s": 318,
+"u": "faily/c10bf9ba46e3/3.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/30.mcfunction": {
-"h": "e95b370b32f056e4f67c3e0af839450bf6cdcea3995df8bef390147dda184bc9dc90f705f1754e840f57fc0e27884907845ff9cc589293a4950d9ddb9d9b2194",
-"s": 686
+"h": "a5330bb41fe37cc92e559a7a99274903d9f4de17d4b8cd96ef276c8230a45e647a9ab63fd18ada5d71439abbedc1375e5056c738f4ba6cb603472fceddbc6dd2",
+"s": 518,
+"u": "faily/a5330bb41fe3/30.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/4.mcfunction": {
-"h": "a35e84e4ce8b049c1db8e558dfc06b978ff77494a16e8dc34286babcfd989bdb2a742b9819193616af57a4e22cb3dd305c4471d492f1de82d24512b5e3fb5ad7",
-"s": 408
+"h": "306e608011de037f7ada5129d63533a3e2664422324153f12df31ff69f54c707874cf1751f18a1fd2abc02411cab87e6858680a433fb87fd4894cc4ae50b88da",
+"s": 330,
+"u": "faily/306e608011de/4.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/5.mcfunction": {
-"h": "44eebcade1c674fac2c9f1bcf849e93c5c41e5e8e2e35d2c0949769a7c304b95a754cfcbaa73e6fdb1a2c557b93c947552b5809946f3e07a3f4ae662c1cfc6bb",
-"s": 376
+"h": "7f18366cf939143125d1e50bc6d05852d2db496d82f29cf62a0437bc569c3a2c728561be2b914981f704a09ba82ef8d9bc40826c6e777a6f86f94d6a04562837",
+"s": 319,
+"u": "faily/7f18366cf939/5.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/6.mcfunction": {
-"h": "20aa21735386337940fe27d8cb02075835492b0c9e54ca5805936e13575531341bdb74781ac00f36a320f27c237c3c4de2bc2396c3d4fc3ae0881a9fdb08f968",
-"s": 441
+"h": "ec17b2f9cd8f698a46bfb3ca1c0812217dd057e60921155d2b8cf39a146368bd0175eeda364b2043d6eb549d68656a7938e1fc95d9dd3da0b2b96c67a8c0ec2a",
+"s": 325,
+"u": "faily/ec17b2f9cd8f/6.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/7.mcfunction": {
-"h": "704d342f1b3d4b44b0f97f82c76336fdb9c9d3312ee56da10053e00eaaafaa8d1882b5d8ec2ee656a15ec90a031792b1f375a3662fe9f2fc884273fa3ae266a0",
-"s": 658
+"h": "7f31ccdb1180ddfa618048481b3fe12f4bfc17b2bc6309c6bdacd3f38694b10154f7fd9fc1a6fca98903b7bbda743df9ddfe1a50951d857390a987fcf4ec8836",
+"s": 531,
+"u": "faily/7f31ccdb1180/7.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/8.mcfunction": {
-"h": "f31fd1543d8c8cb97a03d813060f8639f2eb9876efec0fdc013a6947c0b2d411cb473fc1c07e738776c9767a065e547c691b84c97900257a3e32566b0ddd8894",
-"s": 426
+"h": "cd62106186b0bd059bb7503eccfcfe5131921295c295f49c9d7b746456f9364c5d7e071a744fff88d7706964e78a2dfb3278c2adbd1d879577fdf8e4ed3b62a8",
+"s": 323,
+"u": "faily/cd62106186b0/8.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/a/9.mcfunction": {
-"h": "9ef405c4f1dd4ec7b07ccc96498bf772830eb6907d31c7eedb2f800e56e875b9aa8be452f9cd103ea0d1ec731490c36c724a37b04f41b68641853d6f751b9564",
-"s": 382
+"h": "353d78788e31f8cbc5dacba43b79910d1a56bad2e483ddefea7f81c7772a2030274006dbe289d878e6408dcee0336e41439d354073c4e31002007765318039a7",
+"s": 320,
+"u": "faily/353d78788e31/9.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/air.mcfunction": {
 "h": "c7063392c47b8cf2feaceb3007b3e2339a70e45d32d72ce71a17465e6cac962e6599dfcf700e9408010e200eb22176bb5f24db58091365765d60f63cdff1a179",
@@ -4016,16 +4333,19 @@
 "s": 662
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/11.mcfunction": {
-"h": "69e361b61edd3e0f556a9b993078ba53055d150a14bfc6969953d782abe534f8feea431b9b4c935ae269932e2b55161a2bd6d2232e55cebf1142de3b7c1fdbc4",
-"s": 203
+"h": "9983794b4ff81d7ef76ae081e16281112f694f56ee96782fe4363b9a450aa565d6b54b731bbe1bdefa0aac7ad649ec056e28ea35f58057bc524b93f275aba79c",
+"s": 189,
+"u": "faily/9983794b4ff8/11.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/13.mcfunction": {
-"h": "6e4831bd3cb79948d6feb052507be06e333581bb674fede24e83218cccbaaebfa0aed704cc5f630a7e66a870e82c6a1f48050aae9ccc3c6af5faddfab9e06a90",
-"s": 356
+"h": "dcfb18d12017132fefb27feb8993087b17605e581dac88e1456f91167398c4c3215e76f04213a6a92296fde3a1aeeef93540be91626e6104236ca4ca38f8e7d9",
+"s": 327,
+"u": "faily/dcfb18d12017/13.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/15.mcfunction": {
-"h": "745211ff7992e053863805b22f149aa0f9563224a0260fb2f1a3acae2c2e304851b09b15833a61302629aae13999cc631d1021d04946aa49acd0c26a118da56c",
-"s": 451
+"h": "f64f0c0d79e12bfc3ce35f38b145e9ede8df75e92ff6662d02ee8c3b46cf3589a4e547863b890baa663acc2e2e00b3a4205f391ce1ebb8e3d720b91acdc65a46",
+"s": 397,
+"u": "faily/f64f0c0d79e1/15.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/18.mcfunction": {
 "h": "099950d657a84e9cc7039e3fc76dc1222021586e49e193f863140b493482e9d0805ea0cde1a7ede659c0d1e605f80c6526323a83debca353fbab2a5aa5b2f251",
@@ -4036,44 +4356,52 @@
 "s": 352
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/22.mcfunction": {
-"h": "5dcc89aef26cf497f844874fc3ef299b84c5585b0be79ba7075bdcd06c922d8e65d5f2a43b840bb74559e8adef4321bca467a96ddb880f43685d435dbaad1f10",
-"s": 334
+"h": "367a54635e00ba28f2bc6375cd4e8b46b447b0084f12f53fd2625b1044f9483c5e716e48db9d0a53ddf9c6239498638686cfaa1c9d6ff8139587c79437fe5cc5",
+"s": 307,
+"u": "faily/367a54635e00/22.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/23.mcfunction": {
 "h": "6fd511cfd55e08e547ca292fd0a222cf6545a8ebecd04bc96a7eddd746e7c5f284cb6299a25c496f98081ad13238d096ff4c4518e8dd47e0994b69f94b626978",
 "s": 339
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/27.mcfunction": {
-"h": "f14e65444690112cac937e1d95b95aca15f46baf2a12914b74dabd889167000001383bd2714d2e401ae2cdf56fa74e2286b0c54309b9f410126ed986d5e29b77",
-"s": 469
+"h": "f4c8253ae38571982a22297990929b477197fa3a6152f8d9b2ea2c103090378d0c9f3fd7ff47be86560b0f32e74055ce9bb63922c865391b192d77e5b719351a",
+"s": 424,
+"u": "faily/f4c8253ae385/27.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/30.mcfunction": {
-"h": "a6528c935fca062f6c9b6d7baef16d454934d08b9f9be6efbfac47102699df574fa8edfdd30a35972ab2ace0bd78ff826e86e14dcb809438084415609eca42ee",
-"s": 297
+"h": "b061f9a743ceb8e1b2617349268aa57b81e0ee5bae2d937b202bb98813d86b8f558e437e7d4feba36a0acac241b99411b20c27e1b5d61ebcc83a501e46b0791c",
+"s": 287,
+"u": "faily/b061f9a743ce/30.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/5.mcfunction": {
-"h": "8b69ff5542d1ad2ef15d303090de525beccabc35d3af6710681c4a1b9d9a23f281741406407569aaca99b1cd81dfa29aaa75a3a7d742181a26bee982913e3d7d",
-"s": 284
+"h": "9431b6e66845c7a58fb7c07db3d152e7a3df0e6c8bc8200f0fd96680076cb13e8b0d910c6d550c7a5fe37849fc8ef49c4263040ea93200788b713492014c4b7f",
+"s": 259,
+"u": "faily/9431b6e66845/5.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/7.mcfunction": {
-"h": "866a502b88c55589d98f988528add509c48373cda92fa63add3baf44ebe73826a0fc24b762f6ceb57f9755a3c5ff94e33e083fdf40f17d4fcfe942f2e7c791ae",
-"s": 394
+"h": "0ae31fbc7dacd7ab39be5fe4df462662052e4dfb2a5acd1e007442befb9fb15591b65dec60cf53b11165861a992bdc38b36a86d2aab5b71d22dee7b83333839a",
+"s": 359,
+"u": "faily/0ae31fbc7dac/7.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/e/9.mcfunction": {
-"h": "6efc23a860e98c08a1a89a48844ba506737f8b0d88804fe1e210d4095cda40c3f86b6b552c3b33776f28de6dfdb0d24ecd553be4b749b90555d4959d6575dd5a",
-"s": 394
+"h": "02fe93877dc268affd501026321232d52158d409424c65e3c3d4efcb9d60e03be53ae6a63529760845f3c679a248697285b1c6bcd3b0b5a38cdb79cbcc2c74ff",
+"s": 357,
+"u": "faily/02fe93877dc2/9.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/evt.mcfunction": {
 "h": "91665c457258e5c55d671e9570fe3387e25f31c711a55f1f4b3bce5b7b8278f7b46e39838f047a96923707831f8adab760b1479025317053656277c2a22f2e2d",
 "s": 884
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/fin1.mcfunction": {
-"h": "3c72e536db0fb25f5c4a62219b938038ed4f67c18ecc7ceb7f22bf21b01875b63542ff1cb056925919458648b76e53abeb4612b9ed7038983b46315718ccd177",
-"s": 363
+"h": "a56c8521e066ed609f9178adc3b2b4562f35d749a6a88ed9d37eed2efa29ced355d8184137db259754433169cefad4bd5ceeeba438e3496fcd29f311e8ab64d8",
+"s": 280,
+"u": "faily/a56c8521e066/fin1.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/fin2.mcfunction": {
-"h": "cf7712af10bb0f84f9d2db82ae168f6799686954a67e40d6fa887f90c475abf2f2251fa2f013b57ebb7a4913bebb955852954f4ef08c5d0f813f6abf68c5d89e",
-"s": 297
+"h": "07073346745b7f0a79373566622ee5589f4713c4b60b0920d8f1acdc8b7d7c5d83f76ddd115cc278fabd2341c1d499e805ddd3f3aca3841b8d668395e4a375e2",
+"s": 182,
+"u": "faily/07073346745b/fin2.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/go.mcfunction": {
 "h": "bffafd665a87d79b91cf961a0e2119073ea75934a0c07cb50ebd82b52d11b182d71ac66d417c5c4b31c32ad0f4b6385c547be8cc48bd7df67b74d5f3891d07df",
@@ -4096,84 +4424,101 @@
 "s": 66
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/golos.mcfunction": {
-"h": "0caebaed1ad86878c53e6ade079ba475c00a5c3942ded1a70720fd803c21893cd45ad4a3fef057402828180132358ee97ac6c5988a2b1950215cdad09977da84",
-"s": 634
+"h": "fa285a94ab6c757fada5176f7fb94b11ae7ef52fa108d0059630f21df97ac6073f2dd9f157ac5411e95046fb9b007badfe49ad13eb00a8dc160e26c94257904d",
+"s": 603,
+"u": "faily/fa285a94ab6c/golos.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun.mcfunction": {
 "h": "4e8bbd1f04aca35c75dd89b2a49c3c6e9f83fafccf9cef540e862ee00608a67b2582b31a5a16cc82ac5e3a007c9daba3724776e8ed7f4ac92d1eb58e334599cc",
 "s": 3232
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/air.mcfunction": {
-"h": "dc47bb1ff936713a46735b2ef36ac410ac096d9586a9b6a7ca6be5ccb425796915fc2738b0d2884c7dd551fce6b7b1dcd37e7a694e1754a7ace1b79a49183451",
-"s": 355
+"h": "0636d5078aa47983eb1205e0a2ed90c69932c6da154a8ad661250ed97abef4baa7c17544c4ae49897f4006fd387fd8bdf8e2cd5272101f2dfb724f4aed72368d",
+"s": 306,
+"u": "faily/0636d5078aa4/air.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/bridge.mcfunction": {
-"h": "6570855e64530849eda7e1288418bc2d45d3a6f0c67502f4b1819fc404adeb99be6c534917ba4f80b2e4dfd1f3ae33b88e3bffdec7e4ef54084aff58e5c85e37",
-"s": 391
+"h": "666afe9cb7e6ca5388126909386c0989010b48acc3e364d4e0cca1e4f8435bc1f9b3f446a20f87d4b76fbb0589c9ab6faaaa9e26ff2e879ce74f15a68e692245",
+"s": 315,
+"u": "faily/666afe9cb7e6/bridge.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/dk.mcfunction": {
-"h": "219fe9f715e4cd313e8f96c3d2b1af1fb572195151cd3a875db5004eeafcaa6cd9c7ecc30870fc77db007513fe5c332a30b54784833337b2f88e5b2e26f3016b",
-"s": 401
+"h": "e6ecb67c5869c18c118cb0cab18bb34578eb84f188aaf270b7f4f81e16530ca53ab01a221c350bd7172b33f85b7ce5bc025dae10adbc8a793522f4947f711c88",
+"s": 308,
+"u": "faily/e6ecb67c5869/dk.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/dom.mcfunction": {
-"h": "13bc0bd3f512acd4dced4c98307e89a2086a276215e8028150d19904d73cbbfae0fc4362d92f687d38be553f9709f77cf62b2762a4857f8b5268f668b0756083",
-"s": 415
+"h": "45690d0e21c9f9659b8a0434a243d5290394b7cce0123decdb0896dcf85e8944db85202ddfbc60e2330bbe4cd3ed76c1dae5a615b8397bffc813321542e6e1c0",
+"s": 308,
+"u": "faily/45690d0e21c9/dom.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/gorot.mcfunction": {
-"h": "94339e254b5599400f4e0b9a9ebd5407a34d05fdbbfa98a3f0a57f44d7fb9c67ef964e40e9e33b03af9d05fd4db1ce9f5d9689501df2461908a82f6411a64114",
-"s": 400
+"h": "e1416989f5d247b53af1381c2e2c63be7c89568133936571890cc64c24792be01755cee8772f3e9ed7c7042d8fac8470c935d0bbf051e7e0791a21f9c70dfa44",
+"s": 310,
+"u": "faily/e1416989f5d2/gorot.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/hosp.mcfunction": {
-"h": "6208299756fe96169ceabc267c055ce92a6beb7c7b93a1354aac5c2879a7779900d0e43072a6198a5134d01557a6b39a0d4dd3ab9b4dad4c45c1cdfb2515b265",
-"s": 378
+"h": "e9c458686278927be870f8ce0e1ab94d293ec0f93b6070b3850b925b1b37afc7d18cee621635d48bfe49f277f41149fa72ab35386da3f0d8d537a82862d475fa",
+"s": 291,
+"u": "faily/e9c458686278/hosp.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/krysha.mcfunction": {
-"h": "1946dc4838b0b8ce163b64979064a480554e32811828f0c737872a8e539d2cc4d1701251007cf6fb80bfec88448ccf60add0d7b86bb4f86304e113f64aa1fcc5",
-"s": 422
+"h": "469337a4deb13ae9bbf1872aeedccad9a6c1a1ad710ef78380ccab9552baa4c83cf54f8da0ed089c246208b9e2fe6bb5160ce7a29070777d12895de8848da1f6",
+"s": 306,
+"u": "faily/469337a4deb1/krysha.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/lab.mcfunction": {
-"h": "fdedf13619bf387105289153e908f9c43afa4a32b787ec07ab03d9a28ff4ca73d688e336d1a931e7d98a7b4babfd4f690e584a5a2984ec53dc5e116e5ab279a4",
-"s": 360
+"h": "5a4686dd1618c1afe96ee4168ea6cebc77a62f50cb127c01842763546bed64c60987d9adf7f5140fec1759e1130074cbb662ff241d60a3798c3d185bebecd67b",
+"s": 291,
+"u": "faily/5a4686dd1618/lab.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/lager.mcfunction": {
-"h": "0e3f9a8b22035bd58f2a4584a26d620ba357c967655043c28b2950c5637005111269f9c9242ca3027a27e8e87f891df153711dfb598bcd1bbb636b6565e3649d",
-"s": 365
+"h": "b4965e60aa8e8f170c10f432ba6468c0ca517ed3d7d0e3075fee0d49f1fba6f18a1bfc729a5137794af122391f3a8ef03774f376d1ad9665a1082e8afcc0f56b",
+"s": 301,
+"u": "faily/b4965e60aa8e/lager.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/pila.mcfunction": {
-"h": "ae53cd59c944027ecf8d5d1c4261de1cb29b9d837b0d50ed37f7f846a481936c58131d837008ea67528539a298f81ec3ce84d1e49a4dcee688318aeb3f6e05da",
-"s": 367
+"h": "6dac3ca3340f82d84c6023b14e99949e84fca358b4e629a8ce0c72ce2dac73a08d5b377e9eace5aa7d52cf8d0d1ec19393ebd0525462a9fe537e90217f9f344e",
+"s": 310,
+"u": "faily/6dac3ca3340f/pila.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/school.mcfunction": {
-"h": "94f98de19cbfa5deca7394f72d1883b7aa5135490d101e1c768bdff9c314f04d3aaf8da387abef0aa9c678bb1394bf744e5f7db14c500136695542e85e8e9c22",
-"s": 386
+"h": "e262a1f09163174579e4a6db796082663a4dc01aa76f6177ca31957ab8a8dc41c34387d581f5ffb257986236c822bd309a1f4246f974e9afb1f9e754855186d2",
+"s": 300,
+"u": "faily/e262a1f09163/school.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/shahta.mcfunction": {
-"h": "8e383e5ed1d3ef558af3bda7b3e4e883fe9212955e2ca84e5071f01245dbedbc35f923d03cabbf0da9946a86d754dc81827e62fe090d055483c59e9723ca80dc",
-"s": 400
+"h": "30ff8482877165c34d0cadad060c931445797484933f5c05affdcb097caff7a4e01aa7a781697a2e469e56cab4cf6deafe7badfdc8677c965ecb13f1a135366d",
+"s": 306,
+"u": "faily/30ff84828771/shahta.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/stan.mcfunction": {
-"h": "617eba5fb57f1f73fadbe2288208af174cde7a5a7efe244af157974597d0ef39b92b0d99a40badd9ffc7756950083c3c2aed38199e269311ac572b407165b509",
-"s": 364
+"h": "64a01e097de1cd501c83104c50d490a2c7c5a43558dc4a539e75587002e2b1c639f8ad97c2a66a325f64043127b35fab61f2c577b916a2bfdf78fc4363053966",
+"s": 296,
+"u": "faily/64a01e097de1/stan.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/vyshka.mcfunction": {
-"h": "caff31d9a34f4ba7ecbf2588c8d35154b4bf17518b049a2353594b4622d8941fa7db2419fc8744dc5f2587e71f95f043c686be2da8bac7c927d0946bebdad849",
-"s": 360
+"h": "f01345fa1b47a69a6936ebd43aab486104e79380dc73e9020874fd52eba81b360836978679b69ddd118ddc755acafa5a95deda8f90289b21c7b8d67642c85d42",
+"s": 302,
+"u": "faily/f01345fa1b47/vyshka.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun_one.mcfunction": {
 "h": "4e68e6bb23ffc745c8824a8379c7e783485c4f7e2eac2fbbd2642cce8cea2b3598f3deec5dc1aaffd50394a990ca1f60ea218e9591cc1e059029d5e6c1fe2304",
 "s": 1117
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/shahta.mcfunction": {
-"h": "58618549be2dfbcc8ac56a39239f55be34fe38b97e53ac4ed21041d20841be79cd2275af729ff536684303366434f49eaee08cf2458eb7e3c0e05463e7c316df",
-"s": 2063
+"h": "e37c1cb11205fda60853d2c9e2e1e0a5b2cce08437608059c2251e13e5c903d8ea0d47c2c8083703f8d0760927369deab26c1bd9e53913b35c746cbd0e7bbec7",
+"s": 2045,
+"u": "faily/e37c1cb11205/shahta.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/shahta_go.mcfunction": {
 "h": "b14a632c575924bdb4fab4c7d5119120c40acd6ffdc4ef6a2a83edaff96bc204854aec9db3dea4b191de207ae354ce6dcb4dfd3f3c196cf10207f8f814559d04",
 "s": 579
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/shahta_ok.mcfunction": {
-"h": "eca57fe4d220d7422dae4fb1b427fc330fcb6eb150c3a759dc8c1843509fd8a89a5320933c24e87f2b42cf1992fa8a4ff71994bbbb73245bc4d916c6bd01ed2c",
-"s": 2091
+"h": "c4f747e47a9ffb8d0f01810e55796ccfe247c8cea90257f1bd414d1b831db8a591a19db8b17b02c1d99b683cd2159545b1751b1172c8a232099606740d39610c",
+"s": 1999,
+"u": "faily/c4f747e47a9f/shahta_ok.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/shahta_w0.mcfunction": {
 "h": "f0633e425479a89fd84b087bc83356e23ac58654493991169cca838d0c7a95637ae4c41ba01e71e54ac7d2f6df22912a081fef83b9776d038f4c237889b247e7",
@@ -4200,16 +4545,18 @@
 "s": 683
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/vyshka.mcfunction": {
-"h": "a5ce8a26891e6b4a3d375c12e6285e88b76b24ed210e9cf3b354b59128467af34ecbf8f3ab48ecbfdf34c663c00a634eece51c98872f367361108c5836d5e90f",
-"s": 1896
+"h": "05d51372b12f8631e02840d8da41983c1a1af045fc10a5565377c4cc49606a5b0377ab958cef49b7700320e10447623ead72783db3fd367802519d01ec86ffca",
+"s": 1883,
+"u": "faily/05d51372b12f/vyshka.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/vyshka_go.mcfunction": {
 "h": "0516c5271b29ef81ce52b00471ac907b982843e20223ad9007bf585febae6e58bc3c089b84c2493be1b893a9845a683ceed64bc594a020be40a3107a7e5b998c",
 "s": 508
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/vyshka_ok.mcfunction": {
-"h": "5065da6f33067c4b3fed46c9ac5a83634e20c7d4985ee626d03f8e15657ebf50d02570f744cff6fe08f6360d2bc8a17c8dc47c54e9c17839c210ecccecf25c2a",
-"s": 791
+"h": "edd69e6a8df5af705698c6f0510331e22cf5e282d0abccf4a8d471bc2a7364faee108647b709acdc7c4a1a928617494ee52b96c995063918939c6eadb3f9b36b",
+"s": 647,
+"u": "faily/edd69e6a8df5/vyshka_ok.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/vyshka_w0.mcfunction": {
 "h": "8dbe7e4103d8df4137870e1599ef03b09dafd5617f2cbc5d6e9e3f46737a4c7a7923434d55bb9a2d1c99e319c345007ddde1decfa94ebaeec944c405f037c93a",
@@ -4232,16 +4579,18 @@
 "s": 686
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/hm2.mcfunction": {
-"h": "65e1d4fb3b348945db8aa9e310228bbbc8c2abc7f36ed25a1a4c28e6de65b8c884802df57a43ef18f526a92fb2cd9e6d58822dbc17d87d38b7f26dcf1ba4e779",
-"s": 237
+"h": "74391333d83a60f1297b267acf3f53299b5464af4fac669c96963abedd4429c055db2fb08c8e6e902d9f7bb2f281fe6a06467722b43d12f43f41ab694ddc05ed",
+"s": 199,
+"u": "faily/74391333d83a/hm2.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/hm3.mcfunction": {
 "h": "95d9fb95975649b20f6c03a525e450ab6c0378dc00e3cebc416edadca94ad53a83845fef38b38a55cc9468d2320d0b6baa5e50573fc504e70ec4d86d4537fe9a",
 "s": 219
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/hm4.mcfunction": {
-"h": "2e24364c860a6856717fe0c1deca8b6db041499ba3519378563204561ea5bf3dec110d1da17f4c47db5e03c736d9c947e296fed54722b40183bb432c869094c0",
-"s": 286
+"h": "1fd6a497eac6841c549af69b28bc935d9fe89ba5bb969354f255391615025c256b87c4cfca55c36b9eb547b5d5b2e11a594866b5ac9f4db3e1db174d5adb93fb",
+"s": 223,
+"u": "faily/1fd6a497eac6/hm4.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/hold.mcfunction": {
 "h": "b1acdd7ada2f9c38589bf91eaae9ce6b69a9048137f04be4c1e792c6ce0679b3c36de98944fda7b7f62b03474fea414b534ebaf41c11376860e844b20bc53d9c",
@@ -4432,52 +4781,63 @@
 "s": 125
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/new.mcfunction": {
-"h": "f82559956eaf052220bf4ec12a80fab1dddc08b65a9a5b099387939a920a9c7d384aaac9af1f017a3c4fb84ead182405fc5bca88712b58d1df2feeb9d4ad4564",
-"s": 2340
+"h": "46eb47eb3fad8960d0cb706858067aefecca07264287958a6f6fd7fd71597019cc28100cbc1a0ce342e771093efb82ccde80885c1acae6f39f688be1b7c50ec4",
+"s": 2231,
+"u": "faily/46eb47eb3fad/new.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/red.mcfunction": {
-"h": "3581a5b9c8d62e2c975b3bf5fd9e65ef6821af107af3d02dfca6e6fcc381a46469b2acfde5cbe722d54b0d5e4e222a69db6275c6ed9d9c9182c08b2893c55911",
-"s": 640
+"h": "b383cfdacf6f8a8241e66a4465e3a4b735335a801fe95a3c973ede14db63f52eae1ce1c66a3032b983780112be8c8612f16b490dc28bbe34b2451c838cea89c6",
+"s": 613,
+"u": "faily/b383cfdacf6f/red.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/red1.mcfunction": {
 "h": "c798044ffb40ab40b7af3628dc2d88e36976fd901494473248fa457a1fc8f76a492150e49d62200b904ff89b2376c626d18a7ffbc26cc3405568f62b58d26ed7",
 "s": 795
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/roll0.mcfunction": {
-"h": "2493903be892a2bf94502d7200bed9de220a202bd7157b08223421346f893c87568a362424b1778750ea5e1f2f43ff6c3b656dd1071c75ea9910e07579ed19f3",
-"s": 467
+"h": "1381e8cf2d5f22d3460aa634cb30fa39fa25d81b5b11a7903a3272265fc3db45df063cc2b99d08301c47738e910fe39b20451027e572bff66bf9550777bff515",
+"s": 402,
+"u": "faily/1381e8cf2d5f/roll0.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/roll1.mcfunction": {
-"h": "061a7b8ed9c9c4ce303b8bfd1048661efd9c068ef29c691998484f0767830d6fae3c24e9baaae3d21f58ac6e8049e8d06284c83ea05c60efdbcbeb8bd4211712",
-"s": 479
+"h": "7dd89341fafc2fcefc22028c289670e37ded690bbde048659a85eb61ebdc13baef907a335bb05f23f7a5faf414d1a3dc4d608424ff6606bb58a9ce1c844bc22d",
+"s": 402,
+"u": "faily/7dd89341fafc/roll1.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/roll2.mcfunction": {
-"h": "a365cada980e437a08287a914d9b8172eb2c497a178c7f41ae92e2ac5a87eeb5bfd8852416058c195a436d805fc95838be77c77a88d2cd8498b2a439fc120e5c",
-"s": 455
+"h": "4706254f2b81218cd26ea2cc0e8909ba7765ebd6c1b206c10130de016cd25a3f76add401cc61105e13f1c7dd9fd139c71c93100611c96dfe99f94504efccb53e",
+"s": 413,
+"u": "faily/4706254f2b81/roll2.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/roll3.mcfunction": {
-"h": "ad8b912b11e5265bb53778e8d0469dfdce0c73b99fd7297636e801af178689de348d2e7e491fe87ba82f20d470dd0b001db4918ff1b04c26b42ea34e597d4fdd",
-"s": 451
+"h": "20b6be92987f5d413143f0399e7ae368b93e8f0277198785ec7458a5aa66e09686b077badfba17465ae2e56af217c95a7da517755c0d00e3ab4e82c62f0d7a14",
+"s": 391,
+"u": "faily/20b6be92987f/roll3.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/roll4.mcfunction": {
-"h": "04c2eb3c1a3f2a910e6f389fb34b1541fb92651370b72fc35755c01690ad29add41fc93fa00984283f4c7aa12d53945173fa0b1728b75c193700181f6719c595",
-"s": 458
+"h": "fd752f10d304078a627e1005b2cbf47c1a45903b2ea9a0cfd36dd4d4e1297208cd56cf13ccff3811e72a47b3f9bf2fd12bbd1757478dacd76a3ae49bfb8458de",
+"s": 400,
+"u": "faily/fd752f10d304/roll4.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/roll5.mcfunction": {
-"h": "2cfc77f5d55f5ded923e3168758668c4d8c3e15c2e8855bf0117198cef86b5ce334f48174ed388d236f5402bf2227998d75388d91cb3dbed26bbfd710654a9a8",
-"s": 477
+"h": "fdb85b2c0853acd80650b22bce5f97f2601459954403d46b4ec93b8f3824a7d73caf369c29abfbbe44d9bbe39625cc116a4f506c02318798a99cf5b483e6d6b2",
+"s": 417,
+"u": "faily/fdb85b2c0853/roll5.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/roll6.mcfunction": {
-"h": "7a0e272ae7ed7f440e31cd6f50c7eb0295a64b1b646ea7d4ca7b9aa685895bb555dd27f5abde0abaf2faab98139f3c205823a6042514048e5e2d21c0e306e334",
-"s": 477
+"h": "d54853eff5563a8c26556a2cb3aba817f21888e4a60c95a01b704d031eeb77f2264b9c9c4f9b5f1e3d7d8f6793b8892a98e6c5bf8e3a82c5a58d648c4d1eeac4",
+"s": 407,
+"u": "faily/d54853eff556/roll6.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/roll7.mcfunction": {
-"h": "3554be1accf2a786c6aeb16e555f1ee071b29d2ecbe153f3c1ca4a652d41efd50890e6c3f62dbb012766b8f497381ff994411de33dec989fc8782060105b3fb1",
-"s": 459
+"h": "34f22e62059c4b4e2343ed38404970f2f8410becbeb07b2029b6ca9f40655e04584b3596c6bbd157a571af2860c30bad368cb0d7df5655174d7455a6f20ec558",
+"s": 400,
+"u": "faily/34f22e62059c/roll7.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/roll8.mcfunction": {
-"h": "b346aa6ed37c0f651dbc68ed5347120f0e35bc75ca53a843fabf000b535b87ed71458ce602b58f25fb8e511b43935866e06e11bd96d7617d67052bb04a7f5192",
-"s": 526
+"h": "e49ae7db9fe119f10fdbf817e3f3e92cae1af021616a28f8d82b203e82a1fcd2a3a5194cfdb01c10c75e124dd0058b95580bfb044f082430ed10059d67ba98d4",
+"s": 421,
+"u": "faily/e49ae7db9fe1/roll8.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/rw/armor.mcfunction": {
 "h": "7eb2ded76e6c9bf96cca111b2b2a2e166bea5e6c1c75d33ba108138cb635ef24e8ace2b530074c516243f3185c48e4c8446b740823882767da106e8846ead840",
@@ -4628,33 +4988,38 @@
 "s": 196
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/sv1.mcfunction": {
-"h": "a6c5232d34d39d7eb26d4b1f026ec3e8031140ddc8bf061832e16a20d47e73f80e2a2bd02651984b29dc44746d3b1be0511af8dde425a322cb250c04fd5da145",
-"s": 264
+"h": "a0c90d871c6bf951dbe91854a8d32e3954a72f5a072c3d57c89d7337eacc50209d2eda05495f698e75872bed5711ea9a4ab5ca389ee91aad2dfd477e89e0c8af",
+"s": 185,
+"u": "faily/a0c90d871c6b/sv1.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/sv2.mcfunction": {
-"h": "df7e216f443bab71e25f53cb4d58f45af2e780e54a4c80706076050c3700347e81a8b5c80f0f6eb9b9da58a32a6d36c4c8e4981dd415d73d602850e858d1d77e",
-"s": 301
+"h": "6864a864e663716f18b20db0c73f070dcb20f616a1358c1f78b400bf0e86d8fff8696dfb54ec9fbe721a380d7e7c98f2a8efea5de1b77ec8d4f1df87436ef181",
+"s": 185,
+"u": "faily/6864a864e663/sv2.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/sv3.mcfunction": {
-"h": "33390a46e46a18e37ba124c3c98510dc8a12d2a2746d15b018454eaf299e6334a2ca2dab0b378f7aeae0a98f48e0237404e55d5090c8c4812102cd7f09d76bdf",
-"s": 290
+"h": "5de347a9c14dc0240ee46455f5c924ee5af89574d32e53e852731515ced456bfc3e7c1f3cccb8b242d185afcc1af75b98c102dabddddb1294c6377afb5a68327",
+"s": 197,
+"u": "faily/5de347a9c14d/sv3.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/sv4.mcfunction": {
 "h": "7388ea2ca9a25d04a72371f3e8c0c4929da1bfbf83ff3238ab460d783d03a6b3af21f502b38121e5748f25c636f670dfd8db0d8abd22b713458b6520e3b3976f",
 "s": 152
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/wait.mcfunction": {
-"h": "1b2203b7768f22afa228db2ecf077ba3ca408f1c3025cdc846dbe054200964cd37071f2f6599daabca50e8d2afe2e4ebd09c0483521c853df1f4678b7872fca3",
-"s": 470
+"h": "9f91f07e6d382f24069c30ca2d2e00fb607c9880659260dcec74d582e11cec78ec99497f267e7a23ee1d7617af34dbcf60e5a06be3bb71a14698a6c5f7bdc499",
+"s": 346,
+"u": "faily/9f91f07e6d38/wait.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/radio/camp.mcfunction": {
-"h": "c0aa43291d5c2210b1d77694389fdaee20d34f76c93d55d751cac95f4be2ef0f9d20e870aab6aa05e41b68272211126cc93b9d3ee7d7800b3db369cfba32f0ce",
-"s": 1361
+"h": "583bb5715e024288303a40d858d00674903d500dde9d1c4c40a4f8d5b4dfefc28a04d10094e6c66dbfdcd3db66d17a3ad83145181aa095102ad5814122c3fb8b",
+"s": 1352,
+"u": "faily/583bb5715e02/camp.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/radio/next.mcfunction": {
-"h": "abf7c0a01edeec6ba26404293edcdd5bd7c8c25894d74a7a181766a06509f5233062815490eb6f69691f87720c6d7bdfe87788cdd7fd5baa50af9d9b1a0cf593",
-"s": 7604,
-"u": "faily/abf7c0a01ede/next.mcfunction"
+"h": "f98c9e9a0f709ecdce9af20ad58aeecbefc7f6aa39a4fb48b70243cb30c60ce3a88f5f4c0f8a8f240535da044cd08de9f39ca194c2f562f777a8b233059124b5",
+"s": 6644,
+"u": "faily/f98c9e9a0f70/next.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/radio/sos.mcfunction": {
 "h": "d5764c1163baacce4e7dc2f7a32d5428edcd12dea387d6309c1c454b5bc9b199fbbe9d1b791737d6e28f01fbab21bc6c376421d622f7c5a4f0492320f8f64efc",
@@ -4666,8 +5031,9 @@
 "u": "faily/6c54638e6b3e/second.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/camp.mcfunction": {
-"h": "0b6292307cac0686c70ca84c805aebc04e517b80805392e5d6321940ce2bc128a19cd9472187434e8bed796c08515a21dbd32bfc71873fddc83a77ef54154b03",
-"s": 2752
+"h": "8a98836a82f2edb218ab12ddaf5a433041d7600ba76a38da771ce159df19338fbbb6b70ede9b2e5e0f77e8b4a1491e302bf94e24234eeb2f910148942bb0f649",
+"s": 2737,
+"u": "faily/8a98836a82f2/camp.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/est.mcfunction": {
 "h": "a30b33f5a5147e2776c538c72c76855f73884668b4512dc2d48465ebdd3a4fbefe1938c2c8aef3e138c989a4f9da4228034dc46e0c8a75721f7d4d21dd97813e",
@@ -4675,25 +5041,27 @@
 "u": "faily/a30b33f5a514/est.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/fight.mcfunction": {
-"h": "28887b941d84c4d0aa88a47ee16b3306ef66300fa2153501df4338606103051359847360c60954e9cadc780bb165213071f8fc6ac50e316049316a593b55cdcd",
-"s": 1249,
-"u": "faily/28887b941d84/fight.mcfunction"
+"h": "4f306aed94782f2c6aaa8957a24840e6a4c3a50d0f9d569c583e9c83d92f33939a116fc71b6a655859b65af646af52d1e69acb59bfeb3020d986742ad19abd56",
+"s": 1239,
+"u": "faily/4f306aed9478/fight.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/home.mcfunction": {
 "h": "b96933ec1fdc768e3d7892b8b11b8cac608c541b459c6f6f1d4b4eb56dd709ca8ce6803165968c069012f25b885e421f662f38c62f6755826ac3e0d03b279d49",
 "s": 1413
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/home2.mcfunction": {
-"h": "4b86433e672b36454e8c00c3253db59339bd37d293763f25ddd94a3b478a2612b5e5cfd529ebc90b6d410c7baff2d56ee2d7649fd31eff7f55c4c12d44750869",
-"s": 361
+"h": "6df28784a1e2dd1a5868e8b7b466b5f65e7373dfde42778a418f342348e4ab3aca31fdf0eb306cc4c1a5d63af3632d89696b9743e83b6cb335badfb8eeae2dbe",
+"s": 323,
+"u": "faily/6df28784a1e2/home2.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/home3.mcfunction": {
 "h": "907690824753b55a9874e8c01301a6629b804ed953d40cb9de0801e1a25b220e38ee0d0163489d4b6bb4a6621f9ca0cfc980f08b6324d448bb25c4e089d0bb09",
 "s": 236
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/lost.mcfunction": {
-"h": "fb3e1927cbd0ea97fd152760695ce875a158e31cae7f13c80226f07992328408befe8264f068a8358c5acb833541c6248eed087bf088f493df2733c735bc1d53",
-"s": 343
+"h": "5e2a90ad9eb8efc36ba7477ef76b638505e33f2e6fbf7aa311929d017b5f56d231cee3bf0b9d13c0ffcbbeb1730da96d931e0b9a2c189e87c968b31a7fe2f9a9",
+"s": 358,
+"u": "faily/5e2a90ad9eb8/lost.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/next.mcfunction": {
 "h": "a56bfcbe4c788fc3d358ee27bc5925a5e0d5d370e0dbf83a2cb17926057b13cb8bf7cbd40a8180f07361d4dd053c60f5f83363d6c66773df91394df158658bd6",
@@ -4706,44 +5074,44 @@
 "u": "faily/f741d9c464e5/ocenka.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/ok/lieut.mcfunction": {
-"h": "256cdc267128e44de29d7253f260e1399b46b52cffeb5d4dd58a6dcd446a1d8a890868bd1d6b7405fef517d3a22a04aa5134e56133bbe02686f58569d643f6f8",
-"s": 445,
-"u": "faily/256cdc267128/lieut.mcfunction"
+"h": "689ab3f4f474f7f1a00c8d6bdf7adfe98d1ae5acde0c6ed1bc21c57353b81a777de7dab3999d84a9d792fd3678b113a92cb73ca2285dd583a44a633149b183ff",
+"s": 403,
+"u": "faily/689ab3f4f474/lieut.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/ok/nurse.mcfunction": {
-"h": "2d9c12aed84210c030f218e8209c97b75683de1cde0828de6ec575b03f2f5e2cb4f1afe6b90fdfa1e1efe7ea2c3f53e2cd304837f30202efebdbc3f9ba9a696d",
-"s": 466,
-"u": "faily/2d9c12aed842/nurse.mcfunction"
+"h": "91cf476475d9af0a0e65b88227cf9184aa0d002b3e4c2cff72fc62a5bdfe4d1201f3be0f9358436f409d734fa6cf81a341cc0a7de5d9b025dd4b85257d11160c",
+"s": 430,
+"u": "faily/91cf476475d9/nurse.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/ok/pilot.mcfunction": {
-"h": "8281c416b83aa1a211a5a4c7543b89fdcf950e3168c1efbd45e4549e507e0f834214b0c959e8b871dc80ce451340aa4050696e4e903c51fcc5852df0c9c461a6",
-"s": 427,
-"u": "faily/8281c416b83a/pilot.mcfunction"
+"h": "e46f4c5cff272c124dc9267c52cacc7709c0cdc901fca956bcfa68ddc8d15bda86d8c855dd6d8d6008b8533d35c4f2e8f7c7c9e3243e42c7b637bb4ea8efde6c",
+"s": 397,
+"u": "faily/e46f4c5cff27/pilot.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/ok/rustam.mcfunction": {
-"h": "2c1a40250f13f53ab35b4998ed8af9ea5f01deb808703933e9c1ff28eb5f4a67d807f1d4dfbb4966fe4108876bb993fb455acd6eb0b99780a5bc1e8efec19217",
-"s": 465,
-"u": "faily/2c1a40250f13/rustam.mcfunction"
+"h": "40830adc67a1236202cf559b58c272398cc6b906df2d44d4762e52093dbdab7e489feb369edd60d20426eed8b43b474d74f89ebb9a50a79cbbfae066ab0b0dda",
+"s": 408,
+"u": "faily/40830adc67a1/rustam.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/ok/soldier.mcfunction": {
-"h": "9c1faee16e9549ec724ac7cb29fa9ee22f083372392c21d69d1e1b83d1f325cfb2c4a277d6fd2192b39a1621212d3f323811cc3e3e6a9400d452f4139f1ba684",
-"s": 434,
-"u": "faily/9c1faee16e95/soldier.mcfunction"
+"h": "cfe3228015bedc4d3a4cd340d48017ae195de7357f6ba6dc24bcaed432cde20f3c034f99ee490884a39c6823e389f84730cd9658c2fa6d71a0f85230adb8244f",
+"s": 417,
+"u": "faily/cfe3228015be/soldier.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/ok/teacher.mcfunction": {
-"h": "350c2db6119ce59cae3ff0528f6f008cbcc1f9b80e911781967625f788db5af50c5b6f4918944a1ee451aecd310a53b381cd317901eeb2e268f65eb3da53937c",
-"s": 450,
-"u": "faily/350c2db6119c/teacher.mcfunction"
+"h": "5b3176d8794e86f0cf78f933bbc9662e81d77a626489ebd4877c272e1f615f4626206b8e558c7b9ad37436ff8d1c8d9cc4b09f9b4acfb31631bbeea08d89d55c",
+"s": 434,
+"u": "faily/5b3176d8794e/teacher.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/ok/timur.mcfunction": {
-"h": "717dc81adc2b8e4b8b448958d15ff5dc5c185f5590345e6fc505472df357b3e397be639c212a2701cc825e13bd5dcc578187392f4811e733fb06cdfcc79a76c1",
-"s": 449,
-"u": "faily/717dc81adc2b/timur.mcfunction"
+"h": "d8330a6037fb523d9a74f5aeac82d27d0c40b2a3d3c92ec9fc916dc27a51f7ebdf10b331fcf9782e61ae46be8e35cf1fade949f033a50202447c562936a63c17",
+"s": 417,
+"u": "faily/d8330a6037fb/timur.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/ok/valya.mcfunction": {
-"h": "f85c36a15d93ec6819f51110bcc4a9a7ca91eb5926e51212ad5950728035abacb76d298c9e210547d7a342deafed3a30d2cfb6b1a1798b786c31de00f1feb387",
-"s": 449,
-"u": "faily/f85c36a15d93/valya.mcfunction"
+"h": "5a8e8a9ef75f8c367eb5bb1fb935f028244649128faa1ae79e75ab107b62ce275feec1c31879bd7798eedf4fb46d5adf3963eb2f723b8975d4482fde81ee2a84",
+"s": 416,
+"u": "faily/5a8e8a9ef75f/valya.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/p/lieut.mcfunction": {
 "h": "6672a8ae189077b0a0e22241636287a003c3f1deb2e43329d5c1a15c040e7484184a84057e900915610f34be37e8a082071258b4b2bce2d1f7cde4ecc33ee9e0",
@@ -4783,9 +5151,9 @@
 "u": "faily/27004a4e7ff2/place.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/saved.mcfunction": {
-"h": "6ddf00ef34b49aa7c279080552a811bd07c9e916139acb9c1a29d17b82e0f78cef40ad3cce10dcfc07c7196fde98709d1f628b685fa3d97d90feffbe917b6016",
-"s": 1595,
-"u": "faily/6ddf00ef34b4/saved.mcfunction"
+"h": "cb5893822c33e4592cd54721456565a1486c74411f122f06c77b33f9a33598d657cce434a41730677741e7d6d58716440dfdf1e1ff009f35fa4859487157affa",
+"s": 1429,
+"u": "faily/cb5893822c33/saved.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/spas.mcfunction": {
 "h": "410f7949e76bc9473344747d8cf7e299110d92d5f70d780ca8bd1b4b350d919c044a216bb809a046c7d551313a6311bca084f05604a68996cd28df91c6db5194",
@@ -4793,8 +5161,9 @@
 "u": "faily/410f7949e76b/spas.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/stay.mcfunction": {
-"h": "9e4b453b6d6b54fe07094f8ddee89056335e98ecd68ac74179f149708554a35ff222f5a3077095f9ee2d553d7858643fe542490f70a341cc1ab93c947b8758ea",
-"s": 872
+"h": "2661ef10aca23e13ae3db0cdac8e9e637d54d806b71898f8f878cf4a1c612d527ca8c83856ccdbb10559427c7da353f877e34259320d3deb64221d83f3feabf2",
+"s": 865,
+"u": "faily/2661ef10aca2/stay.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/tick.mcfunction": {
 "h": "48d1aab319fb26d44dcc8c7c3d4ca3144669b5e0fc5682f78eea83d81482894580eecf16295a15565329a1276fdb541b6b133da8208158a31583307021f62aed",
@@ -4821,14 +5190,14 @@
 "u": "faily/edf9d66fbe6d/rustam.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/soldier.mcfunction": {
-"h": "ebef087219accd56c13fd990eb12e6371e20d820380ff8dc7a56671659008f8777e1e0eb43e99d0c83688508e26066c7af57611700067d4ec713bcb3f786f8ac",
-"s": 7629,
-"u": "faily/ebef087219ac/soldier.mcfunction"
+"h": "919252f3dc6f8562a118049c5c6792d5ea72e245b278b0f839cbb992232dc0db74009f3720bea6a8696d27653423f9bf09408d5a70d21eab0a5818afc1854bf7",
+"s": 7630,
+"u": "faily/919252f3dc6f/soldier.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/teacher.mcfunction": {
-"h": "3a9779c1f376bbaac05ca1463c126b782f02cd008fa3ac06df87b1de81802c8b329a20ef1abeb2f2be9590c0fdc109aff8edd2c1cb2f1f198576fd13fec317dc",
-"s": 3759,
-"u": "faily/3a9779c1f376/teacher.mcfunction"
+"h": "4d9cd45ded362f20ac9713c32c28624352eadaab8381f20e3946f741a293aacf9eaaf1799513f2b0202c69a2a96a4dc85f8651a904067990c1846fc54d1d644f",
+"s": 3758,
+"u": "faily/4d9cd45ded36/teacher.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/timur.mcfunction": {
 "h": "e97808ee8e4dd9ba8099dc996033ce2d493fb5fc757c2210a4e424a59e75d881f4a1939c24cda80d28088191459c363a60e41804735d34c3725443871ba8625e",
@@ -4846,44 +5215,44 @@
 "u": "faily/3ac8f6409f50/viz.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz/lieut.mcfunction": {
-"h": "023da5d07a42f5c9bbeb943e74845a724d2069e6e4fbd7e69fcce8478d33ba93a13d28794e2d753ac5598e5a11f35a583580436e92976ab78dc0f8f72de3abfc",
-"s": 594,
-"u": "faily/023da5d07a42/lieut.mcfunction"
+"h": "8eb8dfef81c4c7f270ba2b30ce4149625f6303cfc0a8d689d362589c9a90281d5369b4fe6f48ccd65e76a50c040563a77b9ab839552f1bde943b8235979e5835",
+"s": 528,
+"u": "faily/8eb8dfef81c4/lieut.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz/nurse.mcfunction": {
-"h": "b9fde8d0c3bef1a6bcbf0d611508068dc380efb08d4c4217fa24a506eb2d68373fcd5f5b6d4fffff64f38111a2bcf1b1dfcffdd279eaf4baec44b6089c6ef73e",
-"s": 615,
-"u": "faily/b9fde8d0c3be/nurse.mcfunction"
+"h": "63a21ce2fb7efa209a1cba4dc6ae7227a3164eb04fa6a0e288bb0e27fa61253789e8ff86f2eca90d43de3559165802e752c20dabc0dfa53105db34b1cf111340",
+"s": 531,
+"u": "faily/63a21ce2fb7e/nurse.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz/pilot.mcfunction": {
-"h": "c3e338e13069363d7a53a6b137c66f45151e31a0c672aeee91f73b0c2bd8c6a80e3b165d8bb677736b3287da2a78741691fe9ae9e8c595056574e38aee46c50f",
-"s": 613,
-"u": "faily/c3e338e13069/pilot.mcfunction"
+"h": "99978f3894044d2078b5bbc1be89f6ca81c0271f96f95bd53899e09d082fe28fcfd24641230cbf341cb0ee2f0be39a0761b7688d7a0abdb700a5a00974a242f9",
+"s": 514,
+"u": "faily/99978f389404/pilot.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz/rustam.mcfunction": {
-"h": "f091a057cc070cafb4a07c6db539ec4774f49806e6700bc44ab201ffdadd66bb752cb6c115f6d66d23aa2c0475eeca04370f8a231da83d9137c3f1ae914897c1",
-"s": 585,
-"u": "faily/f091a057cc07/rustam.mcfunction"
+"h": "3b3be2e7a823b19bc674e5b736aaaec319a7d64ac582e8d39bdfce62450a8833ca92875b1ac1b5d11877d9de5f94018302199df883b392a1f6f7d6ddaf8fe63e",
+"s": 523,
+"u": "faily/3b3be2e7a823/rustam.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz/soldier.mcfunction": {
-"h": "8693d6e8e7b723144616d468df8eccd3b3005370173c3b2248b3b01c46b1c2ab1b923debb3d2c5b37ce0d88727e123bc686bfbf51dd4718a9ad6d752220acafe",
-"s": 599,
-"u": "faily/8693d6e8e7b7/soldier.mcfunction"
+"h": "a3a5277b8cb8d3fde1c36953e6e5789814c2ae99405f0a5d7d43af302f3a11085e6318dea2c86dfd4c2dd2faea40f9e398a0ce312a5cbc8acc53aa50ce6ddef2",
+"s": 530,
+"u": "faily/a3a5277b8cb8/soldier.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz/teacher.mcfunction": {
-"h": "5d5909c39f53062bc3c1afba6611518c99bcaf45067af84f8dd18e5ae341de9f6ae28fd5fe45b7a46229baba7f8af398909a3e6dd8fe9b598fcd815061b01c2c",
-"s": 631,
-"u": "faily/5d5909c39f53/teacher.mcfunction"
+"h": "827b1279b3e2744d777d61dbccbdf399c3ef11ac2e06a39100762eeaa1a786fadd1e7f968f7a5d580fd390460b33740a838c175c5d75e258b8c0915311f78c07",
+"s": 542,
+"u": "faily/827b1279b3e2/teacher.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz/timur.mcfunction": {
-"h": "211e29486dfbcf0dad2174be4718a4318f24d239f7f2c61391aa5e97b47c64f8c35768f7214413a2e7f8e69cc05a9239a1748ce72a2faaa9d49439761fafd42f",
-"s": 603,
-"u": "faily/211e29486dfb/timur.mcfunction"
+"h": "28084038fd03aff0cbc82b239d1eb2a7734b0dd3857117a0005d9bc57d25ff45f858fa0fc0a2f3494de188ca8a9f8e94c396db69e2f9a36c5e836bbf97b32691",
+"s": 522,
+"u": "faily/28084038fd03/timur.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz/valya.mcfunction": {
-"h": "5bbd28a1e9107778e26cfec472661ff91454bb9b3e8dfeb02615389c24fc1a5bcad96c9440264354e71d60bad032624e4ae7712eadf8e28dc40b944a9e829e77",
-"s": 611,
-"u": "faily/5bbd28a1e910/valya.mcfunction"
+"h": "0e9621045d8000e6d3b62dc9df617977607b0aa968a314f76341cfaf0f9938e3f78b6070f0a1a074f1f12d785876de969787846aa4e9aa91483abd5504aad1d5",
+"s": 532,
+"u": "faily/0e9621045d80/valya.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz_kto.mcfunction": {
 "h": "1cd72752370f0687a5decee44e8e5268ed797d2e6e6413e938ab4409be59eb479a4ad2a91071e35417698aee339f8383889baf10f011099317901f439ff61faa",
@@ -4891,9 +5260,9 @@
 "u": "faily/1cd72752370f/viz_kto.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz_lager.mcfunction": {
-"h": "6d8ab50981a1936002628b0770c6391b703331d49a2dd1696e002654f8bbc1d781ce6decf9031f820e52c7178a454995165907149148deec3b55e5b7e62db184",
-"s": 1359,
-"u": "faily/6d8ab50981a1/viz_lager.mcfunction"
+"h": "9b3d99f23e91cfeeae30b1e379bf366b603831da098fa7486d94da837afdf35867cf994bbbd807ca11de26bef3a9affbedbc06f37b600714da33955d65284173",
+"s": 1193,
+"u": "faily/9b3d99f23e91/viz_lager.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz_mesto.mcfunction": {
 "h": "de98e5371d1f42d43424602b8428dac0bc7679cb0dd1c530ac8e80da59df46744ab83cb9c95500e38a7d7e193f05e2649cb7f798043197f905e2625913d73b55",
@@ -4906,24 +5275,28 @@
 "u": "faily/cc9797dc347e/vybor.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/spot/go.mcfunction": {
-"h": "d50f12a0c5683b2e39f1521b2101af744823dead79c07e8f4b851d0afe2a93d494241fe30ba369fc0571915dacc8feb9b908a4a2b9585e40af8f28c1b5918777",
-"s": 2509
+"h": "8d6c13c96bbe04cb5ac2098add2394601a0dcd0b9cb5d9af52481fc04400802bc99472048f50da6cd0e0141a2bd2912765cc8a2a74fba49974e948a66b69bcf1",
+"s": 2469,
+"u": "faily/8d6c13c96bbe/go.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/spot/late.mcfunction": {
 "h": "17f954340a8866fa76c189c6d1fdb2dc8de8e5ce8190e37da83d0e59cb718c7004457d1cd5d09954053449b22bfde651284b96497ab3f54d393372a4cf16152a",
 "s": 43
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/spot/part_a.mcfunction": {
-"h": "6010e5dbb2ff6dc049c5331bf68d1ddd936b69dcf990ab3d90d2e07d678438697bf9d2ee453b441512bb71ba557fdfd93837abed8519176a4e2d65d6b0979138",
-"s": 536
+"h": "a90d028bfc83e06660941263d05927b32c1ed5ae898ebb0493bd78b94555e0e5898a254066b0ce822434115c7d3281d6982aa4091f036a44bf3942384039be94",
+"s": 523,
+"u": "faily/a90d028bfc83/part_a.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/spot/part_b.mcfunction": {
-"h": "274e80a6722a7f9d267fc8763692828a5484a4bc80a4c882304734c2d21a91291a8f8dcc50b65d39d4803c1894ff2de8b3d5e681ffb1c1b0ffade37317f4a1cd",
-"s": 874
+"h": "6694bec21ce027f7032305a5a27a93ba842c99e5266b716e3378abcd8258dc0372898bed10d797625f33a993c2854e0023a6c50d7038d38515f29b3572f3812a",
+"s": 754,
+"u": "faily/6694bec21ce0/part_b.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/spot/part_c.mcfunction": {
-"h": "758310c150362a92bdbf76505843f34a9edf3a019223438ca098766081b107ddf29d708da3da5cbdad9608f66ae828871f5e3cfcb2c31068154cd246bdba4c19",
-"s": 538
+"h": "400e66a8d98b4505ff44859b5bd7be6be6db0c79ec1d5a647198e78e63907bddfdf06b50e440b7f6adf72d01a92cc77b9c2e67c4f5a5d09aace921b2e0574bb9",
+"s": 519,
+"u": "faily/400e66a8d98b/part_c.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/spot/show.mcfunction": {
 "h": "b96452a9812df5262e35de58027ac0c2909d363dd459ce3185eea820a6cb8f54731ee7a63131b622d6845973d50034e15d1c38e9b4f9c552c2df06c66442ac9b",
@@ -4938,20 +5311,24 @@
 "s": 454
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/tier1.mcfunction": {
-"h": "49d6b8d3f27e6f83870cb651fe9751bf8773bbb9195893ea35ae77c4f4e0fd9eeee808a29fad0b126f4dfef589976826cd043e7f66992636e8993e1fcf2a2cb0",
-"s": 427
+"h": "b89d5e63f7b44628d3677e1fa39a988461fb6d140b2063370028e8eea70c4b1f857761597c747632005324691f4286e867527160253109fd892849685dfaa914",
+"s": 329,
+"u": "faily/b89d5e63f7b4/tier1.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/tier2.mcfunction": {
-"h": "87f065408a5819eaea7d8b135542d96286ecfa1b6f3f28f03cf740850a40c2f5b2570b281c363228cbb105a6830d48c6549d696069dc9a85440536a39c0db426",
-"s": 365
+"h": "f7a25e429b2cb0d4b7036d3abbe16fc13acfcef45c51e6c38b73143e4fe346e95cc23c28e47ccac8c824fc9b0d218fb49a0cd7eab490cbbd7dd39621288e2e90",
+"s": 324,
+"u": "faily/f7a25e429b2c/tier2.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/tier3.mcfunction": {
-"h": "624a1202863fc4b579a714e7c7d3bc052c040b67a309e0e0cdd87971a1347d5a66403c6d2a7b45e02216a906f086c907f761c9312fc27c27736f8c800f431517",
-"s": 390
+"h": "241bb0779a996237f6cbdba12b38284bfa192099766f5d885570171923485569c894f599bba5868943d3f64d4da96ff1077fbaa6780de63c646afe4cb2efd5a9",
+"s": 330,
+"u": "faily/241bb0779a99/tier3.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/tier4.mcfunction": {
-"h": "bb480222657bc50daea0ce17d9bfebd4951866de341285b3149cd873d4c1e33afd8e5afb1ae69a4bf304952c6b46bdaf2468a5dcaad87e406ea9796f24482580",
-"s": 421
+"h": "ea3c2a0c97cd0be7a1b26d13910e582c16b7fc19886ad16c9c1c948a0aef6ddd27089c798d9b59d6ef919427728f2df317be0300904b7641f32d1fd2e56052ec",
+"s": 328,
+"u": "faily/ea3c2a0c97cd/tier4.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/tonic/p.mcfunction": {
 "h": "523509791322c140a5d7a04c66c448d5841192331db70b994b5898953b5337b211257ae76836836dd11dd240fd7f0d0539d7dd6d57db93e6c576710f7eead8e1",
@@ -4966,20 +5343,23 @@
 "s": 15
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/vaccine/done.mcfunction": {
-"h": "fad486b24b0d4cdab15196c353137310e17aa2e3a0a84c95e6345f73ee411baddfd87cbe38388c4796343baed5ce59363198931b43d67e36feeebf30bddfea8a",
-"s": 1822
+"h": "fbac998585ec259441115f18430752806a4beef92f655dc7423c0369498e31e7d2bdb9198554c1c33eee74e6c1bad11c77fe1e7da0b72e7aa5b7e42f427a987d",
+"s": 1764,
+"u": "faily/fbac998585ec/done.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/vaccine/mark.mcfunction": {
-"h": "954e67dd4529159f80be1ed72aeffb7c63dabfed32a384fa6a04130b24ff52624d42a44585716e1cddc5f2afa0b67bb72863b1a50c554bee77f4fd0c431430bf",
-"s": 1078
+"h": "de488a887b40d9b9fa0cd91e25cd054b99e51058b7acc2aeb8e45efe1dd87f734b771b59c46cd2542ce2d9a26e4e60ddb748257bc01f66dbf1f6175240a1c0c7",
+"s": 1056,
+"u": "faily/de488a887b40/mark.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/vaccine/ready.mcfunction": {
 "h": "6088f1dbee1ce8ab796d4068ad0ba3d01f10948dacc6bd3a92dc1155c66149a576a7dd3d9acfc358bd3b68e921018683b374c5dafe2608b1b410351f931da2b0",
 "s": 2178
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/vaccine/tick.mcfunction": {
-"h": "e599335e17f18f9272154abfa469a327688663d2b00fa2f2f99f049403a0e939f0afd71ba5f9445cfa863b9afcd51dede56a2db5b967b4877c34196e0ee82c11",
-"s": 2440
+"h": "651bac6ed839663d554c50646576a58c60f7b9a21f266973d62e1d2307b5311de2729a84e5ea7eff79f73927286455185b3b5cfefa78bb7d830fcc8ec190ede3",
+"s": 2363,
+"u": "faily/651bac6ed839/tick.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/vaccine/wave.mcfunction": {
 "h": "c58f765727d619e99d0ec3faa2afd6de5f53ddb8850bbda9b16cae55fc460ebcc3631ca79f6c178055595a60115ac6c8bbb1bbab666f88980b1fbc25ca5bbfeb",
@@ -8486,9 +8866,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "7f27a2163d21f2f283f5e18970ecb484309839aa465a8a1fd3956a00dc945dee857568dc5cb689ee8225a21f6371f1406fb2fdb4f9a2c1c89771d44a1f3cae63",
-"s": 3706664,
-"u": "faily/7f27a2163d21/zapoc_auto-1.0.0.jar"
+"h": "cf29e3a39b19849e86927396c0d21c7d9f224029e336fed50cba1812c335dcf45b82696038b96b7ca9a0e36902bc04b159d9267aaf600d6b308500daaa55245d",
+"s": 7389745,
+"u": "faily/cf29e3a39b19/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -8496,9 +8876,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "ac4ff6b20025c64c157b353104c40f582e13652aa6a46024313c550efd60095c1047fd8a59bf18bc1fa3ebfe251ceead2a7bb8578e627638b313133dd1f9551e",
-"s": 903810,
-"u": "faily/ac4ff6b20025/zapoc_start-1.0.0.jar"
+"h": "bf7e21bd467c0c49b3a08f8ea63e4ab04dda45c3deb2dea5f0b4f75b67cb9d716a3c9ecb2fd482abb1cb1e8997a020bb4ed0735be2d88a4efeb498183349fe31",
+"s": 927401,
+"u": "faily/bf7e21bd467c/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -8896,9 +9276,9 @@
 "u": "faily/a2e51b151b1a/p4.json"
 },
 "patchouli_books/diary/en_us/entries/guide/g_drop.json": {
-"h": "ca98222c0636a5748734f4a488affc0739db1d42c2bfe28ffe545638150767c0a79ad36e168a9a2a3ec7941a8b1df2cb0b421edd5786ce37d22417ca8d779bce",
-"s": 670,
-"u": "faily/ca98222c0636/g_drop.json"
+"h": "d20dcd6408aa179590959dddf30d57efe0d79b83015ef00ad4fb425586f35ad2891285f089279933f6e276f43e6e84c2086eaa2231404b06e98eb7faa34297f0",
+"s": 844,
+"u": "faily/d20dcd6408aa/g_drop.json"
 },
 "patchouli_books/diary/en_us/entries/guide/g_first.json": {
 "h": "0bbc63a16188cb540dfeb6c42d51d78d50139a89b45f26ab04a6c336b3b11aa46faa835ea70aa2c43c1ff3182540efef58ea24f76f0eb98ea67593e1bdd0335b",
@@ -9232,6 +9612,24 @@
 }
 },
 "history": [
+{
+"version": "5.23",
+"date": "24 декабря 2026",
+"added": [
+"Мини-задания от спасённых. Подойдите к торговцу у костра, и он попросит о деле: убить зомби, поработать битой или ножом, стрелять в голову или забрать спрятанный ящик.",
+"Цель задания висит короткой полоской сверху экрана, до ящика ведёт стрелка с метрами. Сдавать ничего не нужно: патроны к вашему оружию и мелкий подарок получает каждый сразу, даже если торговец уже ушёл.",
+"Рация заговорила: у доктора Ким, бабы Вали, станции «Север», Борта 17 и остальных теперь свои голоса. Голос синтетический, громкость меняет ползунок «Голос/речь» в настройках звука.",
+"Новый ствол в добыче и у Нины Сергеевны: винчестер под .45."
+],
+"improved": [
+"Осталось 25 разных стволов вместо почти одинаковых. Те, что уже лежат у вас, остались и стреляют.",
+"Один и тот же ствол больше не падает подряд: выпадет другой или патроны.",
+"Патроны чаще подходят к вашему оружию. Когда их мало, падает больше, когда много, меньше.",
+"Пока рядом зомби, рация и мысли ждут и показываются, когда станет тихо. Сразу приходит только срочное: просьбы о спасении и отсчёт в обороне.",
+"Почти все реплики укорочены до одной строки и висят примерно вдвое дольше.",
+"Обновиться нужно каждому, чтобы слышать голоса и не видеть реплик в бою. Миры не меняются."
+]
+},
 {
 "version": "5.22",
 "date": "24 декабря 2026",

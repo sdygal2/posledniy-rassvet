@@ -1,0 +1,680 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tacz:modern_kinetic_gun",
+     "weight": 9,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{GunId:\"tacz:uzi\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:10}"
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "min": 48000
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:modern_kinetic_gun",
+     "weight": 7,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:15}"
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "min": 216000
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:modern_kinetic_gun",
+     "weight": 7,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:15}"
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "min": 216000
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:modern_kinetic_gun",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{GunId:\"tacz:aa12\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:4}"
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "min": 384000
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:modern_kinetic_gun",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{GunId:\"tacz:rpg7\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "min": 528000
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:melee",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{MeleeWeaponId:\"lrtactical:baseball_bat\"}"
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "max": 95999
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:melee",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{MeleeWeaponId:\"lrtactical:dagger\"}"
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "max": 95999
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:melee",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{MeleeWeaponId:\"lrtactical:karambit\"}"
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "max": 95999
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_axe",
+     "weight": 5,
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "max": 95999
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_sword",
+     "weight": 4,
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "max": 95999
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 3
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tacz:ammo",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 15,
+        "max": 30
+       }
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "min": 24000
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:ammo",
+     "weight": 9,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{AmmoId:\"tacz:762x39\"}"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 14,
+        "max": 28
+       }
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "min": 192000
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:ammo",
+     "weight": 7,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 5,
+        "max": 11
+       }
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "min": 24000
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:arrow",
+     "weight": 12,
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "max": 95999
+       }
+      }
+     ],
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 10
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:bow",
+     "weight": 4,
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "max": 95999
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_ingot",
+     "weight": 5,
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "max": 95999
+       }
+      }
+     ],
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "legendarysurvivaloverhaul:bandage",
+     "weight": 5,
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "max": 95999
+       }
+      }
+     ],
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 1,
+    "max": 2
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 7,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{AttachmentId:\"tacz:muzzle_silencer_socom_rc1\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{AttachmentId:\"tacz:extended_mag_1\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{AttachmentId:\"tacz:extended_mag_2\"}"
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:value_check",
+       "value": {
+        "type": "minecraft:score",
+        "target": {
+         "type": "minecraft:fixed",
+         "name": "#st"
+        },
+        "score": "zst"
+       },
+       "range": {
+        "min": 48000
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:throwable",
+     "weight": 7,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{ThrowableId:\"lrtactical:smoke_grenade\"}"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:throwable",
+     "weight": 7,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{ThrowableId:\"lrtactical:flash_grenade\"}"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:throwable",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{ThrowableId:\"lrtactical:molotov\"}"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 1,
+    "max": 2
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:gold_ingot",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 6
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:dried_kelp",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 9
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:cooked_cod",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:emerald",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

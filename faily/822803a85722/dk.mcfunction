@@ -1,0 +1,1 @@
+$tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Неизвестный"}, {"text": "", "extra": [{"text": "В доме культуры по ночам музыка. Проверьте. Координаты: "}, {"text": "$(x) / $(z)", "color": "yellow"}]}]}

@@ -1,0 +1,1 @@
+$tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Баба Валя"}, {"text": "", "extra": [{"text": "В церкви отец Василий всех переписывал. Координаты: "}, {"text": "$(x) / $(z)", "color": "yellow"}]}]}

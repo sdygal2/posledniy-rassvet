@@ -1,0 +1,1 @@
+$tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Нина Сергеевна"}, {"text": "", "extra": [{"text": "В лагере у озера остались наши списки. Координаты: "}, {"text": "$(x) / $(z)", "color": "yellow"}]}]}
