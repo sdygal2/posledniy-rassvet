@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.20",
+"version": "5.21",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -8495,9 +8495,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "0b62fdc3dd54cb700b7a3392ae31645e19e039c0e66024ff81afe1e8d6f90012c4b2e495d7ed189af1d6138a76fb55051185bdb3d47811efa77eb53b4dd9dc86",
-"s": 902953,
-"u": "faily/0b62fdc3dd54/zapoc_start-1.0.0.jar"
+"h": "fd7722bfe4ee55a1e44e9fc991d99ea2fb4a871cd589a3d090cc855a291b8f40adb2723584fd90ce8bb76efb96b1d3e8c7afbb2dcc0028bce56961fa95f8e178",
+"s": 903037,
+"u": "faily/fd7722bfe4ee/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -9231,6 +9231,14 @@
 }
 },
 "history": [
+{
+"version": "5.21",
+"date": "24 декабря 2026",
+"fixed": [
+"После светошумовой гранаты больше не выбрасывает из мира с «Ошибкой сетевого протокола». Так бывало, если игрок оглушён, а рядом зомби; ошибка появилась в 5.15 вместе с новыми звуками зомби.",
+"Обновиться нужно каждому: ошибка была у каждого игрока своя. С 5.20 можно играть вместе, миры не меняются."
+]
+},
 {
 "version": "5.20",
 "date": "24 декабря 2026",
