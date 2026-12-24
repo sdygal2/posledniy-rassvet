@@ -1,0 +1,1 @@
+$tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Доктор Ким"}, {"text": "", "extra": [{"text": "Приказ о тридцатом дне лежит в горотделе. Координаты: "}, {"text": "$(x) / $(z)", "color": "yellow"}]}]}

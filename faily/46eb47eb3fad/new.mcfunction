@@ -1,0 +1,32 @@
+scoreboard players operation #d30 zpl = #now zpl
+execute if score #won zst matches 1 run return 0
+execute if score #now zpl matches 2 run function zstory:p30/n/2
+execute if score #now zpl matches 3 run function zstory:p30/n/3
+execute if score #now zpl matches 4 run function zstory:p30/n/4
+execute if score #now zpl matches 5 run function zstory:p30/n/5
+execute if score #now zpl matches 6 run function zstory:p30/n/6
+execute if score #now zpl matches 7 run function zstory:p30/n/7
+execute if score #now zpl matches 8 run function zstory:p30/n/8
+execute if score #now zpl matches 9 run function zstory:p30/n/9
+execute if score #now zpl matches 10 run function zstory:p30/n/10
+execute if score #now zpl matches 11 run function zstory:p30/n/11
+execute if score #now zpl matches 12 run function zstory:p30/n/12
+execute if score #now zpl matches 13 run function zstory:p30/n/13
+execute if score #now zpl matches 14 run function zstory:p30/n/14
+execute if score #now zpl matches 15 run function zstory:p30/n/15
+execute if score #now zpl matches 16 run function zstory:p30/n/16
+execute if score #now zpl matches 17 run function zstory:p30/n/17
+execute if score #now zpl matches 18 run function zstory:p30/n/18
+execute if score #now zpl matches 19 run function zstory:p30/n/19
+execute if score #now zpl matches 20 run function zstory:p30/n/20
+execute if score #now zpl matches 21 run function zstory:p30/n/21
+execute if score #now zpl matches 22 run function zstory:p30/n/22
+execute if score #now zpl matches 23 run function zstory:p30/n/23
+execute if score #now zpl matches 24 run function zstory:p30/n/24
+execute if score #now zpl matches 25 run function zstory:p30/n/25
+execute if score #now zpl matches 26 run function zstory:p30/n/26
+execute if score #now zpl matches 27 run function zstory:p30/n/27
+execute if score #now zpl matches 28 run function zstory:p30/n/28
+execute if score #now zpl matches 29 run function zstory:p30/n/29
+execute if score #now zpl matches 30 run function zstory:p30/n/30
+execute if score #now zpl matches 31.. run tellraw @a {"translate": "zapoc.say.radio", "fallback": "%s %s", "with": [{"text": "Борт 17"}, {"text": "Туман. Вылет перенесли на сутки. Успевайте."}]}
