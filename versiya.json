@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.17",
+"version": "5.18",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -4782,9 +4782,9 @@
 "u": "faily/27004a4e7ff2/place.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/saved.mcfunction": {
-"h": "dfd52b7bc565e89707fffb31ccb0ad9464ecaef30d42e51039676f7c5e095b8c7c968ce5ee8525096012d70225a7bbbcb9e34eff3abfc2d4bbb1ab3e7562177e",
-"s": 1577,
-"u": "faily/dfd52b7bc565/saved.mcfunction"
+"h": "6ddf00ef34b49aa7c279080552a811bd07c9e916139acb9c1a29d17b82e0f78cef40ad3cce10dcfc07c7196fde98709d1f628b685fa3d97d90feffbe917b6016",
+"s": 1595,
+"u": "faily/6ddf00ef34b4/saved.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/spas.mcfunction": {
 "h": "410f7949e76bc9473344747d8cf7e299110d92d5f70d780ca8bd1b4b350d919c044a216bb809a046c7d551313a6311bca084f05604a68996cd28df91c6db5194",
@@ -4800,44 +4800,44 @@
 "s": 526
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/lieut.mcfunction": {
-"h": "3660842043a32f31e5397a724f902a7057c46ef5a6ec962972aca690c47bc388165f8cc3c58d9d257ca9c0fb20c4294bba3bb980118348c6438fa060975a232b",
-"s": 8585,
-"u": "faily/3660842043a3/lieut.mcfunction"
+"h": "a401c16d2b9637f5af435621e5796239b1e0b5bf8b5b7def71209439471184994f75053971dd5ecbd2e0777700365377a48d31ddce434149f9952b647b0fbba9",
+"s": 8283,
+"u": "faily/a401c16d2b96/lieut.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/nurse.mcfunction": {
-"h": "32a981be25f13e3d72a290b4a84c68066a980cd86ae04d87ebe7d5939eb429252c469412d7aefd3d3dcc629e68fae3a4230de7bf3516521a6fa8ae20d32bccc4",
-"s": 3358,
-"u": "faily/32a981be25f1/nurse.mcfunction"
+"h": "3324a348588834c4fd9694c1de12ca8eb6f3b9efd0fed91980c166fe5412a37793ab72893824d3f8d9839cbff0d51239a45caa4f76774f0a04ecb9ce2911935b",
+"s": 3401,
+"u": "faily/3324a3485888/nurse.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/pilot.mcfunction": {
-"h": "418d74aee2e1fdad937e48dd39c0da145e1642909242e214bb577220c03461baba6d7b150b7f54211fc959754715d4340f73321a568904b16d9aca66f9961847",
-"s": 7371,
-"u": "faily/418d74aee2e1/pilot.mcfunction"
+"h": "e3febe6185b8987bfbf9be496205660c0e9b7bce70a15dcfe0db81f72bea3b2277c6707b8ed626f27083c01b06dc9135a0be65f52444b0225cbca3d55ce9503a",
+"s": 7307,
+"u": "faily/e3febe6185b8/pilot.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/rustam.mcfunction": {
-"h": "4af30dec452ec8a2edf8f62da137d9f8b397598f4030334892a3d88ebcbdbd7e38d8d01da18bc5ca29056cc4b5366e3ef16e4c9842dbe6e672e97989fe040652",
-"s": 4384,
-"u": "faily/4af30dec452e/rustam.mcfunction"
+"h": "edf9d66fbe6d8a35e55189d9eedf357705b0f2585372e8f412bdfce56f4876f2feff19ddb55792888166266ca2b56de374fc9fa9c51935cbe66a74207649783e",
+"s": 4515,
+"u": "faily/edf9d66fbe6d/rustam.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/soldier.mcfunction": {
-"h": "5693bcebf97484596e6205419bd11452edf4f42d267de04900328a5799a079075ac5f41b48a138f22e4a2ab14fd36562986536c6e69083ffd8591884e54f7aab",
-"s": 7321,
-"u": "faily/5693bcebf974/soldier.mcfunction"
+"h": "ebef087219accd56c13fd990eb12e6371e20d820380ff8dc7a56671659008f8777e1e0eb43e99d0c83688508e26066c7af57611700067d4ec713bcb3f786f8ac",
+"s": 7629,
+"u": "faily/ebef087219ac/soldier.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/teacher.mcfunction": {
-"h": "cf8d86db00dc6ffbaac4d9f2d00a632cdb121140b5abb02e30a20d25e8c1e0b394fc6adba89d554f13f04bca3b7bb054a5aff43bc6c73fd067a7f9f43376c1d2",
-"s": 3671,
-"u": "faily/cf8d86db00dc/teacher.mcfunction"
+"h": "3a9779c1f376bbaac05ca1463c126b782f02cd008fa3ac06df87b1de81802c8b329a20ef1abeb2f2be9590c0fdc109aff8edd2c1cb2f1f198576fd13fec317dc",
+"s": 3759,
+"u": "faily/3a9779c1f376/teacher.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/timur.mcfunction": {
-"h": "ffe538965edbf15d585a98cbe01682c219b0bffd9c8bcc6f3e5bcfa00249b00bf632bcc7a73b581f41f00718011b6fd2bd0e6977d29ee235fc42c0b93159327d",
-"s": 4325,
-"u": "faily/ffe538965edb/timur.mcfunction"
+"h": "e97808ee8e4dd9ba8099dc996033ce2d493fb5fc757c2210a4e424a59e75d881f4a1939c24cda80d28088191459c363a60e41804735d34c3725443871ba8625e",
+"s": 4457,
+"u": "faily/e97808ee8e4d/timur.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/torg/valya.mcfunction": {
-"h": "6922a637466780912426eb1977b8953963223107fc0c1614ee55320b179d763ae527fa3f6a745611c5e3941b09bef46cd4fc72e0a7b68da681160a4ca8bf0458",
-"s": 3809,
-"u": "faily/6922a6374667/valya.mcfunction"
+"h": "ac75f7df71e52c62bafb4bb3c41e69cc2f2d5e279ae3875abd5ec77d712612dc0bae51f67a4db9bb88fd54e6b8aeb98528e678bbb5e4be52725c2ea4e2849bd9",
+"s": 3895,
+"u": "faily/ac75f7df71e5/valya.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz.mcfunction": {
 "h": "3ac8f6409f50d0f09a4d364fb8a5b8c170814b5cf74749a24a3e5f88d375c0b5f97251d0d45709f2f0be01e113db80df996211ed40e6a83ad7d1c2d59fbc464f",
@@ -4890,9 +4890,9 @@
 "u": "faily/1cd72752370f/viz_kto.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz_lager.mcfunction": {
-"h": "44eb334eab6a302e8a922e24fed44d294edba0f2fbcb00c72eb2f3361f8085d5d50a43a85b0981e1d94779cf90931f0f4f7dd944772be4d4de361bdc4c44e6ef",
-"s": 1341,
-"u": "faily/44eb334eab6a/viz_lager.mcfunction"
+"h": "6d8ab50981a1936002628b0770c6391b703331d49a2dd1696e002654f8bbc1d781ce6decf9031f820e52c7178a454995165907149148deec3b55e5b7e62db184",
+"s": 1359,
+"u": "faily/6d8ab50981a1/viz_lager.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/viz_mesto.mcfunction": {
 "h": "de98e5371d1f42d43424602b8428dac0bc7679cb0dd1c530ac8e80da59df46744ab83cb9c95500e38a7d7e193f05e2649cb7f798043197f905e2625913d73b55",
@@ -9011,6 +9011,15 @@
 }
 },
 "history": [
+{
+"version": "5.18",
+"date": "24 декабря 2026",
+"improved": [
+"Все цены у спасённых торговцев снижены на 35%. АК-47 теперь стоит 2 мешка и 38 гнилой плоти вместо 4 мешков, 60 патронов 7.62x39 стоят 21 плоть вместо 32, 4 жареной говядины 5 вместо 8.",
+"Дорогие вещи покупаются мешками и плотью сразу: мешки в первую ячейку, плоть во вторую. Обмен 64 плоти на мешок прежний.",
+"Нужно только хосту, работает и в начатых мирах. С 5.17 можно играть вместе."
+]
+},
 {
 "version": "5.17",
 "date": "24 декабря 2026",
