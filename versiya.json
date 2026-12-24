@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.14",
+"version": "5.15",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -5932,8 +5932,9 @@
 "s": 88
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/sounds.json": {
-"h": "e64f82ef46898b34ce95bb51b2281a2b7c7335b31cb031371ead3f906d707721929180542935c0296044014981ad92459fe8d0603d8e68f6e09a0daae5c5eae9",
-"s": 134
+"h": "30b0d956f92760838394586802548dae50d271c2235d7552409b12ce5300a1843344d20201c8d55cb9dd61e7972188d52f94d0cfa91181d7e5fa3b38dae52090",
+"s": 20466,
+"u": "faily/30b0d956f927/sounds.json"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/texts/splashes.txt": {
 "h": "454e05071d9309692320cbc1ca938720cd45f3697dd8baead34b21c13af85c08c58ff80806d87b6ec044ac16811b0068c1e3d3576230923f944a6fbe37b2c71c",
@@ -6366,6 +6367,196 @@
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/rumble2.ogg": {
 "h": "bf7b319453d5a260b54d0bbf023651fe3809f84e5bfb45e737a32293fe2b42c3b3c9aa1091ca824df4f6a035d137b5122a9a716586e785a46bfa795bbc45a537",
 "s": 29492
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/avtory.txt": {
+"h": "bc16872f3698a3ac0756359062f7c82f9889956582c1c27ab971d7db5ea8124d366bdc5d3b288628b8d28b063a0dfb058496dc0bbf05dd45fe65ab540571bb45",
+"s": 451,
+"u": "faily/bc16872f3698/avtory.txt"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/bol1.ogg": {
+"h": "407514b81179d446144576aea6752f4c22656e0a8f9789887fedf18130d2dc99bb9fdbdb72a44db71b084fbcfd313a1bf17ee251763f3274c1e7cdccce835d52",
+"s": 8492,
+"u": "faily/407514b81179/bol1.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/bol2.ogg": {
+"h": "a22b93589547a9585f465119c87bb5cd9bdb591b76d4e77c6fcce70c9a176869c87fac84535b1a7d32d24c02b22d9978eeabb59043f77ab38d2ac5b9e13e02c1",
+"s": 8659,
+"u": "faily/a22b93589547/bol2.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/bol3.ogg": {
+"h": "5d30b91fc82c6183b4c49b1c77d2fa447cdb1a7cbfa376371395174a5b712a9c89330e1806e497e3b5cd79e437a2c4ad430b749890bd24767560d4a67ab23c3a",
+"s": 7970,
+"u": "faily/5d30b91fc82c/bol3.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/bol4.ogg": {
+"h": "209b76d097c51da7b5412c022bb5e16cae717e9c5fc710b63a006dc7a798560a9b43918c58c56d8a260de36ec241b7499b7edbacb5b5cafb68a8476b7caf07fd",
+"s": 8247,
+"u": "faily/209b76d097c5/bol4.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/bol5.ogg": {
+"h": "437cf103b7839ec3ec489f73712e16d31dc174c981d67294a6f089f70508fce92e8bbbc5971305f8c52f63119d2217253c1219c6121847967df1797f3beb1da8",
+"s": 9472,
+"u": "faily/437cf103b783/bol5.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/bol6.ogg": {
+"h": "4864f90f4cf04c4e72817a359d7c42d674582f811869e133961b38593c0c0756266cbb06cfbb2d8df89a4cf6dc2e86dc1f883cb58de688bf423b7db77ab671c2",
+"s": 8349,
+"u": "faily/4864f90f4cf0/bol6.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/dver1.ogg": {
+"h": "ff92061adf0b0553d35dc72afb92c18a08de7f13ab7bb6a950c0293e44da95a59da70e945af94c2005da663cd4b085365573f7cf41f92af31c04679a5b30319f",
+"s": 8774,
+"u": "faily/ff92061adf0b/dver1.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/dver2.ogg": {
+"h": "28bf0906a347e3b134c2529340db4199b9603ad2d1070d0784140cbabdd77be5a2e3fba2e4e99280e3075b58e22fa1f523f304f9087ddcc01c7aef40aa031e17",
+"s": 8793,
+"u": "faily/28bf0906a347/dver2.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/dver3.ogg": {
+"h": "707912d303dc33d2840d34af00df53f0c466290f8c687ece77f3a94a1db1f21ebedeedf1ce379fbf6d982ecbf0b4ca59bccb41164e5b6e9bccdb6a9c02b596ee",
+"s": 9059,
+"u": "faily/707912d303dc/dver3.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/dver4.ogg": {
+"h": "ed8fceb3a865bc1721e18cdb7d9f837026aaaa8565f7a7097611e8d4b3d0d9eaa744aee61c5ac35673d7e1255a20e73a6ace0a62b28e064a67b055d8bf62d63e",
+"s": 8729,
+"u": "faily/ed8fceb3a865/dver4.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/golos1.ogg": {
+"h": "4f0a8c75cccea17d65dcecda8158e0af1d2f0683127487888299a8aac5e2b3d4a0ddd28e1755fe8b433b1dfb10edd10660e4c68f9ec371dcfbc49357df6311b5",
+"s": 25536,
+"u": "faily/4f0a8c75ccce/golos1.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/golos2.ogg": {
+"h": "acc3e9efcbbfa85b164c241527b4d3d8cc38db953fd29520d3098b584d0a136e78a6844d3b67b1a6196de22024de24ae2c4e3fe33b88578e120128b291a9abfd",
+"s": 24198,
+"u": "faily/acc3e9efcbbf/golos2.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/golos3.ogg": {
+"h": "710e3f34e3250d2f937ae1542a4f2c63c2e63feadf50b991cc7cc3da00bf677900c587f8e17b716e7cfd6c5d9e19403322e6448eaf5aa52ee628bde7dd1968eb",
+"s": 36807,
+"u": "faily/710e3f34e325/golos3.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/golos4.ogg": {
+"h": "591e76f9e2ac4d22f11d5533bc1d9354b6d36c39c68449b7c53cb6c953f488343cce546f94a7ad82b478e88dc0ab486b506275874e2e2351c20f36698f1a445b",
+"s": 33759,
+"u": "faily/591e76f9e2ac/golos4.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/golos5.ogg": {
+"h": "fb0952296fcd328fc737c09bed40b049ea7ce597217a8bb6ad8929e14e1a9e353f619b2315d4354fc8f8d133df9caf2d3be3773dde47c5333549908e635455e7",
+"s": 20787,
+"u": "faily/fb0952296fcd/golos5.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/golos6.ogg": {
+"h": "fd001ea032ee3a51b74d002c28c77d3255839cecbc94e104821105f7c1bceab2d7479a64ae6cadb9deab112eb7359658960edf23c4f5ab8836f2ebd950bdc49f",
+"s": 23474,
+"u": "faily/fd001ea032ee/golos6.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/golos7.ogg": {
+"h": "b9caec8e8e0c58d3b11c52f758939fdc605a96d1823ce8c1524af1d1136c2f43f76519ccaa081e9152e28baa9b95e9e76c6852fdf4cf27a13b31ff4cbe3efaeb",
+"s": 24560,
+"u": "faily/b9caec8e8e0c/golos7.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/golos8.ogg": {
+"h": "0dcd0f82c2137701a86a445ee0be0cc6061333e82201ef46a2ecd260dfc0177eae52f59029530f15133265d3fdfc2ca54d5df8344725c74ed0b360a7284804cc",
+"s": 23819,
+"u": "faily/0dcd0f82c213/golos8.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/prolom1.ogg": {
+"h": "4e2e1cf0e67329e06f48235ffeb8bf34687890963a81ea44702c311bb3bd4ffd2e1960e334f44fa4f2e0b6f0474c825ed6013c4033e152a4612cda1828b6cc97",
+"s": 14300,
+"u": "faily/4e2e1cf0e673/prolom1.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/prolom2.ogg": {
+"h": "3346649bc8c41f2f49fa8628d780ee023a7d76024b697820643607622f2753633eb83c4f74c7c9ff5252ff0af38d94f5285d4ea0cab76f4bbef84b3f9dcb03e4",
+"s": 12621,
+"u": "faily/3346649bc8c4/prolom2.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/redko1.ogg": {
+"h": "ff96dd410b315d1f6750a4afce495643103bac7e9e9ac2d9501867580df8a9719a7af99114825a49d272162e26481ff5485e7c59bac2b4b382a8f75db886afc7",
+"s": 30190,
+"u": "faily/ff96dd410b31/redko1.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/redko2.ogg": {
+"h": "8d16da3b79fd05be902ce28fa8d72615c49b44310bfa9792a9db91002c149e94375565317e2e9b734f9c00241be8e7f6954faf1aee15f6f3a615e4fbce0db683",
+"s": 35255,
+"u": "faily/8d16da3b79fd/redko2.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/redko3.ogg": {
+"h": "b8e7449adcc74195b1abe5e401e4b65fac345dccc57ffa4b6b27fc57d80b4ffb0dd70a359e09137c68d1e5002f153bff8aef24389bfca85d512b13aec4683d5c",
+"s": 34022,
+"u": "faily/b8e7449adcc7/redko3.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/redko4.ogg": {
+"h": "577548b98f1a3b42042c79d541fe89d8da93f02afd58da4815e258109ca6e836a87aa3bad82a20be4ee05597cb7a33d87d94f76bfd90c05e95551dfcf1f4c192",
+"s": 42085,
+"u": "faily/577548b98f1a/redko4.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/redko5.ogg": {
+"h": "8577cc794371904216b54f265f04b3f032b49717ce7ad93034662aae647ad76ad3fc4d90627c52368c98293c9163ae219860c509d19b551c4e5b2329b4a97d13",
+"s": 23075,
+"u": "faily/8577cc794371/redko5.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/redko6.ogg": {
+"h": "a842a4bdd36a2975628d9a9beb7453bbefed7a9164bd912e208fa3098db669303a4b77db41eb0e456246f33c20a278ecdfa4f750b9d79274b997582ae8c3aad5",
+"s": 26809,
+"u": "faily/a842a4bdd36a/redko6.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/shag1.ogg": {
+"h": "8de8495203cf3004cecb7bd9b2f6825dcc76bef88d47ddd0214c3b2a3ef3962814f657e2bb7d16e27dcbd094883acd7ac41dd84f5b080df430a02f8032f07a6e",
+"s": 6734,
+"u": "faily/8de8495203cf/shag1.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/shag2.ogg": {
+"h": "fc371005e1fcfec07535edc6aedafc82b5d3df9dae99fbf06ca4c23e42eca8a02a248b012a4facb7b961e08094f6a0d8a3cfaf6ec78a0d1aaa9c4a02c12f69d0",
+"s": 6916,
+"u": "faily/fc371005e1fc/shag2.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/shag3.ogg": {
+"h": "ac57081fa2a63de0b8673776d9719826a5dd0bfa87911a4af31a8610a1ebc2c9ec01960e9888d87c5c5d14dc5792782b1843e0b184d30d9939ffd68168cfde6e",
+"s": 6952,
+"u": "faily/ac57081fa2a6/shag3.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/shag4.ogg": {
+"h": "2e872f1c881da558d2b1c74f799c723ec725847868d918e388d9cb92b59f3c2bd2f6aa8e0d60df1d4ff6e87ae3ee1ff839b591bd7beef510dc5447e1cc8cef82",
+"s": 6399,
+"u": "faily/2e872f1c881d/shag4.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/shag5.ogg": {
+"h": "56f2c82fd48791d46f88a13b688da7904a7e8ccdc7dea086249126e25c9d64650d1bbfc09c4df070c5e28bb836079f1c8bbfdeb2d462c463c7bd24e12d374707",
+"s": 7008,
+"u": "faily/56f2c82fd487/shag5.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/shag6.ogg": {
+"h": "28824cb24120221d6fa5d73c6d723d5ffc3c2912816aad3163ef4fa2d4f650c49e736b87900229f1285a8c8c69c7095100e765ac59ef8ae6ca656d1f24799b82",
+"s": 6821,
+"u": "faily/28824cb24120/shag6.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/smert1.ogg": {
+"h": "d6f00970669f308c93887d1e70d3ca23e44ae52b007286377cf34c912eedbf83fe594e71f2a16119eeb9c9ee9fa5d5c10d64181d71e7c116d95b9955565a0bd2",
+"s": 16697,
+"u": "faily/d6f00970669f/smert1.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/smert2.ogg": {
+"h": "dc90930353c5a4f2e3fae06817ddacc200c52230939a01c44ee192c5e09d5096fb8950fd5c7e488e47f7da9d565891948aec4b5319f2c02f5ceb13ef14c4c51a",
+"s": 16119,
+"u": "faily/dc90930353c5/smert2.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/smert3.ogg": {
+"h": "2a8d08487da4ae0f8dadcb9cf15176de48e59e35dfb798369221dd70cb6d6f3dd1d890f090ed3661f3b609f94ac793739db26a13796b28e453b60662e3b3113f",
+"s": 15952,
+"u": "faily/2a8d08487da4/smert3.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/smert4.ogg": {
+"h": "821709bbca6b616019a3ee9c7ed2e22c75d3155b2b8605e2cc2a2ea15aa8f6f2a262434abaff8c7b2cdafc2d426b3a544399784c3911b2e7c90466f674049cf7",
+"s": 18709,
+"u": "faily/821709bbca6b/smert4.ogg"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/sounds/zombi/smert5.ogg": {
+"h": "a4e6575d9905bcab375956135023a6baf7307c75ce1384c28b1ba1793654de393e6d6983440071ae541017d6ef263ff4b8822616ebe483de2df039897df50577",
+"s": 18434,
+"u": "faily/a4e6575d9905/smert5.ogg"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/diary.png": {
 "h": "3bb6cc3431ccc61afacc7034e0e243dd95871c3867add8ac17543e297dd70ec39535d72eb9d57ff6ebca226c6196ed53575b15ad07e9564cfc18c0a0bcfc995e",
@@ -7936,9 +8127,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "bbd185f4178dc971850bae5141e6abd502c73d1705fd1e6f6f1c245f16c4ce6ff8d3d3c4d0087471bcc04ca9180229b114213d66460c5d787a14f2033da01ad4",
-"s": 881057,
-"u": "faily/bbd185f4178d/zapoc_start-1.0.0.jar"
+"h": "1d29f933acc74bf08997e9bbc11d59d87cd65faaadbd461efbecd89b52631997b337d3e1e66059c7af9fcd18c7b788dff8da15207e0d6d82666680490055de14",
+"s": 883876,
+"u": "faily/1d29f933acc7/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -8672,6 +8863,18 @@
 }
 },
 "history": [
+{
+"version": "5.15",
+"date": "24 декабря 2026",
+"added": [
+"Новые голоса зомби вместо стандартных: 8 обычных и 6 редких, странных (треск горла, сиплое дыхание, далёкий вой, прерывистый всхлип). Свои звуки боли, смерти, шагов и ударов в дверь."
+],
+"improved": [
+"Зомби больше не рычат все разом. Паузы общие на толпу: рядом с тобой голос звучит раз в 7–15 секунд, сколько бы зомби ни было. Крики боли, шаги и удары в дверь тоже реже.",
+"Нагнетающий звук, когда зомби идёт на шум, остался прежним. Рыки в сюжетных сценах звучат всегда.",
+"Звуки слышит тот, кто обновился. На поведение зомби это не влияет, с 5.14 можно играть вместе."
+]
+},
 {
 "version": "5.14",
 "date": "24 декабря 2026",

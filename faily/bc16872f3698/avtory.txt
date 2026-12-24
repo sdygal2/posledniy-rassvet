@@ -1,0 +1,4 @@
+Звуки зомби сделаны скриптом gen/zvuki_zombi.py из записей двух свободных игр, все они изменены.
+Battle for Wesnoth (www.wesnoth.org), авторы проекта, GNU GPL версии 2 или новее.
+Flare: Empyrean Campaign (flarerpg.org), авторы проекта, CC BY-SA 3.0.
+Готовые звуки можно использовать на тех же условиях.

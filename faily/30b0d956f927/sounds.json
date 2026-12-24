@@ -1,0 +1,1098 @@
+{
+ "music.menu": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "zapoc:menu",
+    "stream": true,
+    "volume": 0.8
+   }
+  ]
+ },
+ "entity.zombie.ambient": {
+  "replace": true,
+  "subtitle": "subtitles.entity.zombie.ambient",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/golos1",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos2",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos3",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos4",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos5",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos6",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos7",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos8",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.zombie.hurt": {
+  "replace": true,
+  "subtitle": "subtitles.entity.zombie.hurt",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/bol1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.zombie.death": {
+  "replace": true,
+  "subtitle": "subtitles.entity.zombie.death",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/smert1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.zombie.step": {
+  "replace": true,
+  "subtitle": "subtitles.block.generic.footsteps",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/shag1",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag2",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag3",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag4",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag5",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag6",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "entity.husk.ambient": {
+  "replace": true,
+  "subtitle": "subtitles.entity.husk.ambient",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/golos1",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos2",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos3",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos4",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos5",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos6",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos7",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos8",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.husk.hurt": {
+  "replace": true,
+  "subtitle": "subtitles.entity.husk.hurt",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/bol1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.husk.death": {
+  "replace": true,
+  "subtitle": "subtitles.entity.husk.death",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/smert1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.husk.step": {
+  "replace": true,
+  "subtitle": "subtitles.block.generic.footsteps",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/shag1",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag2",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag3",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag4",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag5",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag6",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "entity.drowned.ambient": {
+  "replace": true,
+  "subtitle": "subtitles.entity.drowned.ambient",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/golos1",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos2",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos3",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos4",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos5",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos6",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos7",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos8",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.drowned.hurt": {
+  "replace": true,
+  "subtitle": "subtitles.entity.drowned.hurt",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/bol1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.drowned.death": {
+  "replace": true,
+  "subtitle": "subtitles.entity.drowned.death",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/smert1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.drowned.step": {
+  "replace": true,
+  "subtitle": "subtitles.block.generic.footsteps",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/shag1",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag2",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag3",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag4",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag5",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag6",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "entity.zombie_villager.ambient": {
+  "replace": true,
+  "subtitle": "subtitles.entity.zombie_villager.ambient",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/golos1",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos2",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos3",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos4",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos5",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos6",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos7",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos8",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.zombie_villager.hurt": {
+  "replace": true,
+  "subtitle": "subtitles.entity.zombie_villager.hurt",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/bol1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.zombie_villager.death": {
+  "replace": true,
+  "subtitle": "subtitles.entity.zombie_villager.death",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/smert1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.zombie_villager.step": {
+  "replace": true,
+  "subtitle": "subtitles.block.generic.footsteps",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/shag1",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag2",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag3",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag4",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag5",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   },
+   {
+    "name": "zapoc:zombi/shag6",
+    "weight": 1,
+    "volume": 1,
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "entity.drowned.ambient_water": {
+  "replace": true,
+  "subtitle": "subtitles.entity.drowned.ambient",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/golos1",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos2",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos3",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos4",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos5",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos6",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos7",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/golos8",
+    "weight": 3,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/redko6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.drowned.hurt_water": {
+  "replace": true,
+  "subtitle": "subtitles.entity.drowned.hurt",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/bol1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/bol6",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.drowned.death_water": {
+  "replace": true,
+  "subtitle": "subtitles.entity.drowned.death",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/smert1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert3",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert4",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/smert5",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.zombie.attack_wooden_door": {
+  "replace": true,
+  "subtitle": "subtitles.entity.zombie.attack_wooden_door",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/dver1",
+    "weight": 1,
+    "volume": 0.9,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/dver2",
+    "weight": 1,
+    "volume": 0.9,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/dver3",
+    "weight": 1,
+    "volume": 0.9,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/dver4",
+    "weight": 1,
+    "volume": 0.9,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.zombie.attack_iron_door": {
+  "replace": true,
+  "subtitle": "subtitles.entity.zombie.attack_wooden_door",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/dver1",
+    "weight": 1,
+    "volume": 0.9,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/dver2",
+    "weight": 1,
+    "volume": 0.9,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/dver3",
+    "weight": 1,
+    "volume": 0.9,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/dver4",
+    "weight": 1,
+    "volume": 0.9,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "entity.zombie.break_wooden_door": {
+  "replace": true,
+  "subtitle": "subtitles.entity.zombie.break_wooden_door",
+  "sounds": [
+   {
+    "name": "zapoc:zombi/prolom1",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "zapoc:zombi/prolom2",
+    "weight": 1,
+    "volume": 1.0,
+    "attenuation_distance": 24
+   }
+  ]
+ }
+}
