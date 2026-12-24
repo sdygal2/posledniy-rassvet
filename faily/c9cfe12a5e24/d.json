@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:command",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:heart_of_the_sea",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:custom_data": {
+         "zv": "d"
+        },
+        "minecraft:custom_name": "{\"text\": \"Сердце Хозяина\", \"color\": \"dark_red\", \"italic\": false}",
+        "minecraft:lore": [
+         "{\"text\": \"Оно ещё бьётся\", \"color\": \"gray\", \"italic\": true}",
+         "{\"text\": \"Часть вакцины\", \"color\": \"dark_green\", \"italic\": false}"
+        ],
+        "minecraft:enchantment_glint_override": true,
+        "minecraft:max_stack_size": 1,
+        "minecraft:custom_model_data": 7705
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

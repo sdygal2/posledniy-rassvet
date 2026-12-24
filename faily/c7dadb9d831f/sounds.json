@@ -1,0 +1,85 @@
+{
+ "creak": {
+  "category": "block",
+  "sounds": [
+   {
+    "name": "zapoc:creak1",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "zapoc:creak2",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "zapoc:creak3",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "zapoc:creak4",
+    "attenuation_distance": 28
+   }
+  ]
+ },
+ "rumble": {
+  "category": "block",
+  "sounds": [
+   {
+    "name": "zapoc:rumble1",
+    "attenuation_distance": 36
+   },
+   {
+    "name": "zapoc:rumble2",
+    "attenuation_distance": 36
+   }
+  ]
+ },
+ "quiet": {
+  "category": "music",
+  "sounds": [
+   {
+    "name": "zapoc:quiet1",
+    "stream": true
+   },
+   {
+    "name": "zapoc:quiet2",
+    "stream": true
+   }
+  ]
+ },
+ "sirena": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:sirena",
+    "stream": true
+   }
+  ]
+ },
+ "vertolyot": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vertolyot",
+    "stream": false
+   }
+  ]
+ },
+ "bombery": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:bombery",
+    "stream": false
+   }
+  ]
+ },
+ "final": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:final",
+    "stream": true
+   }
+  ]
+ }
+}

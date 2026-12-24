@@ -1,0 +1,13 @@
+{
+ "name": "Генерал Воронов",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:wither_skeleton_skull",
+ "sortnum": 7,
+ "advancement": "zgl2:e9",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Сначала стреляет: держитесь за укрытием. Потом прыгает: уходите с красного круга. В ярости бросает газ: не стойте на месте."
+  }
+ ]
+}

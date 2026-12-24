@@ -1,0 +1,13 @@
+{
+ "name": "База «Рубеж»",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:shield",
+ "sortnum": 0,
+ "advancement": "zgl2:e0",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Нас забрал майор Гранит. Теперь мы спецназ.$(br)$(br)Специальность выбирают в оружейной: встаньте на круг. На каждой базе её можно сменить."
+  }
+ ]
+}

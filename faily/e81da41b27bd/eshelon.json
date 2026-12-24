@@ -1,0 +1,13 @@
+{
+ "name": "Пустой контейнер",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:chest_minecart",
+ "sortnum": 4,
+ "advancement": "zgl2:e8",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Поезд был приманкой. Штамм ноль уже в ракете. Адрес: «Объект Ноль»."
+  }
+ ]
+}
