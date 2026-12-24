@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.16",
+"version": "5.17",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -4695,9 +4695,9 @@
 "s": 343
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/next.mcfunction": {
-"h": "62682bb16fba444ad7012e95b3979fb599347daf83d049d839187018e1168568165f12c612e57e764b05ecdc0325916f3e337a5cb938d9940d23ae27f7e69fa2",
-"s": 190,
-"u": "faily/62682bb16fba/next.mcfunction"
+"h": "a56bfcbe4c788fc3d358ee27bc5925a5e0d5d370e0dbf83a2cb17926057b13cb8bf7cbd40a8180f07361d4dd053c60f5f83363d6c66773df91394df158658bd6",
+"s": 191,
+"u": "faily/a56bfcbe4c78/next.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/ocenka.mcfunction": {
 "h": "f741d9c464e554131063a626a7c33646e6bf85392d86e18d206ab0e160fdd30d1db2021ce8fc4a55ff2d84c0d3f18fc7b0232cfaccb0e904bac5c895d1dced41",
@@ -4787,9 +4787,9 @@
 "u": "faily/dfd52b7bc565/saved.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/spas.mcfunction": {
-"h": "c915cccf7a160d2b0f40c8ce26d5c33f3d0983b41bd137b1c3be726b50042012fb2b0e62a6328bd333e111be6829ec7a23717d2c8738b21d866093fb449ad9af",
+"h": "410f7949e76bc9473344747d8cf7e299110d92d5f70d780ca8bd1b4b350d919c044a216bb809a046c7d551313a6311bca084f05604a68996cd28df91c6db5194",
 "s": 1125,
-"u": "faily/c915cccf7a16/spas.mcfunction"
+"u": "faily/410f7949e76b/spas.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/stay.mcfunction": {
 "h": "9e4b453b6d6b54fe07094f8ddee89056335e98ecd68ac74179f149708554a35ff222f5a3077095f9ee2d553d7858643fe542490f70a341cc1ab93c947b8758ea",
@@ -9011,6 +9011,14 @@
 }
 },
 "history": [
+{
+"version": "5.17",
+"date": "24 декабря 2026",
+"improved": [
+"Новые выжившие зовут на помощь вдвое чаще: примерно раз в 40 минут игры вместо 78. Теперь за сюжет можно успеть спасти всех восьмерых.",
+"Нужно только хосту, работает и в начатых мирах. С 5.16 можно играть вместе."
+]
+},
 {
 "version": "5.16",
 "date": "24 декабря 2026",
