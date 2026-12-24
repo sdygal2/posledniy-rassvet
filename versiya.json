@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.18",
+"version": "5.19",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -6438,6 +6438,226 @@
 "h": "f296e07276290cc1eec8a1d49e0a14be675ac1dd99a29ebb6eb5def2fcc568eb75a4b9bbd1fced9cd727c7bef982f1dda3561ac48db7528f09a59f0a70273c26",
 "s": 4388
 },
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/air.kk": {
+"h": "bc1bc024ed80a1b076ed3e17c80f3299bf6771c7f306dd5a64814acfd6bef19b141fbb68665216d19b34a4fb06f5c9bf860d9b353058a1136e8a50f148988bb4",
+"s": 38294,
+"u": "faily/bc1bc024ed80/air.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/air.png": {
+"h": "f03d53659f4ee720c66a535f19970c6ca162e8485c762932efd95f698051c4be91273c4d7a81c1c3e2d5583b9bcf39e4db6ee46aad40f35a0c0d1e41c0180c10",
+"s": 83522,
+"u": "faily/f03d53659f4e/air.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/bridge.kk": {
+"h": "e25a5f6346e5d3cc4f08272df66f70713c15279a737119b66c3afd0c2ddf7ce77ffe45fb2a48f6de5acd1ffd51aaf700936f9898c519f2eb86266bd23a9de37a",
+"s": 39863,
+"u": "faily/e25a5f6346e5/bridge.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/bridge.png": {
+"h": "e6d8f9171d0b833467115be02afc2f36d0fa0e34f011cab11033c1464356cce5135573c35aaee4e5d2bbbd6c3543717c6a16d93240af47f2e9188b83e508d009",
+"s": 92350,
+"u": "faily/e6d8f9171d0b/bridge.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/cerk.kk": {
+"h": "fc56e91634f8e4e3c1f7684ff4734722c256580d81b5b7f60e4ca26635315dea908268379d30665a308fc89261a2ef0e18dc271675b522b0f8859dc5db1b2945",
+"s": 33126,
+"u": "faily/fc56e91634f8/cerk.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/cerk.png": {
+"h": "1bf1a8fe832db24201fa1dd5e88620ea1a3ce7c4942270f1d2832b345e7b3b204a6e5984f4230fad68dfb9f063619c825c8fb9cb487b20ee9d900fdc0edf559f",
+"s": 81596,
+"u": "faily/1bf1a8fe832d/cerk.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/dk.kk": {
+"h": "fbdfce50077cae7b2888ef640db00489881526ec354deaaca3cacfdf5cacc85d74787a78e413f13319cc6812d703dda066677b20cce32242797117292bec3d2e",
+"s": 25552,
+"u": "faily/fbdfce50077c/dk.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/dk.png": {
+"h": "9b9f9817778028667943c3861f63750f0b2ba5e7cbfddd4ebd909a34d9903d71d5693961d08d893e7f1dae04af8039a75deb40f388cf3f82167066e63c85624c",
+"s": 71591,
+"u": "faily/9b9f98177780/dk.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/gorot.kk": {
+"h": "2f221b23c4510190017409fc1ffec0886cadd28aa29dbe95cb26d650c3754a734e2fba71f110b569b9ff9afb3638ab9a3e5c1cf9c02d8d1cd25baf9d52c06001",
+"s": 25286,
+"u": "faily/2f221b23c451/gorot.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/gorot.png": {
+"h": "c040c62244d95fbcaed0ceaa10d0a3da6fe7a371a66f774fca2b0db09714ac683d247a8ee360ab947aa7d541b4cf709d6a851290a705e473f4467b7cd6d55448",
+"s": 70871,
+"u": "faily/c040c62244d9/gorot.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/hosp.kk": {
+"h": "0a5161c18a958b9ee1290b87837dc34a17f58af885e8b0cdba613890ebcc493ca4d9d68152cb520c444faf37ab9d4fda7876eb8e03b817a7852b891c035d94c5",
+"s": 24382,
+"u": "faily/0a5161c18a95/hosp.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/hosp.png": {
+"h": "1a725fe93818266963d0566ce5745f660b7d45572ccea9c78a6885e8d6a7cdb5e10b0e51d130db1e7ea9dbc7f2e0b4852a5876c378db4972f8ae0ff2a38d41a0",
+"s": 64056,
+"u": "faily/1a725fe93818/hosp.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/kpp.kk": {
+"h": "e3fd7cc98fe8e886e1ada6669fba2c447af1821cce7582910e4d17fbae4572f230d945038f570e5fbdde8d492dd34e09040f38096a4f46d7db4aeb3f3b9057cd",
+"s": 25740,
+"u": "faily/e3fd7cc98fe8/kpp.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/kpp.png": {
+"h": "57cb200696672523a9c84a45a5dc646087a139f8e65e915575c1e7ad2fddec60781276382b20cabf0ea8e3df687c96b2ee1385e9d41900b25df68ba84789ed70",
+"s": 79336,
+"u": "faily/57cb20069667/kpp.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/lab.kk": {
+"h": "0c535f02f3ea5e4ff76e19f3831439c069d290c4cbf99a13d911f8ac7323508c8f8e9debd71400c77871908ca143b6dd387c8f3e3eff7f6fb4e1d795a77c5d2b",
+"s": 46039,
+"u": "faily/0c535f02f3ea/lab.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/lab.png": {
+"h": "b973f1ffdbc9811e706d0613c07d04cfd17e682e8719f27bc0d2dd89e956fc3be00a66818e4a65d9189ff1ec8ead604918d538ceed9edeb8f9f74ceef0ad78c8",
+"s": 67350,
+"u": "faily/b973f1ffdbc9/lab.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/lager.kk": {
+"h": "981c29fab15bc5fa8fbf92fd5808fd58811c3e642571d42b54aa105c33080d6b8163ba986c6e473e5e173d59f2992f34ebf55d56098d22c549eab624586b9449",
+"s": 38185,
+"u": "faily/981c29fab15b/lager.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/lager.png": {
+"h": "0d9dd594e6289514c5c37ec2730fc04916cf5da8a44088c8678f8a2ff35d6afe666c1de1a22c4a84cbef1eb1d26f73a1b41190d810e2752ab4c73ebd3de011c4",
+"s": 66090,
+"u": "faily/0d9dd594e628/lager.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/lieut.kk": {
+"h": "1d8e1dfb05e45acb31507c6c65771b6a7555369204af7a26140cdda849c389a43e2bc3683255b00161dd50a60aefa80276f71b29da026a7bc5df6b76526f6197",
+"s": 19648,
+"u": "faily/1d8e1dfb05e4/lieut.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/lieut.png": {
+"h": "fdd7df506853000f7f22a94bb2e80b8c7d4ec501584f74d25a166d6dd945b007fcf9d23b9d5ec7d9e7d6404763f15b01bdf83f13e6716a04326d6ed530910a4f",
+"s": 55613,
+"u": "faily/fdd7df506853/lieut.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/nurse.kk": {
+"h": "8551887e395178619d1fd33358209d3f692cf5e6ce6c2bfa92e0b1c5e16af8345496616653eab879a552fe9826c494a8876bb675469fc3573860048c11920072",
+"s": 19826,
+"u": "faily/8551887e3951/nurse.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/nurse.png": {
+"h": "7bcfb3ae8001b7b3c78873b4c1e04dd39089fd90ee1119698e0fa1fd75de2665f3c1a5f5149568fba76118db6decef8f63e5297b66fd09e03ef15b8cf5247a38",
+"s": 66720,
+"u": "faily/7bcfb3ae8001/nurse.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/pila.kk": {
+"h": "bf0fc5d82cc26b20a4f4af9fd344f36b1e3797509e58076460be6aca99b477994ef1eac52e9e89ff480ff2bdfa4e378ecc8def5c084a599e55bc1c0657ba61cb",
+"s": 27875,
+"u": "faily/bf0fc5d82cc2/pila.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/pila.png": {
+"h": "37df09a9ce72d78d4767e87d367989a769d89fd1ad493ac30a4cd85552af9e5842e331cfef2951b0aba28201811aec421dbf1591b7bcfbaf13e5ba8d33e55aef",
+"s": 66795,
+"u": "faily/37df09a9ce72/pila.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/pilot.kk": {
+"h": "c68acab2a50089c760d98d26a498b49a7420b99ddbeeb898b67068540825ae1a0dfb98b6b5ca6a57454f8e5c0c93707269ad04de08ad3b502011d18f8242e000",
+"s": 21136,
+"u": "faily/c68acab2a500/pilot.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/pilot.png": {
+"h": "8034a1867233dc77dfc7e682af3cd29caf668f24ccf4b5f343034707f941b366a6357950f950dabd3d0cd875647d9fb182d8458e3adaf1dd47c82af2c1109bf6",
+"s": 65365,
+"u": "faily/8034a1867233/pilot.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/rustam.kk": {
+"h": "c96ca29192ab90a196c622859bf1e4778cc33b7ebf2d2da44d4dc4576d9ee258ecd153c0ff076fc0dc444c68658e91a54d0eb507714594b1d018baadcdf3c473",
+"s": 25013,
+"u": "faily/c96ca29192ab/rustam.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/rustam.png": {
+"h": "133ad2dfc6e9592e91ee8478e5b7e8aa98da064fd6f5c156b135b16fb0efb9375c31b1e3f569da4b0c8925c45e001b0f87e8f67a8dfc5f8d3ae4df05eb205410",
+"s": 73850,
+"u": "faily/133ad2dfc6e9/rustam.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/school.kk": {
+"h": "5cf0551575f343bde7d7c39cf360c531ab79a1d144763d1a5166f196369d14f756913c6416ed738f46454306755e42166316e5e3f156db30d4895acbc16b5ced",
+"s": 23143,
+"u": "faily/5cf0551575f3/school.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/school.png": {
+"h": "bd8a7c795e9cfe2d21a1eaae82b76f57aa02401906a23e67385fd630266bf807a428530378d96545111dbabbc5a7207b82996623ba25d206644c42e3a274786e",
+"s": 69838,
+"u": "faily/bd8a7c795e9c/school.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/shahta.kk": {
+"h": "9c26ff506aa08a31444317046c69a1caae9c0a962fc0738b896314184f330b9d7b9058db2fb9a5540d3df029f654ed488ed75b70ad5269c9142e15d58a5aee5e",
+"s": 29488,
+"u": "faily/9c26ff506aa0/shahta.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/shahta.png": {
+"h": "fd3697c2bd4f04a9fbd7812f5e85993e377b2ad84abce9c6a75eebe36773c879b2924636684ad5e5d644a12e75ad7d3cabb8594a5b88d21f6191d865f4861074",
+"s": 67757,
+"u": "faily/fd3697c2bd4f/shahta.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/soldier.kk": {
+"h": "2d760b138a0864aa182810c88df026ff03406e58fd591964d129e86ea8370202170fd0e7fa992321bb2c704e0e474928033b3f5784bbefedb4bf175c07fd36d9",
+"s": 24593,
+"u": "faily/2d760b138a08/soldier.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/soldier.png": {
+"h": "ad9654ee0e17147c828623b4945d224726999ddfe1ec1e935e77f68dae5ce5c2c6912a33f4cbd8590d09a663651bbe2bedc326402729e558449f43aa7f7a74a2",
+"s": 64717,
+"u": "faily/ad9654ee0e17/soldier.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/stan.kk": {
+"h": "5b47327848fe3ea7d3a0963553b1a88ced33550cea027fc11b8a5e05e9f1c193ae6c3a1b042f0b4323cc0860f058f572f56814fa3bfde8fae54c9efa4a850e11",
+"s": 28312,
+"u": "faily/5b47327848fe/stan.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/stan.png": {
+"h": "5544be34f5918295e8ee4300a8193fad371c414263d630f5ac34f24bdd8dde30fe280c67d2c6f4393db61a2dbf18182548f339c00a13c06d45ff17abae28ac17",
+"s": 80977,
+"u": "faily/5544be34f591/stan.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/teacher.kk": {
+"h": "92d390fd09c8f0d5c5f7ced98f4ec09285ff78465f13869a6b74048655f79dabc7261a47d1e07788418479469996073abc184770146df8c50ed9d34f9edaa7df",
+"s": 21696,
+"u": "faily/92d390fd09c8/teacher.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/teacher.png": {
+"h": "39d564d48d69e5995ddc31f69fec5f7cc6d033d07caf0d24c349ab7dec8c937b97ef373436b67796781b8a66918d811f740a9d0b26118ba35f6cd18e1887ca05",
+"s": 52770,
+"u": "faily/39d564d48d69/teacher.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/timur.kk": {
+"h": "b74834a7da31014631f0d670d2abfcc1a4d285ccca1dd66b88b56d55bdd5f376584f4cf58d7401a6fc8f5dab572f40ccb51f79daad98d37c9e6c6879e39c8a2a",
+"s": 24833,
+"u": "faily/b74834a7da31/timur.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/timur.png": {
+"h": "11c4176c8b2f332fdfbfbc448b9980a0d5f961ca7dafc4231fc1cc847adddfc3c02e19cb445257801b3e45ce3f0d038f89dbc9060898e4531cd7ff921ef34785",
+"s": 56734,
+"u": "faily/11c4176c8b2f/timur.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/valya.kk": {
+"h": "a45f04d33b944d517f03e86333f9e9b6358e6061720ca2a350f2fac0d0445f40805d3fdeeeec47df25833883a5c16263131802f284c0b6925fab24a9feb9bee8",
+"s": 17327,
+"u": "faily/a45f04d33b94/valya.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/valya.png": {
+"h": "3707993f4ae0ddc18aafa1ee670bc7dab2c39d3317404339f18f9b1448064f91d2c913d673fb0430d861b3ab91c821d31fd718dcfccd3005b723bc6043fd3a1a",
+"s": 65350,
+"u": "faily/3707993f4ae0/valya.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/vyshka.kk": {
+"h": "ae997b744cbd6f1be9c7bf84c0b2b2f31828d602b6cb04f60b663667f220c3afd88fac3dfe583dcfec2f0ab9c8fcb77d0be5cf427e04666f034734d97c9f4c79",
+"s": 65227,
+"u": "faily/ae997b744cbd/vyshka.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/vyshka.png": {
+"h": "33958677705630d99169b218b9fa8a49b4400eeae7653b40f8cef6dff010de2c2667510a2b7bed6083361fbc04a4d91680ad9787a4f5284a09093bd1b53c2a10",
+"s": 71892,
+"u": "faily/339586777056/vyshka.png"
+},
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/models/item/blood.json": {
 "h": "a9583e2c2282a716ff2c467d6d4672d40a8813b6241531879d9d72a30bd061e9d2d2471211edce05553c093c50d357f54664940798de4b3f635ee266838f8aea",
 "s": 91
@@ -8275,9 +8495,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "1d29f933acc74bf08997e9bbc11d59d87cd65faaadbd461efbecd89b52631997b337d3e1e66059c7af9fcd18c7b788dff8da15207e0d6d82666680490055de14",
-"s": 883876,
-"u": "faily/1d29f933acc7/zapoc_start-1.0.0.jar"
+"h": "569caf4512f52a30d3602b84d9054460752734b957f9080ab9c4170e37afa2b973b85e031cde116a9875514facd76ee2ad51a57bfe40ba8e07341c6312ab2264",
+"s": 902303,
+"u": "faily/569caf4512f5/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -9011,6 +9231,18 @@
 }
 },
 "history": [
+{
+"version": "5.19",
+"date": "24 декабря 2026",
+"added": [
+"У каждого из восьми спасённых торговцев теперь своя внешность: баба Валя в платке и с пирожками, Тимур в наушниках и с приёмником, Айгуль в халате, Рустам с котом Гайкой на плече, раненый Рядовой К., Нина Сергеевна с журналом, Лейтенант Ч. в бронежилете и старый Пилот с картой.",
+"У всех четырнадцати минибоссов свои модели: Звонарь с колоколом, Физрук, Связист с антенной, Главврач больницы со шприцем, Машинист, Пильщик, Вожатый, Подрывник, Сержант заслона со щитом, Дирижёр, Майор, Огнемётчик, Проходчик и Образец ноль.",
+"Модели двигаются: ходят, бьют, поворачивают голову, дышат. Глаза, фонари и лампы видны в темноте. Когда у минибосса остаётся меньше половины здоровья, он начинает дёргаться."
+],
+"improved": [
+"Работает и в начатых мирах. Новые модели видит каждый, кто обновился; у остальных будут обычные житель и зомби. С 5.18 можно играть вместе."
+]
+},
 {
 "version": "5.18",
 "date": "24 декабря 2026",
