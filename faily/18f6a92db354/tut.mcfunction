@@ -1,0 +1,4 @@
+execute if score #r ar matches 1..70 run summon minecraft:zombie ~ ~ ~ {Tags:["ar_z","ar_new","zs_init","zj_init","zj_far","zls_checked"],PersistenceRequired:1b,IsBaby:0b,DeathLootTable:"areny:zombi",ArmorDropChances:[0f,0f,0f,0f],HandDropChances:[0f,0f]}
+execute if score #r ar matches 71..88 run summon minecraft:zombie_villager ~ ~ ~ {Tags:["ar_z","ar_new","zs_init","zj_init","zj_far","zls_checked"],PersistenceRequired:1b,IsBaby:0b,DeathLootTable:"areny:zombi",ArmorDropChances:[0f,0f,0f,0f],HandDropChances:[0f,0f]}
+execute if score #r ar matches 89..100 run summon minecraft:husk ~ ~ ~ {Tags:["ar_z","ar_new","zs_init","zj_init","zj_far","zls_checked"],PersistenceRequired:1b,IsBaby:0b,DeathLootTable:"areny:zombi",ArmorDropChances:[0f,0f,0f,0f],HandDropChances:[0f,0f]}
+execute as @e[type=#zapoc:undead,tag=ar_new,limit=1] at @s run function areny:spawn/init

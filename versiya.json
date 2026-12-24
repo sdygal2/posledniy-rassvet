@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.28",
+"version": "5.29",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -7964,6 +7964,2578 @@
 "h": "c53615f1286caa1b5aadc40ca015b613bf98d0ea38312206b85b5df3e50b012b93e6f1a0155a59cc5eb10e4739fa204c15cd47931f6b1e0c421d73e234a547bb",
 "s": 408
 },
+"karty/areny/DIM-1/data/neoforge_data_attachments.dat": {
+"h": "bae7fe65ba09f77bb912380471ba30bae8962b70031cf389ef1e17d268e51af00b0130f6c6427f7db3ab86d367a0daba1870e347494b9c530d86121aea98b968",
+"s": 48,
+"u": "faily/bae7fe65ba09/neoforge_data_attachments.dat",
+"p": "5.29"
+},
+"karty/areny/DIM-1/data/raids.dat": {
+"h": "a95d1f405536bc3dd1b8d57f1df1ad8f39005654424d18428dbc913b598a3ba303563c91e94978b452a769042923731a83605bb2ddea1fced38f2d6918bb255b",
+"s": 91,
+"u": "faily/a95d1f405536/raids.dat",
+"p": "5.29"
+},
+"karty/areny/DIM1/data/neoforge_data_attachments.dat": {
+"h": "bae7fe65ba09f77bb912380471ba30bae8962b70031cf389ef1e17d268e51af00b0130f6c6427f7db3ab86d367a0daba1870e347494b9c530d86121aea98b968",
+"s": 48,
+"u": "faily/bae7fe65ba09/neoforge_data_attachments.dat",
+"p": "5.29"
+},
+"karty/areny/DIM1/data/raids_end.dat": {
+"h": "a95d1f405536bc3dd1b8d57f1df1ad8f39005654424d18428dbc913b598a3ba303563c91e94978b452a769042923731a83605bb2ddea1fced38f2d6918bb255b",
+"s": 91,
+"u": "faily/a95d1f405536/raids_end.dat",
+"p": "5.29"
+},
+"karty/areny/data/Difficulty.dat": {
+"h": "2573fc2eedfa8b21992d753dd0474cd11add8fb415575b5fd3e2f2f40e91e68491fe5eeb131c402e79e4a8f00cd078448dc3eec7ddb191cffb28f6f423a27ddc",
+"s": 96,
+"u": "faily/2573fc2eedfa/Difficulty.dat",
+"p": "5.29"
+},
+"karty/areny/data/InControlData.dat": {
+"h": "111e18375e61216ff021a5e8f6823d8953ee46300083b625888d8f4d31a4c166beadc8e5ce04fa74c6a96a8ed28a40c278846962bc5a0cf7036f086434ca88db",
+"s": 92,
+"u": "faily/111e18375e61/InControlData.dat",
+"p": "5.29"
+},
+"karty/areny/data/chunks.dat": {
+"h": "977cde885801a82de15084690f404dc66c37fa58856a6f843f4c5ca53bdaff2f1060594d4a1372ef438da466e77ff0e3c2dabf2d9aff48d444b4d22ad0799713",
+"s": 59,
+"u": "faily/977cde885801/chunks.dat",
+"p": "5.29"
+},
+"karty/areny/data/command_storage_areny.dat": {
+"h": "c82101fdb19125e1fd9b849441d2d8c8d544fad52258ab55877d0ce5a06f990d520e0921f97e33be27fb878ac1cbe8be6feb40073a0e95c8f0c809bf72948551",
+"s": 75,
+"u": "faily/c82101fdb191/command_storage_areny.dat",
+"p": "5.29"
+},
+"karty/areny/data/command_storage_zapoc.dat": {
+"h": "0beef3b0cdd95adc02eb71ecf3ac9a17434b69f05e6ce647ba4d8fe7041cbbaa77cdc64f48a23ccd48dde3f6d0819e8c54dc21d28021a852555468e3dfe9091d",
+"s": 87,
+"u": "faily/0beef3b0cdd9/command_storage_zapoc.dat",
+"p": "5.29"
+},
+"karty/areny/data/neoforge_data_attachments.dat": {
+"h": "bae7fe65ba09f77bb912380471ba30bae8962b70031cf389ef1e17d268e51af00b0130f6c6427f7db3ab86d367a0daba1870e347494b9c530d86121aea98b968",
+"s": 48,
+"u": "faily/bae7fe65ba09/neoforge_data_attachments.dat",
+"p": "5.29"
+},
+"karty/areny/data/raids.dat": {
+"h": "a95d1f405536bc3dd1b8d57f1df1ad8f39005654424d18428dbc913b598a3ba303563c91e94978b452a769042923731a83605bb2ddea1fced38f2d6918bb255b",
+"s": 91,
+"u": "faily/a95d1f405536/raids.dat",
+"p": "5.29"
+},
+"karty/areny/data/random_sequences.dat": {
+"h": "a9b4affa455d4270fab667d9cb6feb4c8fd1d02689e4ddee1b133c110c3074b3b78241b9ef58a552c7677909c9f71cb7b01f6c482d1d2021f583b67301e99ceb",
+"s": 541,
+"u": "faily/a9b4affa455d/random_sequences.dat",
+"p": "5.29"
+},
+"karty/areny/data/scoreboard.dat": {
+"h": "06dba304bac3095c1f3e0b8de35794c07c41c934d8603a2c823f8e0108edec6eafcf6241b241d0334e106d709c741183f40982f724f95764902a6c30a3a9cc94",
+"s": 1253,
+"u": "faily/06dba304bac3/scoreboard.dat",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/boss.mcfunction": {
+"h": "feb1e5ddf1f4280b1412af93e4410c38379c5e6da2f0bf8086b5f7c66e6702fa5b23ab140f4f3c9f189e5c4f52a09c8406c80a317f8e2643aa2960d73def3303",
+"s": 647,
+"u": "faily/feb1e5ddf1f4/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/k_baze.mcfunction": {
+"h": "663f1ab5e990a04c760707ce0510c176fe58185013d0bd49b2dda49b7cb2069d3db88627cdec7cebae25f72f0a6359bb8e76cdf139023b84a6cd42fbf9b7593f",
+"s": 52,
+"u": "faily/663f1ab5e990/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/otkryt.mcfunction": {
+"h": "f4aedf92f5482a21eb6f9ef156739b51883caead683352a054e4e7a2b08c80042efcbd202f3c83f6f40a86ad93ead9b1eaf667981d7d082966caf66f06604c2d",
+"s": 39,
+"u": "faily/f4aedf92f548/otkryt.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/pobeda.mcfunction": {
+"h": "0344a7ee345806b5551554a3975561ca814a2a705702398a2cd67f2b743a8b3ec9400897df98284e4ff7301bbe5f21251e2ab1c7d2d4309e10e02fe5e05c990e",
+"s": 1334,
+"u": "faily/0344a7ee3458/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/podgotovka.mcfunction": {
+"h": "23b0bce08f0f00093c765a7dbf84eb2b5496178d65e430235f7b99f617e19968ea63ba363304282e658e0a131699478b346bc9b494c5c5773bcdbc84aaa85399",
+"s": 534,
+"u": "faily/23b0bce08f0f/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/sek.mcfunction": {
+"h": "36b0af2c64f6b8f142ff062fcd3276d0aa07e5abc0994b0f52072d846ebc9fd11388f1e92edb922e1be66a68a43b3d35ed41c599f5496cef051d0d1e500e9efa",
+"s": 607,
+"u": "faily/36b0af2c64f6/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/start.mcfunction": {
+"h": "329a24e72d03cfc45b4250240bf7881891c02d05734183d1acd7fa905f118a13a38f46f745f2493b67e386d6cfb9a15fffb2f6be49ce4372a07be65146f92054",
+"s": 1355,
+"u": "faily/329a24e72d03/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/torg.mcfunction": {
+"h": "28c1a394b93b135f70bc1b5f277842c6ce3b87e5ea11ead9029d722c7bf402a5e023152c2ba30ebf284e4787ee76d0dec6d8d5da60a7d60e630c5aa97da201c1",
+"s": 3283,
+"u": "faily/28c1a394b93b/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/vhod.mcfunction": {
+"h": "42d11e6eec02d8ef72d4104d72a8abc260a899fff6507e3401c945001001d8da0ad74470636a4a28e65826f2da339ee43c66fc0fe0fe24adb367d79bd2594580",
+"s": 3137,
+"u": "faily/42d11e6eec02/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/1/volna.mcfunction": {
+"h": "29ce29cb243212bbc4b146a62e983d178b53864b31003ed064bddc1472a01e6c781fcc60e4affce08e07a3206f1606823d9617185fff3bc41443aa366d4d78da",
+"s": 1386,
+"u": "faily/29ce29cb2432/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/boss.mcfunction": {
+"h": "1a99d92b4f81badb2b28e4929deb504ab756fcf2c8500ce2d7b7e87922600143f9fcdb7f6b88119a5eb8a5d0b4b9886da5d0b140331934949d9b83c5cd91c07e",
+"s": 785,
+"u": "faily/1a99d92b4f81/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/hozyain.mcfunction": {
+"h": "3aa01683ec32d23cc038507bf025163a9d2820f3bcd4cd770c22d493b1695959b78a9d5f0d4506cbf2ece8b90fe25248434fe3ddea53120ed0d6dc76950e1435",
+"s": 887,
+"u": "faily/3aa01683ec32/hozyain.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/k_baze.mcfunction": {
+"h": "5ac99ebe5cd3e14d7dc8460c0bdf584ba1a2d4bea036dacc4ada4a16fd771f8c84c3968d833f2d82aad061ed23414342fec58e4f7e43315f8632e87c2a87dd6c",
+"s": 56,
+"u": "faily/5ac99ebe5cd3/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/pobeda.mcfunction": {
+"h": "849fdc470a436cced19722089b2f6bff77cca12bb87d66b0f1a0e47fec884d58ac81988394920d249df473bacb33d5e27ad33315cbc78eb3f3a1429177b0e5f9",
+"s": 1918,
+"u": "faily/849fdc470a43/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/podgotovka.mcfunction": {
+"h": "facfffca770210a436236039b1447aaaaec4a336dc1399eeda3319d639fbbabc79045860c4c8f29de5a9b9af53b3b96e2360beb3237af45eb10b996bd7661de6",
+"s": 535,
+"u": "faily/facfffca7702/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/sek.mcfunction": {
+"h": "435a8b240cc1607a95e1d7aa88dcf94d263ff11ddf0557cc1dd78dc477a4b759235613f8420fabd6bf2133eeb6edad01806f11eccd9732aa224828d771811b0d",
+"s": 251,
+"u": "faily/435a8b240cc1/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/start.mcfunction": {
+"h": "9472841da1ac155731fc70827c6428de412173547d8d061588cc465202e229fb27ab2cd1eb6b9a319b2d7fd4667fc9d2690bdcde15fb03a07f4020bd82e93cd7",
+"s": 1427,
+"u": "faily/9472841da1ac/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/torg.mcfunction": {
+"h": "646fbbf04cb969e03430610391d8503a9e60a5faa8dc1668745f799a2cf133ae75b518cec7ee8bd51db691f6722513ac49bad3f2a387e46ccc01f50f53532ba6",
+"s": 3285,
+"u": "faily/646fbbf04cb9/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/vhod.mcfunction": {
+"h": "38a7b473c9991faf7700cefc448db6f6c811e248fe538bd2112454e88187f46776b9ee8b88a7fb09752921bb82f625b8bec1bb3d4fdfa0ef759edcb524137bf3",
+"s": 3185,
+"u": "faily/38a7b473c999/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/10/volna.mcfunction": {
+"h": "0be34e6e60b47ff28b42961952cc302d1a8d4d1d21b4539d05c1627221e2f7c744825634af6ee3a832f25c1be478e648fd46ac34bd5b8a99693bb230b7679c79",
+"s": 1964,
+"u": "faily/0be34e6e60b4/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/boss.mcfunction": {
+"h": "f684014cd07c6e03e0ae94439d1b8df8a8c12ba5901de0b98405b42f64962994f532c05c728f65d00e4d2b937f289462d081ba77362d4edf56a7b9dea56130ac",
+"s": 643,
+"u": "faily/f684014cd07c/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/k_baze.mcfunction": {
+"h": "cfee881ac7e13a6cefb2d99193dfb7e7c14a01df74ef06bf889856e2f49058ce315050ab5d536795d30ea32684ef2bb105b2b0238c3a2a43a8bf3889e28fa332",
+"s": 54,
+"u": "faily/cfee881ac7e1/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/otkryt.mcfunction": {
+"h": "7fb682cd07f231e7ff256a2b6fcdd6f1f9a89740d0ac24f67fd8a5aab917ea16b45d87f158e4bdd41e01f0f9af336fd47b83997db4dca50ac96c2aa3570f5a65",
+"s": 39,
+"u": "faily/7fb682cd07f2/otkryt.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/pobeda.mcfunction": {
+"h": "e1dc518ebbeebbac0860745d1bb659d75ce9478d918a4d707a31f76a96f93e16ac94c728edc4aae3355b5fd4e02a3b16bd9037a7ece244f1b83d9729c15d1951",
+"s": 1334,
+"u": "faily/e1dc518ebbee/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/podgotovka.mcfunction": {
+"h": "fb8209039089c799ab374e7e008ef26cddb4d5ad3eb2d9e26c4a94cdeaf11d676c26b2da2ca27789821c4de79357f75f17433502a77b411df2412eb75c61290e",
+"s": 534,
+"u": "faily/fb8209039089/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/sek.mcfunction": {
+"h": "c339fa4c9fe6690e55073f163eab3f5a5fe43ed622006d9d6479d225fe374693dac32125ec1cd53d077290e19279cbe24546262ea756782848fc7197251b9c64",
+"s": 607,
+"u": "faily/c339fa4c9fe6/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/start.mcfunction": {
+"h": "cf304335bfd44eeca4bfe308207289486b2a368715f614f2d3c14c31adce0474338345c4faebe6cf730ae1cf6435e01bd0d82c940764a31d972a0973f852fe35",
+"s": 1380,
+"u": "faily/cf304335bfd4/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/torg.mcfunction": {
+"h": "c1b1f02da2d64b794e5a3716759500030b4d262839e2f03533aaccc31eaa02d170374ffd99c9291db3dca6edbde0e6777c082517b74f0dfa304cdcac96609e01",
+"s": 3284,
+"u": "faily/c1b1f02da2d6/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/vhod.mcfunction": {
+"h": "a2d0bef45e7885a932663552767e309e3cd681e248c7542bcba322a61b5e11632a12017c3130b1f6ac348f7dd49952181a52b410f4b5712353e2b7a5cf69b435",
+"s": 3637,
+"u": "faily/a2d0bef45e78/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/2/volna.mcfunction": {
+"h": "726f6ce2a582562e6f2105987b3b60ec59e8fb1280bfdeb96b5ef52e018bad7086d5edc6a6067215020cf25dc9383594a5de8538475035768e9f444c75a45d51",
+"s": 1385,
+"u": "faily/726f6ce2a582/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/boss.mcfunction": {
+"h": "a158dda55157d70a61851cf69e929fee23fb19bf61180bfde33b74724af178f880122addc2c9008e09054761f8ac498f890234d74d3611ecbc067a66cb176d89",
+"s": 643,
+"u": "faily/a158dda55157/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/k_baze.mcfunction": {
+"h": "1819c3e690f62480c85bca69cd4c49c00522753ef9a5ae6983aaa6ec73f8ebdd5ec64c93f0532e73745f85eea6917cddeefe9189b2d43cdd61a5948b9c34fa90",
+"s": 54,
+"u": "faily/1819c3e690f6/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/otkryt.mcfunction": {
+"h": "d2fa1221c67db363361d30861d11de77c3be045133afb54d5ef4452e8b5c2ce8517d0e7362214e8da40fba13ff9361cd3b875ed240eedb87e4e61f6590a0b941",
+"s": 39,
+"u": "faily/d2fa1221c67d/otkryt.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/pobeda.mcfunction": {
+"h": "d7b77b69c1e8b03ae745b368ef10aef4a139059a185549786f4ea5b253cb96d908e0fb7affd87e0cf8d05ae0f740bfb40129fc33fbefce020cd4a8e78d64dbff",
+"s": 1334,
+"u": "faily/d7b77b69c1e8/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/podgotovka.mcfunction": {
+"h": "3b71f622842d7bba46e66cc05cda75b51482cd705ab4347270061212dadd1f19e16561c775b37c5f33ae294755c3ec522a626aba463cf9e97e50d1b630f27236",
+"s": 534,
+"u": "faily/3b71f622842d/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/sek.mcfunction": {
+"h": "0106bed5995a31a9a752781737602ae766ff62a761dfac9734e286e4ad3cb2fc4670b0f9692fa529c29a31f995c854a7d276f6b18a324960f02a1b4a6fe43280",
+"s": 607,
+"u": "faily/0106bed5995a/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/start.mcfunction": {
+"h": "4da4cde376f049cd917348052629d255ff0f73680e4c40e2f8ce8c5b02cebd2bd5f590453e55a35a6b031118e0721a7e12736b17d67a1fa1fef9485ba75570f7",
+"s": 1380,
+"u": "faily/4da4cde376f0/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/torg.mcfunction": {
+"h": "0582da0917f4c9ed7331602e43763edcadcfa6df6c836f0d9ff1d1ba554adce8055738b729a01c08ccadc860c6bef8c9aba35a3f5ab8fba37fc0c89c0b761f36",
+"s": 3284,
+"u": "faily/0582da0917f4/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/vhod.mcfunction": {
+"h": "f00a296b20c58f02dc04668b91a90cc7bb84a2a0b796eeb506b6cfb17e6760b20f39fa57e0c85083cc714b246861a7abdfe507137c14a0aba4f30a87357b06f0",
+"s": 3673,
+"u": "faily/f00a296b20c5/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/3/volna.mcfunction": {
+"h": "0bcbc06fec006160642e83c246612b23fb2644ce7b093128e2b0ea48457c2afc33d534eeb6d07a105ee310446e411c12a28838bc97fee195cc49a7d4d23e0e7d",
+"s": 1349,
+"u": "faily/0bcbc06fec00/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/boss.mcfunction": {
+"h": "1b9962aeb92d35b417a95ad0e73d621878b1c4c7cc7e9a507bca51028955521eb091366f17c1406653c1615bb1a8a6aab65f3da32dd2eb58c4d2551b41bf3e04",
+"s": 750,
+"u": "faily/1b9962aeb92d/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/k_baze.mcfunction": {
+"h": "b6ec577199ac6f5023e0d371b562554d4565f8e3667a7d61e7e7c71c7eb9c96c5e86b345fa780bee26eb22c8710aec86c73228936a16673f72d0bf8edad9933e",
+"s": 54,
+"u": "faily/b6ec577199ac/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/otkryt.mcfunction": {
+"h": "ce3b05583c676e377b37664e09533eb4b5a6b76bb1ef24e2e693e03ba3f62dafde34a02d6fcd7ceb7429fccb54bfa29612fe42f55bf25126e975be22d4011dc7",
+"s": 39,
+"u": "faily/ce3b05583c67/otkryt.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/pobeda.mcfunction": {
+"h": "ace653c06e0f1588ba66704b82ffe5c8149c046f0f0771b4fc660443c379636b3c93b309c01c077cce5045ed551a5cd32725ff9d95676eb87daeb8a0151cfd82",
+"s": 1334,
+"u": "faily/ace653c06e0f/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/podgotovka.mcfunction": {
+"h": "d5327529367d8ac7c489dda1468e746fc344b4e27e37173a7225264387cfd2390c878401c93940da13d0c5f2c09cfb6b6c0963ac00ea403ff2fde7ae9f41cc13",
+"s": 534,
+"u": "faily/d5327529367d/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/sek.mcfunction": {
+"h": "66e5db16731b5ea78c4f25bee303f3b9d35949ac763a63df128819b423c0cb92aecd6f3d1fef7ba213122e30b3e31805b7c4bd847967c1784e89d0680a71eede",
+"s": 607,
+"u": "faily/66e5db16731b/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/start.mcfunction": {
+"h": "2d60e9c3be4a4696049018f6b0ddb09528277b75849b15609b83db46ac0fe6404b3cd6dd218927f990c467eac62b9a867f9ccc6d661110588d4a14ec057702eb",
+"s": 1380,
+"u": "faily/2d60e9c3be4a/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/torg.mcfunction": {
+"h": "d8cfb3a879758d387e3343e4371352552e0e4078a408c248b96fe4c1ea7d29e5a575be23f5f1f3e981fac061d8e0b9f9a4394d78404b4aaee85278f770a6b711",
+"s": 3284,
+"u": "faily/d8cfb3a87975/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/vhod.mcfunction": {
+"h": "355ccbd7ee99d954c771520d3ebbe7a60b3c19f396d55aaab71aabb68d0835aa54b5a7cae7be47fbf7853ec9f83f3286edc3b6d53fff8360c6c0ae28af5a774c",
+"s": 3212,
+"u": "faily/355ccbd7ee99/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/4/volna.mcfunction": {
+"h": "dc8eddefbbd9248f1f058aef1c3e7fab73f71a1f798a556093ca339bcec4cd991ea257eddb9964e23e589f7d4bf89d394e177e8c6042862137205fde7efef77c",
+"s": 1620,
+"u": "faily/dc8eddefbbd9/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/boss.mcfunction": {
+"h": "6ada7e00d83c2f4d4690c788dd852cc7e79b0c9326b2d354cf81ba49640b54b533ccba51654e510f1400f54fd40d74250e1f600acbb433a44c12e96560167720",
+"s": 738,
+"u": "faily/6ada7e00d83c/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/k_baze.mcfunction": {
+"h": "b90ebce8c9f83003704609eb3717a2377a3cd7cc74e1e050b4a21692e8f9817eaea4442ef0e1f6091315ccfe00ecee6dec894ceda62f1e0d4739d9f620de9210",
+"s": 54,
+"u": "faily/b90ebce8c9f8/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/otkryt.mcfunction": {
+"h": "8dd7120d16a030158870e25ba1cf15d2a41fd4f3d08aafa6b9f6d76bee52d43f5c7c4c755f6c389f913f2dc7cd07170c15f9f40c40ed9e8551b7d0f6c7d1bd26",
+"s": 39,
+"u": "faily/8dd7120d16a0/otkryt.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/pobeda.mcfunction": {
+"h": "353dabb7ea6d7c0cc81eb69440a9a61e51f77f6616f11449c2a03c6e4c3fb92430b76f039cb1336063133e9147286b48c09da011a3ac98f2d9673b528f5906c4",
+"s": 1334,
+"u": "faily/353dabb7ea6d/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/podgotovka.mcfunction": {
+"h": "a3ebb1592da9d5a280b5673f5ca2315d07f2c865856ca9c2f42ce027d8c593278d269397ee15aa4986866c994bdc87ebc399f9a25abf7363ed5f17ed7c9d5abc",
+"s": 534,
+"u": "faily/a3ebb1592da9/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/sek.mcfunction": {
+"h": "2b5e065088a2bc45a02ad8f156a9b17f69bc1e799d4f2009b5a30b247fa1679302bc1385616323ae89d1a446087a5cc8355ad3ba74d447bcbca4799fdd6952cb",
+"s": 607,
+"u": "faily/2b5e065088a2/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/start.mcfunction": {
+"h": "b0176fcdbff588972526cd0f53077f60e658127dda75d6fa83dea034777848753aaaf4696515f44fdcef859626c6805daf9ea56cdc74c6e1a1df6e5c161aa40e",
+"s": 1380,
+"u": "faily/b0176fcdbff5/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/torg.mcfunction": {
+"h": "be34ed6995d28b912fa8a6720bef5a6d3a2d8b7513909af69377f944b293944ea7a93b6cd1fa6236a1f07682e8ec1792976e0427210fa692aea6f3eb52598d30",
+"s": 3284,
+"u": "faily/be34ed6995d2/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/vhod.mcfunction": {
+"h": "8a3ef3447ddb189b1db1b489466b75cc6702c19fdeb96215eac90e43850d6e22c23ae9932d3aee26206c1eece4af22f5ab75ceb1c34ef79cde7de54eb8e90310",
+"s": 3216,
+"u": "faily/8a3ef3447ddb/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/5/volna.mcfunction": {
+"h": "b7eb8b0fcd915106e1f0620de0f7b2a86f15e5cecd8605ad30868c4284d14c44ca8912221c13c4bfbef5d86a8c3e3fd1b30e1dc6a982be11393da6ee45650cb4",
+"s": 1639,
+"u": "faily/b7eb8b0fcd91/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/boss.mcfunction": {
+"h": "226e16fd557e62d6c8705ca8ad52c12e88c17b4bc0ceef5c6900f47fab31fc6592c20ba29c4e41a97792bc195ebfaeb1f4f8c642f1b4dc73623b805bcc5b6a93",
+"s": 727,
+"u": "faily/226e16fd557e/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/k_baze.mcfunction": {
+"h": "2db6c98a628822f7c24b642d42faa07e64a11fe41daef2a542682bedb45f0a93e5467d80967cdc634e2b19345cb0a337d3f225b99f186042abaf5db53f3e39cd",
+"s": 54,
+"u": "faily/2db6c98a6288/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/otkryt.mcfunction": {
+"h": "c3881d01339630084564da8130d7fe957e8aa48b473ea8ae47351c335e9daee9a24396b3b31faa4e0ba98ea55bb74c17c89332b4cc1b3d02d43d23fc29b51261",
+"s": 39,
+"u": "faily/c3881d013396/otkryt.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/pobeda.mcfunction": {
+"h": "4d888b7d34ee76e58e00e891638f3d92400835f436e2c663208a74fce70baf1d9301535981de97f17fece85a559bcb4892d0124014a96408c4af550264f922ce",
+"s": 1334,
+"u": "faily/4d888b7d34ee/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/podgotovka.mcfunction": {
+"h": "dc9869a894c04df94ec9b57fabf751fa05805da558bc822f2a2ea3ac2f9ef48b7c55374fc038e16b5a239f070e887749589a6617655412c477ceee612e52e3d1",
+"s": 534,
+"u": "faily/dc9869a894c0/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/sek.mcfunction": {
+"h": "adb6ab08d317883ad8c37b13e1b17d4bdac92a728c57b9a68ffed534c455da2763d1cae429cf11d3d050d4b2df25d7d9cbc7a0a59d8611581280af8958897098",
+"s": 607,
+"u": "faily/adb6ab08d317/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/start.mcfunction": {
+"h": "196bc562e1309c52709dc08143354f897226eaf932c0c2fe10ee08fbde9e988e0981c15c1a215964cab8ef1145d2d5823b9a4f3f5029bd61bd2af543b6b95b92",
+"s": 1380,
+"u": "faily/196bc562e130/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/torg.mcfunction": {
+"h": "cad9a6f12ba1ae5e94861162e1a0a4a8a09bae7eeb0acc200e85f4bcb230f83c39e948a6e095b6017710c81a263322a6ebb18f7b50f1a09eb3b5ee06b71e42fb",
+"s": 3284,
+"u": "faily/cad9a6f12ba1/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/vhod.mcfunction": {
+"h": "2f96ef8c93133de5710b02b892e1e07959c2ce98ce8edb836fb7064d0be038b27dd0d0de35ef066f94dfe07a783e0d6d61f1f4a36cf1186325a6f544ee79ebc5",
+"s": 3227,
+"u": "faily/2f96ef8c9313/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/6/volna.mcfunction": {
+"h": "29653a826627f24b0e1e35e64152d902c545b1b2602e39ae5be606def242e2a0ecef840d51053b5efd8778016c772a6a582a59c53209a329cac9276eeddd9549",
+"s": 1679,
+"u": "faily/29653a826627/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/boss.mcfunction": {
+"h": "4a3ce2226c6ee9e8af78dbd5a20944ccd57ab2eb947fcc80ee1537548230299d852350ae78d58f7031dafcbb89eab83b0acfc4d7a042eadc061d92af1e5dadcd",
+"s": 739,
+"u": "faily/4a3ce2226c6e/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/k_baze.mcfunction": {
+"h": "49434a456f277b409d01dda9a655e056b26efd3c2d3a316b8d1cf355925c7e48848fb7a37112f188d0b534ebf260ee0315b3ab092fe5c7467862aa234a84286a",
+"s": 54,
+"u": "faily/49434a456f27/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/otkryt.mcfunction": {
+"h": "523a4717ce2a8fa765e560bd8011083309da68cc4493b187b8179209e62a28e1a6322ce1952ddbae7964011d62d2799312858536c405c2aa36d22bfc1fd511c0",
+"s": 41,
+"u": "faily/523a4717ce2a/otkryt.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/pobeda.mcfunction": {
+"h": "6f0f83ce52cde4f9f1f1df1faa713d64b0421437ab1fd33dce8fe860f1556ebd84fb091c3907c0e33b17502cb2fc99fa81e0b34065d4251f9d4913d06e3cc8fd",
+"s": 1335,
+"u": "faily/6f0f83ce52cd/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/podgotovka.mcfunction": {
+"h": "ec01c457ba61d5ed83e7d17b775fe427e109b19b49a823255d3871fb18f3ee2a38a1e8bb003524f0e5f66f783b9a9824d2e2d842add36999f601f63cd244cde8",
+"s": 534,
+"u": "faily/ec01c457ba61/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/sek.mcfunction": {
+"h": "595a916ca6436cda4b2969bedec815447ab23e27ef5e12f6e345944ab70a7c9786f937776546f0f16d0d4014392e6b2c98b49fe1ddbf48ea8e056eee0c3d82be",
+"s": 608,
+"u": "faily/595a916ca643/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/start.mcfunction": {
+"h": "72dbd018e2a8c85270adb23ab8da55755601b2d20150fdcc1dd95725addfd273763fa2eed2cc25cba1767c29a6fd6f48f627d13d2807e0cefc263d3ee002f753",
+"s": 1380,
+"u": "faily/72dbd018e2a8/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/torg.mcfunction": {
+"h": "2f5d03e7101c0a3fae7239e65699b06cb6656696df404fb97ba7b1a7e26ea42f630e9a81adf8c2fc30d603b63b490f941659d48ff95826cb24203bee2704b25a",
+"s": 3284,
+"u": "faily/2f5d03e7101c/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/vhod.mcfunction": {
+"h": "561bb951990bc38c842564c14b615b66a790ebeb343968e82ae013abdbe0fcebf4bd1614bb335535e0f538553afba1639f4ff7b7f6cb129c3ecebe09b87912a7",
+"s": 3223,
+"u": "faily/561bb951990b/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/7/volna.mcfunction": {
+"h": "f2e2fe26b2494dd962bc8c1fd1c53bbf5b86f151a9af81321c4cd703335a87559f209c6207dd158a5663ecd43a7da2b4b8874132899eac4f4e3b8796ea6a8798",
+"s": 1649,
+"u": "faily/f2e2fe26b249/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/boss.mcfunction": {
+"h": "55b180fe9235604e0facdde939beb7f95cc824806e4298a1d3fc0602dc0c28410416ea971525726031a923538c669e9cdc7a47efe13cf7b460dc5f495e9893da",
+"s": 735,
+"u": "faily/55b180fe9235/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/k_baze.mcfunction": {
+"h": "c8a074ec2c1329a58185c53b8aa7abe423fbf3e1fe00c9db0fea72d6826dfa4cd4b02c95390b0b9886a9a3deaeeacf829ed6b1e8e2f6b75d214090b35ed713ca",
+"s": 56,
+"u": "faily/c8a074ec2c13/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/otkryt.mcfunction": {
+"h": "e8944ead685391ad31be477d3573267bf5d485ecbf65a01c809be396e91599abfa87ac1e372fd6c6356e7be0dc023b8a0a99fdc7df9b26660a271aedb54b2061",
+"s": 41,
+"u": "faily/e8944ead6853/otkryt.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/pobeda.mcfunction": {
+"h": "596ea3861375a5df94f8c4a3bce01338266b22900ad551f9bf8c922e345b73bff6c5bef1d3f7ef2943d1a9cf116179f2c6e57402800157e97b0a946f8ddc4022",
+"s": 1338,
+"u": "faily/596ea3861375/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/podgotovka.mcfunction": {
+"h": "37e4611edca5a6d512740b9b7a5d64fa275a0ad58f2541ac48d7b760bb0f10ae5fc463c535478f3dbb6df7413b7b9152ea95e9aeab673b57e6901fa03d1c012d",
+"s": 534,
+"u": "faily/37e4611edca5/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/sek.mcfunction": {
+"h": "1a6aba69c5de7623cb8f0731c2628358abe1219b9a1b0bcb88e226eaa159660fd8ebd28d4b33b5e1e17f7ed6eb73e50f6b3b0c46e7d5900695514b417238bf34",
+"s": 609,
+"u": "faily/1a6aba69c5de/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/start.mcfunction": {
+"h": "305a6be4f862e200ad12df4a0d56b4f109ae65819e7372ade2636a128f77932821697f0fba9761b420eaa0bd191248c0f7833c371a663d0a0cb4c259ece5df7d",
+"s": 1426,
+"u": "faily/305a6be4f862/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/torg.mcfunction": {
+"h": "2fa4ceeea8622e623a9cedff01e22d174826e31e8966a68c8084ef232be33c6fe95d0b02d38a922550694b5f9c1218b6b7b138fb2f472d576ea04d13fe22e6b4",
+"s": 3285,
+"u": "faily/2fa4ceeea862/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/vhod.mcfunction": {
+"h": "4437f74a2fb5d6aee8096bfbf96c05eee106355f40b984a8cb80b316e589d25d582f7e8d101ebbe27d128018848aefc30480099880368e8615e1f576873cedf9",
+"s": 3279,
+"u": "faily/4437f74a2fb5/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/8/volna.mcfunction": {
+"h": "a088e17db28aae4487137b9703d8bc5d578d5fe05804026e06ed418413c2a23c304d855ec246dfba30bd0ebd99c3cb503b9cc514629c63746a7631f8cd5e1001",
+"s": 2012,
+"u": "faily/a088e17db28a/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/boss.mcfunction": {
+"h": "b76635ec48ee6ca114871e509f4181774f26762a92c5f5afa196d6d945aa99f16863c0557c84474c1159d580d990e86893e9bd3f48396593412e1aa89ff9ffdd",
+"s": 735,
+"u": "faily/b76635ec48ee/boss.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/k_baze.mcfunction": {
+"h": "f2c80c07527fc91a91f1f693da15b34541f3c6f2d8e3a1fa69e9f41afa35d6f82e6f860bbe8889a27ff2df9b3a3db341e29ce0b49ff871936e9b259ef11aa489",
+"s": 56,
+"u": "faily/f2c80c07527f/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/otkryt.mcfunction": {
+"h": "87280c6ef5a13cce0804692c1d6ef04574912fdbe34defbe14a9561508e23674310e87922c40998633050b7e7ad6d3d5cb464bbd683371c5bcb7aa72e52fd304",
+"s": 41,
+"u": "faily/87280c6ef5a1/otkryt.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/pobeda.mcfunction": {
+"h": "1d06d545fed1504b416c3b1f1ece44a7d8c77eedbf2d9bd70f854ccfaa434d61eb16fc5c755d7e3b5ff4483e2b45554a5ae75228c26b54b1aae0cd7e868351d5",
+"s": 1342,
+"u": "faily/1d06d545fed1/pobeda.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/podgotovka.mcfunction": {
+"h": "782f4b36e6163f268906d9aeb74eaa0fc5fc732a642a28914f91b850fd214b7476f19aa36bf120567ca3290c1200c4e96592ec3275ca4867c2ff72268400c4c9",
+"s": 534,
+"u": "faily/782f4b36e616/podgotovka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/sek.mcfunction": {
+"h": "38d130037f3bf968502f7af07dc16c188cb35d763e4f72e3c8ecd55a2eab96261af33d762a8e240fc4d1c2b386a35b307fe6e12f03d968991c6346c6f045d668",
+"s": 613,
+"u": "faily/38d130037f3b/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/start.mcfunction": {
+"h": "76a456bfce58dc9856484e7895b77fc04e0a5634d130c976f5c18b5bd2356eadcf350c80c59f5ae93f40e6c1b4a4b2946376eb9fc064c03544bf89ce61527054",
+"s": 1426,
+"u": "faily/76a456bfce58/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/torg.mcfunction": {
+"h": "a24ccd53ddd1a4fdf2d9985e7c5ccd22c68a8afabc32f08b77847dcfc46867d62faca2cb0aae52b485ebdb57b6b339e4af2e2b970477dcbe2f27af23eb0b284a",
+"s": 3285,
+"u": "faily/a24ccd53ddd1/torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/vhod.mcfunction": {
+"h": "ab9087b011db706e44692810f525d5d040eb79be7389467592feb3c34d7e5767b280f48831d83cb2c4655872c234ca143c21200ffeb5f43862749198ac8966c6",
+"s": 3269,
+"u": "faily/ab9087b011db/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/a/9/volna.mcfunction": {
+"h": "dfd27f072580c7a8012903f8225520d43df38acccce665229f678d40316cf67f8339ecd4d14e3b4914ee85ec640e24127d996ac1b4be38ae61ff08454f26ac43",
+"s": 1958,
+"u": "faily/dfd27f072580/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/baza_torg.mcfunction": {
+"h": "e873c6408b17bb46bee468ac5745e35f2cf821b12cf139664aa0fe2f4a860450d39277ed8af9af7b57fb30498da08f41d9ba227a3b63ffc9f2743aa15a9baf78",
+"s": 638,
+"u": "faily/e873c6408b17/baza_torg.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/baza_ubrat.mcfunction": {
+"h": "c28969cdea3c92da04fadc1c4008675b6cca69ad1e044e64e697286bbcaca9a3d23659c566b9a9fd1cb7eb8755411c2067f9c6029248a8cd44ce61a0e456cd36",
+"s": 119,
+"u": "faily/c28969cdea3c/baza_ubrat.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/chuzhoy.mcfunction": {
+"h": "2d402de7704ffddf9b1a94e2d7eea29d7589a7278c04da6705b28d72662277fb0b4a119b5538b67ea0300fadaf7383b2d6359f514b50a35f97c938213e45998a",
+"s": 185,
+"u": "faily/2d402de7704f/chuzhoy.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/konec.mcfunction": {
+"h": "dc2d0ccd52191cef5657396a9daa975419b9c36597cb5b62c83fdd4cbffb6ad5842cf7e1cb81f20bbfd8f265a127475c775c78231e381de6f1edcee4d4935d5d",
+"s": 1674,
+"u": "faily/dc2d0ccd5219/konec.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/magnit.mcfunction": {
+"h": "d66052e03ef2f541e2e38ee2e7f2576dc3cc3b6aad42ae34006a34e3c6bfe08e6c392258f7676b3e8c03dbae35157d5c67994c569e516484f518f0621e936a5a",
+"s": 199,
+"u": "faily/d66052e03ef2/magnit.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/meshki.mcfunction": {
+"h": "62ab2a6db1663324dc310a4f0abbcc2fb72dc3e0c452433cc7e0b51f7771d9884941b103764939df0af1a28361f72046ec6fa0127208496574078f6cced9a348",
+"s": 138,
+"u": "faily/62ab2a6db166/meshki.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/meshok.mcfunction": {
+"h": "b5c252269c884156f7774b246a79d2a6ed70c4a4c7d923a87d5c2dc2784fcabce0e816fa895704ae36cd139c3c1e72f5ea9c051e2c1b74214fb5c8d3febdefc6",
+"s": 402,
+"u": "faily/b5c252269c88/meshok.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/perenos.mcfunction": {
+"h": "4a599d0ae520aebbb0d85f7c636b1c8f69cc9119d5b2dd8babb7ec8d5042098c7640852d0932ea43525c59b58e51d2310f7599052249e37f4e21b4a51eda5d1e",
+"s": 315,
+"u": "faily/4a599d0ae520/perenos.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/proval.mcfunction": {
+"h": "4f09d81b270e841625f154bd1b0c68b238790c09bf507c5e5f15cca24423f515712cf87c7bca652038556b9221991201bc57e189238501229ec5f10e2ad9e3fb",
+"s": 684,
+"u": "faily/4f09d81b270e/proval.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/shtraf.mcfunction": {
+"h": "4432b0d96971e3273587a68f050ff0a8913e81a054d13288062a33e159700429ff191b921df5af9f760a3d4c2f6bdc9034df7fac0ec5a494f1ae74a6cb191661",
+"s": 306,
+"u": "faily/4432b0d96971/shtraf.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/tik.mcfunction": {
+"h": "73bf7c34b2ebcde2adfd3a46e6db5a87fe654a8e341a33e3eeee83f1cfd31726fda7969bcd530542a1bea4bb4822613bb3b3b86a5e7d53a7695a88b73fe01434",
+"s": 1708,
+"u": "faily/73bf7c34b2eb/tik.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/tolknut.mcfunction": {
+"h": "a5eed7e07c7d873b774548a5e139bf1aef11c244a25afe9956647200946a20554cf4699092cbdb9362eb3bb8686a1fd7bf1924e0b6e9d2eec2b5043ad5908356",
+"s": 326,
+"u": "faily/a5eed7e07c7d/tolknut.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/ubrat.mcfunction": {
+"h": "a2c055ed9dc2606f6d94922b371b4bdc98506700e97459ab89adc967f8d62efd35e4f91ced94bf1e7f3bdd7af2f05c9ee45874e459bb4f6920be59c4b34099bc",
+"s": 1129,
+"u": "faily/a2c055ed9dc2/ubrat.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/zabrat.mcfunction": {
+"h": "5fb9d91678b8e365ce37abea798513cc6ba0687ec4042daecd2f31d8e34f9844f96838a528e97b6ec302e184383d3e460616f4919d371347d235ae2ecaf2e571",
+"s": 38,
+"u": "faily/5fb9d91678b8/zabrat.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/boy/zastryali.mcfunction": {
+"h": "e5231e169c2c129c239bc5f4658efd0c8eb8d0574c63e55af9d96f653fb4d4de8e3903eb0572de2a93a1a8947692cc77aa4ce48e766b711b62c72854be576a27",
+"s": 155,
+"u": "faily/e5231e169c2c/zastryali.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/chislo_igrokov.mcfunction": {
+"h": "ab224c1352c3df07196c8d586f086f30a6d55339923718ea86051cf3a2c9623b61f8694c7aa6810474cf9797ee0fdd3569513aebfccd2f2b6329dc1fb3e12180",
+"s": 275,
+"u": "faily/ab224c1352c3/chislo_igrokov.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/k_baze.mcfunction": {
+"h": "7064006bb78521b9a11c9468b2ff57e9fc338662b17e16d8b89628db78c62826bdaa1ab2a3e48b91b88e439d0b0b3b9f15f626da367b9634527c712e23c0f8f0",
+"s": 632,
+"u": "faily/7064006bb785/k_baze.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/konec.mcfunction": {
+"h": "dc93bc23ed1b3bb3e36d481e74d1b6590296e53b6ce3095653b934a02191f1239a86d99faed3a192bb38e2bb510ab6c4cfea1e2dbc3732580315ed6d0a1941b6",
+"s": 404,
+"u": "faily/dc93bc23ed1b/konec.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/lechit.mcfunction": {
+"h": "cab1d8a7bf598a391c7d50be9ed986c93f6706a7bbe423a294db7b1aecd9a07fbbcaf71ac382ccbc4aa1649cb9c73c31c947c6b61bc9cac3a4f83acda069250a",
+"s": 223,
+"u": "faily/cab1d8a7bf59/lechit.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/lishniy.mcfunction": {
+"h": "e25c35dd36fad3f5ee99bdd01538b7eca86a31e812da023ad80619f9b141e82e49679ae96e7b927315f04af83b39ec57bbcd263e5db7857368755d34aab0de73",
+"s": 89,
+"u": "faily/e25c35dd36fa/lishniy.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/load.mcfunction": {
+"h": "0cd38bfc85961639b17c71c299b3ef6923b2431afce38fc9a130fb80557e564da7aabd3237303b91a8f0800cf41d0aca8c5eca604e345fa118f7fd3054c32d13",
+"s": 1733,
+"u": "faily/0cd38bfc8596/load.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/menu.mcfunction": {
+"h": "8c0d4e13552ca366f0f8150445743526b8a338894b4640ca9384cad19a5407521a928976cc6bd97f6f24c55bf650fc1eafd9c7f4e9c77c339b9a18bc1bdc16ab",
+"s": 53,
+"u": "faily/8c0d4e13552c/menu.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/mir.mcfunction": {
+"h": "846fe01e9caeb804a8681191f27f4b3fd2bad54a46fa7517e913fbf8fa7a35468875a0d560bcc748cf8e817620d524ecf969247f277d9864fd688ca5c92406de",
+"s": 369,
+"u": "faily/846fe01e9cae/mir.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/novaya.mcfunction": {
+"h": "0fa7953df13b108f0fcd3efa3ae270f1345c165b2c1908878e079fab0d6b83863a55e9922cca04adee213175b7724e954bf8de0efae11e9fac6bd28f214afd5f",
+"s": 797,
+"u": "faily/0fa7953df13b/novaya.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/novaya/0.mcfunction": {
+"h": "3b935bae9e88ce9ef580ecf59c42d9ce6a5f37d16330b94ec7d4bb8bde416441695d64af0ed789cf40e1d282bd9a9344588629fdefda48bf06b57f5188814006",
+"s": 100,
+"u": "faily/3b935bae9e88/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/novaya/1.mcfunction": {
+"h": "3806c1476628ddab7f3f54839989bca3b9de44a95157bc9d21a186d71ac597b30463f3dffe34ba4dd34d961acd841c5d1de3278b1af3208c52dbba5cc8665a20",
+"s": 100,
+"u": "faily/3806c1476628/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/novaya/2.mcfunction": {
+"h": "af4e53bce9f1f470f08e982d3a1fa3555dd10d6e0f647a26f43c2267d9d05d1865f35711db7fc24e8a92c6661d1299f69a0896c6f064c64bbc7e097c20355197",
+"s": 100,
+"u": "faily/af4e53bce9f1/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/pauza.mcfunction": {
+"h": "72fd39fde64d50b9453e6408272435d4a44a60b8bd555c53c8f79e3cb7412a952a511f6341d028f99722d9be0f1c455211716ed641db8ecc92e72c9f4a387f57",
+"s": 468,
+"u": "faily/72fd39fde64d/pauza.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/podnyat.mcfunction": {
+"h": "86eef637e48310169d447f5faf4fc5ec7879f703f29de44b6d2e47a5a90ef9ec6160d25a00bd3cd38d51de7cb0ea8050a7d5ad42940de17c757ae3e5c58e079d",
+"s": 158,
+"u": "faily/86eef637e483/podnyat.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/sek.mcfunction": {
+"h": "3ab2963fbe0eb4f7ec8e0f79bb7a5485906aa406e6ec117f8a3fbb2c472f1b75163149891048a857b3258b8f7233d63dae822120418134f5c75f9187e9acc773",
+"s": 1581,
+"u": "faily/3ab2963fbe0e/sek.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/smert.mcfunction": {
+"h": "243549a62d9954358d369556f2f7224d2d7f56505fb41809250c29ec1af4ab0fe5f46d390de4d604d5730d6b57d48bcf89783b9525a8a1e76fefa194ad8d20d9",
+"s": 419,
+"u": "faily/243549a62d99/smert.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/spawn/boss_hp.mcfunction": {
+"h": "424ed7006faff903f940ac4baf4cc94eb557855a23b9bcb4d22e323698beacc773e553b5ad5ce5d79a02b6e3649adbb80e8751113bfce3de7f99a42d649c9914",
+"s": 93,
+"u": "faily/424ed7006faf/boss_hp.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/spawn/init.mcfunction": {
+"h": "d384ff618aa8b65eaef36dc67193393e9d681f04672fee8e831f1f96a539e90b30463960cc1e4a0e15ad4b6258d32866298a1a6813275ac349b2dcf813ea26f5",
+"s": 3013,
+"u": "faily/d384ff618aa8/init.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/spawn/lom.mcfunction": {
+"h": "10cf9f8d4650c2ae5ef499ef80dd25e8edc0a37ca70fcaa37ffb15b5369a42e57cea2976746b93016a6d823b26df517ff21caa20242168d74b7e79fae6e974af",
+"s": 237,
+"u": "faily/10cf9f8d4650/lom.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/spawn/odin.mcfunction": {
+"h": "44af0ace6faa67a732a0a947d3533ebfa75e530a7cdcc72155d8276f967968af3a2a878dfec69b6ea405351f87db188b6d7298036e08eb2c0bc4cd218491cc7d",
+"s": 536,
+"u": "faily/44af0ace6faa/odin.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/spawn/sila.mcfunction": {
+"h": "24f33d2d5b78a5787ed3e90e00a1a7b75acd1e6338c93dac884d4a3d42f8591f58eaa0c4fea83ff1492755cbd9788c7b7fcfa9ac6c60e8d0abe7eed52e630274",
+"s": 189,
+"u": "faily/24f33d2d5b78/sila.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/spawn/str.mcfunction": {
+"h": "354bfb2d1a863c86baa88294ed7dd4c6bde0dfdddc869769f20b31f97ba5acb11dbf96a630e27de642beb22b6a295c251f706cd078aafe59bfa6fdc09dca959e",
+"s": 194,
+"u": "faily/354bfb2d1a86/str.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/spawn/tut.mcfunction": {
+"h": "18f6a92db354b50f9b1d48b5dba2a384878ea20d688595a77724ce39de5b22f8707de6563f3117b79fd9004704e3713b4a1aa4c44d7ea9e43d259ee0819ba83f",
+"s": 867,
+"u": "faily/18f6a92db354/tut.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/start.mcfunction": {
+"h": "5d82a6d807c05279399f5f07c71d484249c0907e91add0fa3c48e6dbdb3af7b87d799e64228ccbcc4f6e74db674105d4aae2fcd99a84e3361425808d5e1aea2e",
+"s": 733,
+"u": "faily/5d82a6d807c0/start.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/start_knopka.mcfunction": {
+"h": "a68fbc2b3f164d937c21f917b606ae1a537a769b91d0a9a966a2da79f15beccdb4dcf98d5126df0a5ee7cc5d78784b3cf6084f01a10d641072eddf369519a5e3",
+"s": 137,
+"u": "faily/a68fbc2b3f16/start_knopka.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/1/0.mcfunction": {
+"h": "a3c7061b3c02699b52be2158a8d3de7b0d565be6be7f31a341c0da2538fe3e4af44c9499691d96bf141cc82f08c2b76a3dfc24f09dc420f716bd9abb8ba3d719",
+"s": 74,
+"u": "faily/a3c7061b3c02/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/1/1.mcfunction": {
+"h": "3dd21efef0598435b283c2f9dd1109d1ee1c1fd566f0b6bcbd5a740997018e4061586d3b227a7a34bf7c88c72761a511ed037a9d9221bc7b57ff4e7882e3c711",
+"s": 189,
+"u": "faily/3dd21efef059/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/1/2.mcfunction": {
+"h": "6de205fb59a486baa27d5f74d50e93e6957845818e2108dda9627509a14ca9e49ceecb6352f8d9a9f1147bf1c63b91babaadcc4130b11053b4486c54688d2efb",
+"s": 241,
+"u": "faily/6de205fb59a4/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/1/3.mcfunction": {
+"h": "3dfec2c9e42eb050593cc1539f156426c5bc6b107d473c1a784757899f333d4eb4d60a9f0258bc6425ae55d5faf2049bbc50ef4696445e10ada03c9002409f8e",
+"s": 285,
+"u": "faily/3dfec2c9e42e/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/1/4.mcfunction": {
+"h": "acaa1ea140460a82eddc67babeb2291db4ffe8184ccf8de5c3780f555fd364c1f55ac8dcc9c47e4e1f452dd03c832943b84790d0db24f5d2645aff69eb43c91d",
+"s": 162,
+"u": "faily/acaa1ea14046/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/1/5.mcfunction": {
+"h": "f3ae8f1eb5df3bac2ba3854062871a0b009bad9d100db5dcadcd41203984ebb35d2c2ff9eb53c5673aaf813a43bc5f0247e8e924a78fa2d7f91a5ed77dda16f7",
+"s": 165,
+"u": "faily/f3ae8f1eb5df/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/1/6.mcfunction": {
+"h": "85862562ce3b15b37cf2825673c5bc4bf5a12b9bd430393b42c02c6d73431e32e762d5f67953692e921510dcfc04400989994132b21a4410bdac7f277abc319f",
+"s": 3017,
+"u": "faily/85862562ce3b/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/10/0.mcfunction": {
+"h": "b39f5122ec46fcb9e26c6ee0f9e13d8b64577aced33dcc2469448984f8f80fd684012d36fcf1f2ab9aee0d89831a8867496d931af305e86ed9a44d4bab8820c7",
+"s": 77,
+"u": "faily/b39f5122ec46/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/10/1.mcfunction": {
+"h": "ad600f94c731012b7782de05f4e86ccb9c555c795f81cd57c0b4e1238e5cfa29010da65e0e487211c3d725f303d7a2b5588791f992c36199d79ff0c474c21bb7",
+"s": 198,
+"u": "faily/ad600f94c731/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/10/2.mcfunction": {
+"h": "9b6bcd356c727ece89865b534af31ef59dff350c4d63df9884b660b1bfb09a2a403d6751a017b11d45fbfbbd75e687424896f0bee2d7f3f90412ef052a3217be",
+"s": 259,
+"u": "faily/9b6bcd356c72/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/10/3.mcfunction": {
+"h": "f35d13f544a941bf651a7b3f7f1072cae703e0fc96b3de392c7989ed823572e6f0e785e7852046f3dfb45b5627055c21bc79af669b8617d41f262c1bc993353d",
+"s": 304,
+"u": "faily/f35d13f544a9/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/10/4.mcfunction": {
+"h": "dffdccce4bd7ac2fcddb62a5d8972773a3a9b3c7bd394b3057d47b3b1b59fc33707dd5a523a74735136d656177483dfe5361a0cbfbbaef005cd7e5af44730d55",
+"s": 174,
+"u": "faily/dffdccce4bd7/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/10/5.mcfunction": {
+"h": "3fbcae0a9a67426c507dc85994dae2de0cbbdf1021e6222841d70e9251ce877f3b5a14cd7837f87e487f9771d41473cfba04414683ecc18174a47f6e1dc49e87",
+"s": 175,
+"u": "faily/3fbcae0a9a67/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/10/6.mcfunction": {
+"h": "a8a9c7b0fc15a16b451ba9dec89a6e3c1ea04bd33bfcd5057e1a40015e30315ee551bcd54a66c776dd416275ac9a7b80d24f9fe788a5cc71889df89c58a5c54b",
+"s": 2181,
+"u": "faily/a8a9c7b0fc15/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/2/0.mcfunction": {
+"h": "7a103305a2b602b66ee56e6bbb6eae88feab05b97979b27656cb2ccd13fe1172e684def0c71a3a0f5b6d0019e4b2d3e4b3395bfdcb97082cfeb9db648605b24c",
+"s": 74,
+"u": "faily/7a103305a2b6/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/2/1.mcfunction": {
+"h": "1648de98243ae3c401c6f12536afe5619fee9ef514f47da55a527aab637691b8dba3740ebb808ecd0500541dedaa70fe6eb0f05e80e9f32f6a7fe730f1f8b5e9",
+"s": 192,
+"u": "faily/1648de98243a/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/2/2.mcfunction": {
+"h": "e209c3acb717b521d7f63f318b90669a148cefa3ddddf24cff8515b62fcca993bdf359ce27e4b46f6cfe8db2ab7d44d33955e1d846823eae5db78d219601331a",
+"s": 248,
+"u": "faily/e209c3acb717/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/2/3.mcfunction": {
+"h": "d674461500d7f1dfff67a34fddbe9d8cc8c9a80adfe3cb6e5d71f90fb2f2d276ffc2e30e8719f17f760b82791cc21d47434f8b0375c2155953774f60c733be75",
+"s": 292,
+"u": "faily/d674461500d7/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/2/4.mcfunction": {
+"h": "218b29fbf5b65c0e781fc8b717bd87435c3416e570d7d016ba1539f71560ba351ff866fb3d6f1d5bbdf1efec17093714ee69bca0a0ef877757f9b7a681f430a7",
+"s": 167,
+"u": "faily/218b29fbf5b6/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/2/5.mcfunction": {
+"h": "07c49bf8e40a98053a89f321f84692ca3b93b2bbef434de663d89a22559909cc299322fa00df36cacf632f378fea8b1e883abc97177a0850f21dcbd28851d5fb",
+"s": 168,
+"u": "faily/07c49bf8e40a/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/2/6.mcfunction": {
+"h": "8be55f0db9534a0d36627c188f9f11f0e836fcadd13b8826cc351647020ea9a1981b92efda6bd4c3ab80722a06b14263fe78edf2a59d991add39b4383c3386db",
+"s": 2117,
+"u": "faily/8be55f0db953/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/3/0.mcfunction": {
+"h": "8974850bef738fe576e6df935c892d1f26489ed3628c33eef4f5d3556097efc648281d77147eaea56a048fa1b1304575402a7fe5f361e8544aa87a4bf647c813",
+"s": 74,
+"u": "faily/8974850bef73/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/3/1.mcfunction": {
+"h": "2e377fdc28196f03572c47eb0a969bc25c919084dcfeb4246e8542b2bf3f988148d520a3562dc40f1f6828bb6e9113b2dafdc2f5e53e04733a45a0d4162ef525",
+"s": 192,
+"u": "faily/2e377fdc2819/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/3/2.mcfunction": {
+"h": "647531b311e749ac928ee070c91b697e3685c2ef5f0d46852514978b7752edb001a8883263b03ae8158498cecbb65d04327ce898e29e574ede0f3b07a99b860e",
+"s": 248,
+"u": "faily/647531b311e7/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/3/3.mcfunction": {
+"h": "5385c37dc484af296f0867f64327e858dad469bff9e92a2de08306b87e557ae085bc1637093cd6e1d67e17538f525894ad6d5a005c995b0f161e9d1f65ce0559",
+"s": 292,
+"u": "faily/5385c37dc484/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/3/4.mcfunction": {
+"h": "1b679ff3ff62af16815477bb2692c2574e3e61f95eb064f557d5c7d065a93c0dc219004ad3c5a1045c37c7fb3b386adf83cfe71414969ae1d921a2315109d64c",
+"s": 167,
+"u": "faily/1b679ff3ff62/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/3/5.mcfunction": {
+"h": "01822ac4ff7d82d25d1c96a731d33504ec8efab0bc9a3b9a2293245a8bbb2cd3a6b99663e72ba97cb3983fb48b86353495199e71423fa94904994ca24a13e717",
+"s": 168,
+"u": "faily/01822ac4ff7d/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/3/6.mcfunction": {
+"h": "9064e77ec7ab5ea0315b92ec33c72277c072ea4dde87e3a463dd869a97e4a8335276b08e4afd969417338d538fd059dfc55c08e5f741ade0f451b7ecd7155088",
+"s": 2108,
+"u": "faily/9064e77ec7ab/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/4/0.mcfunction": {
+"h": "44ce96fba1d8bb0bbbc4469dc9881bcd95f148e9056b6b60a3a40be620dcbc26661a549e1e85aa001fc1568005df0d68fbc1a4bd56d8dc77fa6f62e7c5ea3f9b",
+"s": 74,
+"u": "faily/44ce96fba1d8/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/4/1.mcfunction": {
+"h": "9abb2fe56f988d6953f6d37585541b8a03a9d22e0166ad6f6146a4d6d7f9629c31fde58c360816d9633c354ef9f4d38543b8eeae3f40f567b019b1f723b7989e",
+"s": 192,
+"u": "faily/9abb2fe56f98/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/4/2.mcfunction": {
+"h": "b7a100ac1eeb42567cb57ec6fecf2253575da1b2a0ac2af42b47244870a58aa09ec1e8c8d3e1d5903df69a7303a2f13c3f77ab916c1c87268d597dd3f695ce10",
+"s": 248,
+"u": "faily/b7a100ac1eeb/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/4/3.mcfunction": {
+"h": "f1bb4b2ab18ec645164929ff7b2ac957318f790597ec60ae979273357d1e67dab5516e398fb8a565cba7c2d202ca84ca31a5179e174f66ed71e49803b5f12224",
+"s": 292,
+"u": "faily/f1bb4b2ab18e/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/4/4.mcfunction": {
+"h": "ac3f836001fe7a9d927d8c54fc2fa8b30013ab87a8df242acf65c480e9813213620e10eda863850bc82c256313f3806c6d8c287fa51e8d517396d67316185559",
+"s": 167,
+"u": "faily/ac3f836001fe/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/4/5.mcfunction": {
+"h": "cf83c487a8162492b43a3aa43e4a2d196d9b29b2146f3e36e6ca3d151e667d084350ca304d6d9c320e674b7c37a8841e532b1396ad4628fcb63825cb58bf5b88",
+"s": 168,
+"u": "faily/cf83c487a816/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/4/6.mcfunction": {
+"h": "410943146796ba6cc48d53b6074684e3b0c1760ad54e25c5be67a56acfb8a2132c62af361d240d6b45c6c319b7bd87d12ddb44b3391bd1be189b92ab53176eb0",
+"s": 2098,
+"u": "faily/410943146796/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/5/0.mcfunction": {
+"h": "1138ce11f4dddcad6be6aeee33bae7304bef908d0f5c1891ec75d0285dc2999447ec1c1ab6f62a8d5d73c42fc71370e6be380766ede3b93f88b1a9204cb4f5e6",
+"s": 74,
+"u": "faily/1138ce11f4dd/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/5/1.mcfunction": {
+"h": "742d35ab0be94354a04c713182cb25838d3932337281bb627ef643fbded945ebdcd3f0c0911b9f31bf429cd00966181e819dbf7e91662a67b018dd56620f5ca5",
+"s": 192,
+"u": "faily/742d35ab0be9/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/5/2.mcfunction": {
+"h": "72b1d7541c1a4eb000035984644e9b94ca9451516c20e6a21825b4252dbe0ffe4c79294bd36cf228e0a7298e049948cace4a257fe822256243442ed0ff95b8d7",
+"s": 248,
+"u": "faily/72b1d7541c1a/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/5/3.mcfunction": {
+"h": "6592275213f00bec436a30b0894dfadbc5fceeb7c92821abc6e1ee3098137acf9e7784c4f4e871840b8ce2574bef0d5e3a18d80df3826498ef64915d31aad55b",
+"s": 292,
+"u": "faily/6592275213f0/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/5/4.mcfunction": {
+"h": "a82290cfdef0455fa1c7a56d370272911e040ca5b3474c4f1fba2bebfc86d1a44402c2bbc45d01a7a21b7da7cc49d274d7efc3ccf7375a7da5bcb49d62f64d91",
+"s": 167,
+"u": "faily/a82290cfdef0/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/5/5.mcfunction": {
+"h": "7f224a45209aebc23a4901173e7024b18ca5db5d5e5640dc172fa3fb87715887de7528c6cee7484ceba6a74fd4d65a39b61e6fe122325a83cab78d42bee8606f",
+"s": 168,
+"u": "faily/7f224a45209a/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/5/6.mcfunction": {
+"h": "fe945dde0416188b36580fa527409a86cdef6dad6bd030191f2a448819b557c3a8fe270b3bd2550a2e3d2015c44001cb668a3d1187441f308a3dac4f3c723edb",
+"s": 2106,
+"u": "faily/fe945dde0416/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/6/0.mcfunction": {
+"h": "84c352cba3a8019927abfcf4a204a50fa672d5445a89212fa8159fefbd323495b66bdb1b08fb959210ba4e0409e3d45e9ee64e1b91391d64ac776901c08b4bc5",
+"s": 74,
+"u": "faily/84c352cba3a8/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/6/1.mcfunction": {
+"h": "a67593d5136d135bbcf567499955e7815f466ae00d59e0aeeb9b4b665107abf1b70bf041be31340c2865bf15909d6056566ab4d1554ce54a4d1aa6611434ea45",
+"s": 192,
+"u": "faily/a67593d5136d/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/6/2.mcfunction": {
+"h": "ef33cfbf6f0557867aef000798476ad65ca532a61aa46ff78f0a6bc664f2b518ce65fcd37d9703eee223b5055d96a3da5218914a17dc72634f242f2a828708e5",
+"s": 248,
+"u": "faily/ef33cfbf6f05/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/6/3.mcfunction": {
+"h": "3524bb07883d876b94ce066d720775d1ba502b11790ca1638833d0e35968a2e8977557144aafb89cb00ba589282be8dbc43edf179aed43d83d9b2dd07734e5f0",
+"s": 292,
+"u": "faily/3524bb07883d/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/6/4.mcfunction": {
+"h": "8ad43986e4e5a94ce7f6fb20c40de0186a4c75a3ad48fd6aa57096c8b4b21e9091f29c73af88a4ddb1bcc8e18a1c40f3d23bb9807463dfd41d7a5cabe80a2a47",
+"s": 167,
+"u": "faily/8ad43986e4e5/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/6/5.mcfunction": {
+"h": "64b15cf0981bef0c8bd81d5dcf9dc687f86517e7ca739e8e2e989b2501a213240b3df0b1a9b1cfd817ddbb15a2ef4b796ff09d5b62f88a935bd85ab5360151b3",
+"s": 168,
+"u": "faily/64b15cf0981b/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/6/6.mcfunction": {
+"h": "98eec98f02edd5e20f3215590d1618cca06e96541318be672383d7be34ecff6b36cf94e8056ff9890fbc5f6fa03af4906390ceabdba72f16a3e9ddc5248fb547",
+"s": 2112,
+"u": "faily/98eec98f02ed/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/7/0.mcfunction": {
+"h": "5b130c275d649cf49c907f7da5bb9e8e69f3305bc7a187d0387f1ecd1e0b87a46a1b50ac75cfc3696ebf78024af284dbc45779452d0248113cc8b491ce7d8e23",
+"s": 74,
+"u": "faily/5b130c275d64/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/7/1.mcfunction": {
+"h": "c4c18b6c1ff172efe7a7da5e24f6fdd66564b8340e1bcf9582573ad332fd1059a072621c2f6b312fa174bb296954aa5ac8d297f513522382df3d988b3ba92f25",
+"s": 192,
+"u": "faily/c4c18b6c1ff1/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/7/2.mcfunction": {
+"h": "f05f5e4c85d3356953bb22e39fd89481aaf6f92101bdbe2a789e5dc3f3ce54bb2723b4fcd841fc8ae2d7feeecc3e80694f159b8f3c8d82ca432bba659d503cca",
+"s": 248,
+"u": "faily/f05f5e4c85d3/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/7/3.mcfunction": {
+"h": "0196fb9d5aec13a93e5debbbb2ff83bfa9422f558022667968adb50c4becaf20731d65192dc267514eb4f11dd5b54912fdb69b1971a84311e925ed6436d18260",
+"s": 292,
+"u": "faily/0196fb9d5aec/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/7/4.mcfunction": {
+"h": "02c545ddcc4bd0079a0a7cf5398a806c770e53f9e827099f2b2bce58f366f3d9ea88014b6de8dfbed1ffcf71b3912d4f416afb64c880a801702fb3111eabea9c",
+"s": 167,
+"u": "faily/02c545ddcc4b/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/7/5.mcfunction": {
+"h": "f5279a930de2a93232ef5f6682d7f7a13a8374f707c67db909b8251d4729e66d7d1614213eca150135914cbb91075979734ec942b2196a075b4c4a9d486c07e0",
+"s": 168,
+"u": "faily/f5279a930de2/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/7/6.mcfunction": {
+"h": "4c7c62f1c0f1e5af55a3c69c49377aba33db1421c7b5b31bc1402a45902b66878e899f015af83985806e354daa6563fa22831e696e6511ed3ab0a280646f3196",
+"s": 2108,
+"u": "faily/4c7c62f1c0f1/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/8/0.mcfunction": {
+"h": "d16361c54eca7f21f95b2e42d3d5d3df96860a9d838a6dfedd02db4712bb1fd23c71e5513be6081faf9bd0c5615f7d5e818aa4aa638384d03419499e6f9dad95",
+"s": 75,
+"u": "faily/d16361c54eca/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/8/1.mcfunction": {
+"h": "42bfd1ef76bf91b120032a73110c2e552aca67995976bb3b00f18eb12041d253e16ff09eaf1d3e2aac5de9bea8c8a4ab8b12e90604072d9dbeeccee3a0807819",
+"s": 195,
+"u": "faily/42bfd1ef76bf/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/8/2.mcfunction": {
+"h": "589a9c54e7af62030c514f016e536aeb5c08c19b6958fe9b1ea25ce83bbdb578e1d42be276316b0976b833c4e161dcb912c6e5bd208b39bcaef65f1abbbf7d6b",
+"s": 255,
+"u": "faily/589a9c54e7af/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/8/3.mcfunction": {
+"h": "15363185c04fa51d47b14798be224f48a15abccbafe274ba9bc408cc9a641b622a2cc8e63aecb04ea6b3ba2eca24b66b0b69b39839e02a5d1be5942070e39d35",
+"s": 297,
+"u": "faily/15363185c04f/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/8/4.mcfunction": {
+"h": "0251d5c85b50783b90b1c33fba1443eb36226314a152caa6c78bbdf0328257368d4c44a7c1a5965b31c805d8c2d8dca489750bb5191b633cab46df1f967371c8",
+"s": 170,
+"u": "faily/0251d5c85b50/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/8/5.mcfunction": {
+"h": "f37158042d59bfc4b313c9e6c2c69d10056b241f2de9e311b61d85c5a7ed4e81ab678bd6c43c707cad2c8f4ad895cb2a858b801c6dd9bf91b3d64f8fab1a3a5a",
+"s": 171,
+"u": "faily/f37158042d59/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/8/6.mcfunction": {
+"h": "a19fabba6080d645254e9de4ec1b79573815db856c13cb390ad5c06f47263b3724466fe6bd610fd2cf5aba4c129fe881b686f410b9ecb3540dab58bbbfdeea01",
+"s": 2177,
+"u": "faily/a19fabba6080/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/9/0.mcfunction": {
+"h": "b88647d1278357a40864d51a83fa76a6a5c2d0027f62ab9427a5a9587fa5787239ba507146147389e411a7f72e97a3e2043911ef73aa497eb715467c0a27e05f",
+"s": 76,
+"u": "faily/b88647d12783/0.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/9/1.mcfunction": {
+"h": "3a762061c6bfa2933aa4660f42b7bd290cec89db2a4217864adc13518c1d70d6129cfbacd33c37aa6f8a928bf0fa8cded019dc1430f5474a2e067aa4afb952cc",
+"s": 197,
+"u": "faily/3a762061c6bf/1.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/9/2.mcfunction": {
+"h": "10863637fdc4191c0abfde79fa431defaf367ba494ded72ddad1fd4fc35d9bb2a006cce22671048dc65c7fc8c18bbc448853841f56f2c296c73e028e09be8538",
+"s": 255,
+"u": "faily/10863637fdc4/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/9/3.mcfunction": {
+"h": "202e9191e6b6eb8ac25d0f7482b150dcabb1bc6172b865cfbbb2bb835351dddce906acd4e057051f3ece605931a4fe154ae9f41a0b0ee79f032475cd29717f71",
+"s": 298,
+"u": "faily/202e9191e6b6/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/9/4.mcfunction": {
+"h": "66b70ccf150ed1260ff960e03f2a151839c91ae967fbb60afd830a07a11ece4b73e81fec527836ab66fa52ef0f5b19ee43479eedcaea17cac606ec697c1bc466",
+"s": 170,
+"u": "faily/66b70ccf150e/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/9/5.mcfunction": {
+"h": "b91430603aa4aaed8c6f949affcfffb5668195a48b5760776a22017486a23ee452421886c1560ea31085338d27db37f22ac4d8ce803b8962f24345f402cfa749",
+"s": 171,
+"u": "faily/b91430603aa4/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/stroy/9/6.mcfunction": {
+"h": "9f5f2a810459c5af635221ba0d0f9621e2963aecda1ee31710ca24091b705d6596fbfb1127347bdd652d82fbdc9df3995dc5316dceb35b442f6dda6347a85c8a",
+"s": 2160,
+"u": "faily/9f5f2a810459/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/tik.mcfunction": {
+"h": "3f8d556889a9979c0b542d53dc134882ad3e2bbe5c7cf4fee7b059ac433aa875fbfc5054eaebfd875c73be71123a29efae601de03423c766915e8a2896b22522",
+"s": 454,
+"u": "faily/3f8d556889a9/tik.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg/10.mcfunction": {
+"h": "c6bad91d9774e95d3be416b0eabd5ce4f38fcb14f241ff71c7b321c735a33ca3df02284a08119003e6c08eb78b0bcd0160031ed0859ac92b4ffb3427ed90f0c8",
+"s": 31937,
+"u": "faily/c6bad91d9774/10.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg/2.mcfunction": {
+"h": "bc0fb406b54d47a0a7a8f4a68bdf07575e60dc2b6a7faa674ccbfe7874cd8332aee0bf0c39a06cddad1038dd433115677cdba259acc84f6353b8290f1fd84520",
+"s": 31921,
+"u": "faily/bc0fb406b54d/2.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg/3.mcfunction": {
+"h": "5a5cc3e71d5fc6d7fcf9aa78257eaf610e3923e191f882efdae8aaeb27582f1b0fbc75a245c277be0c168c113dbd5eaba99be83d402ed3a82396a54bbe07df89",
+"s": 31921,
+"u": "faily/5a5cc3e71d5f/3.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg/4.mcfunction": {
+"h": "c03e91a7be7c1c8a26265df0afbf45611499ce84260a46f147ac0a09c7db3c37408d542ac11af6ed95fd011d56cf2b29e0037e962eb662a37454a4f1d459502b",
+"s": 31921,
+"u": "faily/c03e91a7be7c/4.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg/5.mcfunction": {
+"h": "8ee390c21ecd0d1ca9d5d9a01086347c8bf5e08e43931c731590b73c6422f85b32665d9fe966752c53d0eb43ff3618da8c86ef5b51b5923e4e46fe1d67c8f45f",
+"s": 31921,
+"u": "faily/8ee390c21ecd/5.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg/6.mcfunction": {
+"h": "ba459ece4c33d8d8379786f3da1e54b9df18ecd3fc5d7d5ce86cbffc3517b8ccd5780a7852a4dcf2dad52616dde0fda4a1c3f0885959dab3fa48daabc0d02457",
+"s": 31921,
+"u": "faily/ba459ece4c33/6.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg/7.mcfunction": {
+"h": "aba7904df3ab71510e1b3f866ecf9c827fbd4ce267038aba4c9261608ef488ab7068b1159a56598cee1c311316c0cc5f9609f806d35f03762404d5fe08518e54",
+"s": 31921,
+"u": "faily/aba7904df3ab/7.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg/8.mcfunction": {
+"h": "206b08b110407064ea89386cf3380b8ae9d29288946d0141f776944f367e96fe82f0855dc1ebac8aaa3ea42beef4f3788a2aabfba93c373ac071dd02d69fa7c2",
+"s": 31929,
+"u": "faily/206b08b11040/8.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg/9.mcfunction": {
+"h": "7061fffa2a03db991e0f4ad00812e750465736fc171984aab03ecce7de53846b6709c80af9d57e57b007fdd57f461da5c25e645b0b502ca335b46e92dd9ab1b5",
+"s": 31937,
+"u": "faily/7061fffa2a03/9.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/torg_pozzhe.mcfunction": {
+"h": "fcee5c1b954a3c789cb2bcfab7cf153ff5e44895c6344556f41f0ca5b834dcbf247cfe0175b54e7c90db5fa5cbe4776e562e18b115ec2f65e4ba2a54bacebee9",
+"s": 3316,
+"u": "faily/fcee5c1b954a/torg_pozzhe.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/v_lobbi.mcfunction": {
+"h": "c3f6a8f90a540e3778da1794c19689b818374bdd3f99c56639fde5b529f3e57c0d5f27e6324c4006deeac83d0b30b305fa7941af0c4bd3e829cd3e518a281a6f",
+"s": 50,
+"u": "faily/c3f6a8f90a54/v_lobbi.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/vhod.mcfunction": {
+"h": "9734e11086064a089e8cc3d8bbe3918843052a8f78942f24efae2256bde16cc3a46609535bc63dca98526e044a1b6ee5c51efac0a2c0c43ebe9e38c2e51ed43b",
+"s": 1673,
+"u": "faily/9734e1108606/vhod.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/volna.mcfunction": {
+"h": "f87ab30ece39fd2415a4a3ec1a23465f5b19bbe8dc9555f579d6813ce7bb38be272035208791032bc77561ce0e3a9d27b8c5425c545fc7ef3be123334230edd1",
+"s": 1907,
+"u": "faily/f87ab30ece39/volna.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/vremya.mcfunction": {
+"h": "7a3e1a241b438c284a7ad0eebad232acf356abee2a214b18174744f5b067ef9f6ae0e53e9ffffd93f0d195f0ea53b7f353cf910bd524e0bb810280eb90d8a366",
+"s": 348,
+"u": "faily/7a3e1a241b43/vremya.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/vremya_vse.mcfunction": {
+"h": "fcc0afe8f5f747f6f6197df4e38d545fbd90b46b267fb124a621fba2c2609f7048b5743bb86e1f440d2eaff9c033e17436e9fc98aa91bf0d7c2ba623fb90c02e",
+"s": 91,
+"u": "faily/fcc0afe8f5f7/vremya_vse.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/zal.mcfunction": {
+"h": "de10fb16b80670da3c9a2072c0b894279c25da941b7fd99e0b4daf39e134d9ca52207c6a45b4d686757e073cec4274a6c6fe1779ffe26dbb3942237723ed08f8",
+"s": 2499,
+"u": "faily/de10fb16b806/zal.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/zanovo.mcfunction": {
+"h": "5b1c7ef922d2b4859b0cb1198b49d55d5d7a40e5bc791df0be0dda1c13e812a99247aa9c1d0965420186ed207c3ccea283bf317b81deeb690ecca8e45018dfbb",
+"s": 218,
+"u": "faily/5b1c7ef922d2/zanovo.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/function/zhdem.mcfunction": {
+"h": "3154644408d91de4f7dd6872f705bcc5d02aa6b87ea186f1fb8d9761f5c6c322cfcb5fb5c0684e69fa0e4e3b4ba824fe33522559b83d2f3ae770778fecb36dd1",
+"s": 104,
+"u": "faily/3154644408d9/zhdem.mcfunction",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/gromila.json": {
+"h": "b530beb1cc54e86313ed44c03748137a2c1d140097110aa1004da419252029e10e6e332e992843c7cf367fda8ccf35fbf8da2929b17186a52c1942f30ae51e39",
+"s": 357,
+"u": "faily/b530beb1cc54/gromila.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/1.json": {
+"h": "864d8cdeb4c2bf07f4e0711077a49fcd0d4c4f0f88ead775a9952132d625f1b4b618aef90cc2c3a354897e4693186f8c4510a81c664f09bfc6a8f7890e755027",
+"s": 509,
+"u": "faily/864d8cdeb4c2/1.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/10.json": {
+"h": "1a178cb2abd403dab9b47e39ff67b880240f3df4e7741a0b689a2b7bae538df607b96af279e3d130aad0c093ffc4b0e88195cf4851b86e486190763ee2f4cea6",
+"s": 509,
+"u": "faily/1a178cb2abd4/10.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/2.json": {
+"h": "0743d91519ca76c750fe4697c02329afc5c2811187ce566c6fabcc482a4e65c29098cce5b74ee0d026346ee6cce2d13a865f5f6780d6182c9e7495579acb55ce",
+"s": 508,
+"u": "faily/0743d91519ca/2.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/3.json": {
+"h": "bfb5d1a32ea87df210c79d673df9eb279810361a27a617095467262cdda608e2ee78afa30ebf8df62597275eb1d3113de8018e67aa0dec0e96f51a6bf780dbb6",
+"s": 509,
+"u": "faily/bfb5d1a32ea8/3.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/4.json": {
+"h": "8a4ffb068065896e2f1d64c1d1f5781df0d7947bf0176ccc7098b63197d5c63cac7613ff2b8517cc91ded82e4fcdd74be6a7ee9f382fb5ef00de8c4009d2ab41",
+"s": 509,
+"u": "faily/8a4ffb068065/4.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/5.json": {
+"h": "4ea2bea7d68ad8cb3857c5bbc69283a6040eb4e580c2b40d028ac0a49161a235b1496d2a66d31ecac6c89c2e494842e1f8fb0868b24e9457612debf4c4582dee",
+"s": 509,
+"u": "faily/4ea2bea7d68a/5.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/6.json": {
+"h": "a4f313e2cd563896165a340c9014d8ec8d8c3eb85d9a005e30dc769c5d6dcac3acab14c4f27dfad96d869050835a018613724d03055dae58162d981487021542",
+"s": 509,
+"u": "faily/a4f313e2cd56/6.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/7.json": {
+"h": "43b7cdb7715cac9cd6f2d2f7e9f6cd0ad2b90f465a81425c49249b3ca7a30b615b8c4bb74c29a8ae831f4c4324444ffea28123300c89772652d99cfeb5b3958c",
+"s": 509,
+"u": "faily/43b7cdb7715c/7.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/8.json": {
+"h": "857bad36ab4b1e1e225a47e4a51a57aff107d57b910f301be48093ba7369a32ae28405828159027b56e0c518e2094461e066688906302a517cfd81810c8c5836",
+"s": 509,
+"u": "faily/857bad36ab4b/8.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/nagrada/9.json": {
+"h": "3d57dee03743cede5166ccfb71514821d2554c6956c29b7199e328e13641dde1fc25430fd6ade00acde97a184a1b9ab4c779d783e2958d44319a319a68e56638",
+"s": 509,
+"u": "faily/3d57dee03743/9.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/story/nabor.json": {
+"h": "027b17dfc181bb66afb7bbb6932e7fe2a4fa9bc93e31efa604c29aa45d291faf420e76f277d882d63b6a107157c56e0663f158ab8fb181c20dda0a389053dcfd",
+"s": 1512,
+"u": "faily/027b17dfc181/nabor.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/loot_table/zombi.json": {
+"h": "485e0df0d198b58d7ec9634bd3cc6246e7c05429c9741b808a217168503f1e7b78ded5c58ff22c6068664da3986131bb9a93ffb8f7c44689c4b03ef80270d8f0",
+"s": 599,
+"u": "faily/485e0df0d198/zombi.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_10_0.nbt": {
+"h": "3169cf09d8776776b20a081ef6eb97d59aca9aa480b95110d475439df506fc6e76afc935177b2257aad35ac34384f01786599904262f88e4ca148f47c26a2bb3",
+"s": 26382,
+"u": "faily/3169cf09d877/arena_10_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_10_1.nbt": {
+"h": "9a38682d457544ebd79345638f0a5ae974ffd2fcd1dc18f593c12858228813e6641f71be47e17784bb7f4be0f38846bad5243faeca2633da5df032e2bf351839",
+"s": 23424,
+"u": "faily/9a38682d4575/arena_10_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_10_2.nbt": {
+"h": "ec8b7d61574ea1160f576ce44b7ae17d806ed58419efa59c795229353edc686eea0b6dad535d6ab3abc667a7cc2c6ea81661e2f933c47e7cb7af323213da5cd3",
+"s": 27338,
+"u": "faily/ec8b7d61574e/arena_10_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_10_3.nbt": {
+"h": "cc41275bb21040869795335676fccbd27c819bbb670a6d343712b251a656c436425ed95ba79f3e20a698d1970a1079fbba5f64d799a58c53d6db78c3f3cf061d",
+"s": 27211,
+"u": "faily/cc41275bb210/arena_10_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_10_4.nbt": {
+"h": "7be2dbf172d3fead9ac46a5c13140d65b176f1bef585455338d2ecfb8c39551d4ccad93d541eae912e26aa81073791df3094d979b1c94d08dad3bb904fd3cd9f",
+"s": 2131,
+"u": "faily/7be2dbf172d3/arena_10_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_10_5.nbt": {
+"h": "b2f5e55f93ad4c71da7bf469054b71fce4c9eb6911911a11c2814738f5bcbe0cf829046eb3e22e313e047bda75bbbcfe4f37a5c317e909032a9c72ae071abc25",
+"s": 2695,
+"u": "faily/b2f5e55f93ad/arena_10_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_1_0.nbt": {
+"h": "809a69d390a083f421c9720270349992d7ff3f059e12cdbd4071bad45d3e6420ec29d3db84675738aceff6e3576a520bb2afd4e4616ba3623c33ae923595fbb0",
+"s": 16603,
+"u": "faily/809a69d390a0/arena_1_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_1_1.nbt": {
+"h": "cecb1413d73422db534c50bf138b0b273488940378e65b41ca67b28ea2d607bdaffb156610fd2f261e79bf32977d03995cc2e79442426800dff34e6a2c8806cb",
+"s": 15356,
+"u": "faily/cecb1413d734/arena_1_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_1_2.nbt": {
+"h": "6e3f6a68de4362ba8930becabbbb1bfc6de9afd4c0e8ec85eaf7e625b3de1d98ecda4aa61e78c12b56754bb4387ec8210320cfe69f8f91d3c500c6b53611331b",
+"s": 13109,
+"u": "faily/6e3f6a68de43/arena_1_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_1_3.nbt": {
+"h": "c2ee6797fcdb6a78c4f2668ae73695066877cfd4b42331f62b9bc03b784465890096641159129fe9ac98471845cd3ec49ef6d9f9486fd1ac29f3e755bac743b8",
+"s": 16642,
+"u": "faily/c2ee6797fcdb/arena_1_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_1_4.nbt": {
+"h": "3b5e7c62c84897bad32f0867f2144a6c41bc55ba0288c5c1f70382a27398a5c7126112f4512b3d17b55e320f2bd554037a00dbf0664de92a753a2c3ca89e12c4",
+"s": 2910,
+"u": "faily/3b5e7c62c848/arena_1_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_1_5.nbt": {
+"h": "4317dbfebc59a0bfd5e47c550942e9e773d71c27eec8362e4c7f6bda50633e68b1cc88fb201f402eb7ea5a07f617b0eb6e669cc0bc834772571aa12349f5244b",
+"s": 2610,
+"u": "faily/4317dbfebc59/arena_1_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_2_0.nbt": {
+"h": "4dfbc20df46e832d6f6f6f86cceb947597c7545865af2bfaddb979d2f3e824d854064cc9c1c5b183f728740e20ad8f16f896f3285e38dcccfcd30e97c7db1453",
+"s": 10688,
+"u": "faily/4dfbc20df46e/arena_2_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_2_1.nbt": {
+"h": "063cc1853328a85b3ece2316cdefc8de0c31a076cf1ce9793a6277a388887d173c8247a9e0985d179b72e481b31587d0282336b326101f56fca41de654d0f237",
+"s": 13649,
+"u": "faily/063cc1853328/arena_2_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_2_2.nbt": {
+"h": "155840752f91d17c9cdbdd1bbcfdabfa8b57fdd355526db89171623d9026c2faa45c4964ed2cd7dcb588fb38d51845bf2670bfe11828e25e677672bd6a990a92",
+"s": 14777,
+"u": "faily/155840752f91/arena_2_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_2_3.nbt": {
+"h": "1bff5c464f89da88edb35ad8ae3d8fd79eb1d1957fa8aec4665cde3a854a8dfa83296a99b3870b63db033ebd1d9721b459aaf3083296c57de3a55142374f0c01",
+"s": 12892,
+"u": "faily/1bff5c464f89/arena_2_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_2_4.nbt": {
+"h": "9cc32fab82fbbed70afe57f697b40915f9928399f749a5e593377c1fb0f305b2175f0c9c2905df2926a57217ff127096bd6abd354cec10c376ad04bfc2562091",
+"s": 2596,
+"u": "faily/9cc32fab82fb/arena_2_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_2_5.nbt": {
+"h": "ab468ded78334dcfc7b3b387f071114e672a5c487436303167470e2c1282d80d9a87eb27a36d9c3ead8ecf78eb280475eaee89cdd974b307f91da2efe66cfcce",
+"s": 2451,
+"u": "faily/ab468ded7833/arena_2_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_3_0.nbt": {
+"h": "7fd7305fa7b6100b49e1306023c9d524070dd1f380249f1150158ffe0883de8643ac4f6a57bab3207fbdf2dbc7340bcb99ff6b464947b4e873527d5c1cb5b233",
+"s": 14520,
+"u": "faily/7fd7305fa7b6/arena_3_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_3_1.nbt": {
+"h": "a5f47b338948d9d114001b4e9f250c83dd10262bf3416fd6629248c4426105a50d9e85dc2cd33f1c79c338f3ff02982597809d105377df08adea2d9af11fbabc",
+"s": 13748,
+"u": "faily/a5f47b338948/arena_3_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_3_2.nbt": {
+"h": "965c5e4450795115cbf0f480139c5de67cee217bfbb46e7ab074ae899964afe55e88b0e0e48b8aa4219fb676b9239d253d8db2585dad0d128c7125f75f58c135",
+"s": 14743,
+"u": "faily/965c5e445079/arena_3_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_3_3.nbt": {
+"h": "45d3d33c8f1c7b811f9dc75ec802a8c9ac600639ca86b3a47f6a5d8245428cbef1963af46410aa0a07d59c20b1b538a88f6b7324c5b066928512c3f4381410b9",
+"s": 13812,
+"u": "faily/45d3d33c8f1c/arena_3_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_3_4.nbt": {
+"h": "0f49d353d6357b7a8e80598e329375f73277295d64db00a03e90c26a4d2c1ddb87fa3fb59d7b49a87d1353d7fc11ef44572b2682619b444c06265007e666ccb9",
+"s": 2623,
+"u": "faily/0f49d353d635/arena_3_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_3_5.nbt": {
+"h": "96c15f37672a4b8458fbd8e954748f4e11b5a0eef8d1180cf6c94fc1a79054869e48ea1744616a4c4bbf1b300c2ba95d8e479935ef06322d6afcf12d5aa2fc08",
+"s": 2077,
+"u": "faily/96c15f37672a/arena_3_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_4_0.nbt": {
+"h": "ef9b643c3fe51a669906b3967eeaafa48c458b1fa75fc3604a70dd4999ab473ddf2f7d16f045802a52b27c4d4b8e9eba2bbe0e4fa90d9ff7db116a2a5f32dc3f",
+"s": 30472,
+"u": "faily/ef9b643c3fe5/arena_4_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_4_1.nbt": {
+"h": "eadf852629f02997ea5f15ca9c3955d21b624cae5430fff7a4c859834f03476bf0a1b879fd1770519c20a4d99eea1699ec35ac85234d0ddcc4f2f8ddc3da4b63",
+"s": 15928,
+"u": "faily/eadf852629f0/arena_4_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_4_2.nbt": {
+"h": "9b58290307f8ccef15daefb67728691e4a3b1660e961eaf7b3dc264e3e58143ac98e8ddda56d0c3ef375d45d167439a7e2daf0c3397767a9b00e9efb661c5731",
+"s": 35679,
+"u": "faily/9b58290307f8/arena_4_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_4_3.nbt": {
+"h": "774f3cf5fe0e80b5a2ab4e93b58390236d815ce30368ed9108130733808af21862c3ae90e1ea797a1ba938cdbe4a166ccb0531e452e287ca7c06a08c66951cbc",
+"s": 15508,
+"u": "faily/774f3cf5fe0e/arena_4_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_4_4.nbt": {
+"h": "20025c27bbf819be14ea0e74a3aedae1bbddfbfc86538f6e62146c0e37339df75cbba6d990c430260478e19567f966e0d87442403217e7dfc8eb22701149dd28",
+"s": 2348,
+"u": "faily/20025c27bbf8/arena_4_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_4_5.nbt": {
+"h": "ad8c5b25d014d8ba4730e176f23b490dfb78a163dfd1d183288e416d402e6e3cf07903bc7b2a8b0810dd89ff3f0366fb0db2b5a5b9dffec0be65414dbff63a1d",
+"s": 2401,
+"u": "faily/ad8c5b25d014/arena_4_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_5_0.nbt": {
+"h": "b1e9b758738326b34a711ec6b689e199b3d8df7a942c775241a39be8470ee2691aee5b4869894a60714b069b20a53d572d5c6bfc01cb3a387e99ffb1b16ae94f",
+"s": 12194,
+"u": "faily/b1e9b7587383/arena_5_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_5_1.nbt": {
+"h": "a5af302f4a439b39e41ed487e81c70c0ee44b2f741f8d3392a2cf9cc08e4e34822dc9d63cde8c1b3fb72b667fb05af64ede74b91b9ef25855e2beaf77e2215a5",
+"s": 12649,
+"u": "faily/a5af302f4a43/arena_5_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_5_2.nbt": {
+"h": "3eeb5c2c8d94f4e8d9951529cfc1dde45f4c409b5e17f9956c851fc11256119f4b96333f2165c308b143b027f2be0fce0b716ee9355e80ad00ff2ea5bdeba913",
+"s": 13836,
+"u": "faily/3eeb5c2c8d94/arena_5_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_5_3.nbt": {
+"h": "f0d1a161c64ffc0c2e95ae89848d9d747b30813db91c841ce76ae5ec2b8a7ff4f35bfe7b4b92895d9c8a135d40d56ebd29d982e13f6fc4802b6617f07b12d95e",
+"s": 15214,
+"u": "faily/f0d1a161c64f/arena_5_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_5_4.nbt": {
+"h": "ab6706f1e19ee2af5fdea3094087c049d57d5f5b9e498fff733a41cc459f96a8051f0d09737b245edc312cf5c115a6f28e9656b2e51710762e4dd2d96b646dc6",
+"s": 1557,
+"u": "faily/ab6706f1e19e/arena_5_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_5_5.nbt": {
+"h": "06da0c58eb5fa29584bdc81832120731e7fb182494f1f2374c4a1a6c8a9bb74dfae5fd8974e671df812f360d8bfc7b2cba5ae446ffed2fd3d2996e34edce945b",
+"s": 1989,
+"u": "faily/06da0c58eb5f/arena_5_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_6_0.nbt": {
+"h": "6a61c6594a3772a05f947fc00b33ab2cd94f40568cb57887c6aed88b61ffd58dab458387a3a51cd54dd425cc9c7904a306b162a1c82fd97746e48da48cb75693",
+"s": 15031,
+"u": "faily/6a61c6594a37/arena_6_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_6_1.nbt": {
+"h": "56e9c8801837775dad502aa55010a69908b3936c7bcc4b4dba552e226e9c8e94721bd1b56f6e7a5c0b60d4f7b2217c76177e715d71e3080432c0e55615d09d67",
+"s": 15336,
+"u": "faily/56e9c8801837/arena_6_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_6_2.nbt": {
+"h": "b59468498f685393e9c0262f2d09f566517cd0e1a0a117d9de1c7a641313c3bc7cbdaa4d9a2167a55457407b2c008d29b470cdd3d8b638c57fff66fe2f30c952",
+"s": 16305,
+"u": "faily/b59468498f68/arena_6_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_6_3.nbt": {
+"h": "1da2869eeaadd067b7718551a73cc63f4b655ea3c79bf012d74c9268f53221ef13c7903ed67bf79ca419a6ad86892119ba8df16cbcd0937c5644b5da25ed620b",
+"s": 12523,
+"u": "faily/1da2869eeaad/arena_6_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_6_4.nbt": {
+"h": "975072721f36979f9602dd1edbb4a19da1151cb81c9e89b3326f680df93988a845392fa67ce70196c847d1d9222ea7fe41c01261c738f40f5001618336a2af99",
+"s": 1780,
+"u": "faily/975072721f36/arena_6_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_6_5.nbt": {
+"h": "a08881c2623a295a3cc7c59b25c1cdb792e3d49b2c1220754bfbc8ce210d0e2504cd4762361dfb03a3ff5abadaa3a753f2cbc46b8094fe989ea65944f343535c",
+"s": 2469,
+"u": "faily/a08881c2623a/arena_6_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_7_0.nbt": {
+"h": "246f0f322624d692e565c14db44c887ac0f8eaba66b401e747f9480af5d14e81c92832215c8cea08951b0373b88e0d1a068f563fae2f41f4599a49dfa89eed72",
+"s": 45250,
+"u": "faily/246f0f322624/arena_7_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_7_1.nbt": {
+"h": "3e412eecf7e2a6f78e178be8766fc48c9f984337625b44d5dd392e282acf90fb45b65a41f7423fb3ba03ae10402e6efdaa5d229aab4f10dc8c55a5abdcf2181b",
+"s": 14214,
+"u": "faily/3e412eecf7e2/arena_7_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_7_2.nbt": {
+"h": "5f3ac3b8f1c8c50ba63097f514982f74cf105987dc33cf533043d9d39a6fd5988a52d43738211e34e2ae322ad58ae5c922e77ae0eaf5922b478b8b942de4f7d6",
+"s": 55561,
+"u": "faily/5f3ac3b8f1c8/arena_7_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_7_3.nbt": {
+"h": "47c4fe7d82a1820746a3e9289a4d167145d7dc6f8d16cdb90524ee1c55d2f71c33b2617845c69dd1438b4e37cedea335a557651a34a4569b3dd07f76960651bb",
+"s": 12516,
+"u": "faily/47c4fe7d82a1/arena_7_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_7_4.nbt": {
+"h": "46bd6822d18ee125a7c87dfde3359a3c1d342feef1d41f3bb928838a1d0182b8ce4561bc4ab1d28b03cc0e9cc78de916ed5daf707285b1f310c96690839ddc85",
+"s": 1993,
+"u": "faily/46bd6822d18e/arena_7_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_7_5.nbt": {
+"h": "2b8d99048b0898d74ebfee8498be9e790b3268c8d1de2b972116532e85cda1198b5dbe1e8e0a35c400b4e29adbc2626313b0c51ad0cbb83bc58d69a79cd5da6f",
+"s": 1658,
+"u": "faily/2b8d99048b08/arena_7_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_8_0.nbt": {
+"h": "95f4e5c46056932c18b236f4aac272a2f363aded76ce5f881ee79daca5560533310ef93cc35e7f5a455a134d4c011289bb53f53cefce7afbc1857e4aee352f86",
+"s": 11334,
+"u": "faily/95f4e5c46056/arena_8_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_8_1.nbt": {
+"h": "885f10ab2671c977e5eb8d019c90215c96b4c9b001663e81ef8b7f5a19a60869f105b7715cc97450a6643e20cfa722fb8ddbdc9d08fa28820c7cb87a41e028f9",
+"s": 10441,
+"u": "faily/885f10ab2671/arena_8_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_8_2.nbt": {
+"h": "0c33ff648bcdce482125823ec31fa733959418a0b4906a0393503a14638c2a1a7d0170d98ef03f0b4ef23ede4803b2e7f74ea522f575d7910ceafc4fe9d2ed51",
+"s": 10806,
+"u": "faily/0c33ff648bcd/arena_8_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_8_3.nbt": {
+"h": "08d02cb6df9af8548b3c9a2a403c19a1fe70ec55839b2061d0257b1b33458517a5dc0f6d12d7eeabf8da4f885626c61de9659aa430046461104d4bc7bd5d8b7d",
+"s": 14824,
+"u": "faily/08d02cb6df9a/arena_8_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_8_4.nbt": {
+"h": "3867436ba396b7eaa84f91278d0464d5247f67e89d37eca94ebf856a9b910e6a2cf255b0df7b238ba860c0fcafaf5c431f4805f99e681d683071403dd57bba83",
+"s": 1563,
+"u": "faily/3867436ba396/arena_8_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_8_5.nbt": {
+"h": "362d889a1d81b48aea7bfdbcbc513d1830785d1efff0c4129dd3d2db00242ec020527876800715cc5ebc9dd99199cc1431cc158cb3dc929f481f14bfdccce627",
+"s": 2501,
+"u": "faily/362d889a1d81/arena_8_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_9_0.nbt": {
+"h": "bc9c9b7f4df8e326ddbe8bfce9a638935f9b3dd7cb0d44979a1bd76d6167c628dcb39892732bdd181bd767736961e66e3db90771bbac87442931e0c4cab9bc91",
+"s": 58384,
+"u": "faily/bc9c9b7f4df8/arena_9_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_9_1.nbt": {
+"h": "3791b652f8f867b5944ba236f2e90e2688138093ee82ea9bc173fa266877d08fe3af90fa3f525dc656c2af8b069788799ac62504a0c25a9ac23a5e5bacafd7d1",
+"s": 23794,
+"u": "faily/3791b652f8f8/arena_9_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_9_2.nbt": {
+"h": "2a975eee3de2a169fd697279a7c8cc8c9043f0ed36bcb3ec222b5890330bb7039877651b0aee17cc336f13533339df95284fab729034ecf0b335a45b8c16a6cd",
+"s": 56768,
+"u": "faily/2a975eee3de2/arena_9_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_9_3.nbt": {
+"h": "f330cbf3421b6c4d8911eaf24193534adf7df233134f2545b41ed032c7711f4a8d75da9ea185ef7a6eeeba6164f63a4d01ea578c19b2fd8a0bfad1bdeaa68d41",
+"s": 25510,
+"u": "faily/f330cbf3421b/arena_9_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_9_4.nbt": {
+"h": "1f3b3e55320e8ba742276adf3af1d9b6661de449ca8d22075c2e17087ee01cbc5ad8669a87b58f805bddaf3572c0472619d77e36811c3c6039b490390fa5f846",
+"s": 8345,
+"u": "faily/1f3b3e55320e/arena_9_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/arena_9_5.nbt": {
+"h": "1026ba0fc2df7abe89fd52d2c426c0c17abc094656c4e0c7f543ab9aaa71a4eaa0d835db1a34906662cefe5fcb2d4999c2cab6b85c61eb1c03eb8990cbd2580f",
+"s": 4353,
+"u": "faily/1026ba0fc2df/arena_9_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/koridor_0.nbt": {
+"h": "0bba56d527b6b6477235f3fd993bf08e9a311119051b28ebcb1a269e57582d2e1e2c6e77778d17818701098979f3a967dc36db009cbff15ec56b243b65a712ca",
+"s": 12927,
+"u": "faily/0bba56d527b6/koridor_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/lobbi_0.nbt": {
+"h": "ea6e673775be9d5152c9746658b9b995ec7f1b753fb8b8ff53b8a0d325b464e8344e15ab13edc4869b6a4f17cd5c220d5b637b34e32018415f82a9d412f6a629",
+"s": 13548,
+"u": "faily/ea6e673775be/lobbi_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_10_0.nbt": {
+"h": "187bc2eca18a2219cfb1a4e0bd67d3751c2374d59e4db2137381df7a962404c688cd9fe32ef41e5084d2c2ff1ed4d071eacfea320bd6b1b970c3ea823a712779",
+"s": 14251,
+"u": "faily/187bc2eca18a/stena_10_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_10_1.nbt": {
+"h": "afc7148fccdd7d1216b47bf6649b439c8fc143c314efac0de1ea7392ad8c63f497f23f0e20be68a8a2c07ae7c0fb35a16dd5d930996c359e6758e87697a1e530",
+"s": 8070,
+"u": "faily/afc7148fccdd/stena_10_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_10_2.nbt": {
+"h": "4a01c4e9fcda3e29d799455423d325c0f8f655140388cdf6958bad9ccc35e34a05ca7eed96c168efcdfcf029277c1e4ef7599741185cfac0b815d44ef6a8ce6e",
+"s": 6649,
+"u": "faily/4a01c4e9fcda/stena_10_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_10_3.nbt": {
+"h": "9a35e0756d240f032b87390b03e45f289ccebbd99e225e8d681fa71a370faf3ae5de81adbf3660bbd463e0e3ad84fbf7faacd9b5819f12d9c07781fccfe6d450",
+"s": 5908,
+"u": "faily/9a35e0756d24/stena_10_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_10_4.nbt": {
+"h": "05df99e461dc2da04b9bbe4b76ca8106af14174ff68f32d08d6dc7f69cdd3c490816f678f09aaf563b41539d5d5f9be59186717e0dde62f261f655be82c3faed",
+"s": 5840,
+"u": "faily/05df99e461dc/stena_10_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_10_5.nbt": {
+"h": "f060f282053cb4d46abda4d2a59c704051f78e24a61d4d91c813a2630c3b4f78c90c726a581c314ac49b2eeae1d7b20f274c75a80dbb85b307cbc258878b1bf1",
+"s": 9857,
+"u": "faily/f060f282053c/stena_10_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_10_6.nbt": {
+"h": "2341ee7ff410dd6e23e7ca723aa14c30faf2159cbe42de386edca590b6e685d9a3a01c9a598aeaf5838e97973d3f24bb6b3d6df575edc827e7675f35ded9f3a2",
+"s": 8233,
+"u": "faily/2341ee7ff410/stena_10_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_10_7.nbt": {
+"h": "2120982ad0012db60769922103d6564cb7d0ec5defbcbe552a00207b996c7f56d3a5d53ea7b8066c2da3ca91a4cc00ff8dadba1c054f0cb54eec5b8ac1779080",
+"s": 2660,
+"u": "faily/2120982ad001/stena_10_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_1_0.nbt": {
+"h": "0424827b1cbd53fbf1b7ae19b0cf6c8f2ebdeef3785e8fef97adee4c2d495779f1b7be4a41be5f401922a9a9335329c71b3f336c985d5fa9a59956e62f746141",
+"s": 14226,
+"u": "faily/0424827b1cbd/stena_1_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_1_1.nbt": {
+"h": "33380519d8c1e546b4cb2028cf4a07a0c040439a3003c14d26a415794a8f9d089f92ffd856f876658de5a8736a3ddfe89cef0de372b47012f40d580e48236b76",
+"s": 8009,
+"u": "faily/33380519d8c1/stena_1_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_1_2.nbt": {
+"h": "1fb61f73cb03ac6f59a451f430d1966df43a4338a1c4ef3029bf66db66d128de56b3b5b29404fdfa391083a6c6b9d352277d993b4267a4bc5364d8d717209c0f",
+"s": 6619,
+"u": "faily/1fb61f73cb03/stena_1_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_1_3.nbt": {
+"h": "a5b9a97bb94dd2995e871a463380750871b1576e7a6a4559b3d1d16bcae979dec94516d86f7554eefca2799769ad998bb0378845ff9e8b48d7509a8c72bbb982",
+"s": 5894,
+"u": "faily/a5b9a97bb94d/stena_1_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_1_4.nbt": {
+"h": "2e09d7043afc83aafccbda66219f6cfbf7bc66adf4cc32905989bf6f905745857a7798d65dad2d9b4d0680565260573b822c29aa0d63c2118faecbfc7f55162b",
+"s": 5798,
+"u": "faily/2e09d7043afc/stena_1_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_1_5.nbt": {
+"h": "8febc3573aae40aace95a58886a154b00200ed03fddca51c25eddcb2466f7b8a11d0aa185f4418be337b4ce4a923367dbbbc8d281ee01dcf701f886cf3162567",
+"s": 9762,
+"u": "faily/8febc3573aae/stena_1_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_1_6.nbt": {
+"h": "e82adf8a94805041c9249469bb936b92935efe6ea155bfa35f198cdbf26c99a05f9addf03bd6b59ce5671fb8565e0a1d58378af5a305f782cb3354525ac97a49",
+"s": 8151,
+"u": "faily/e82adf8a9480/stena_1_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_1_7.nbt": {
+"h": "c30d2a7158419ab1fcf0eecc3c1813f0fc9aafc4ae9f9c2d8fc5c31b0d8bfd3f0c90d2816d17ce62d9a1fe19efde89a8e0a8f3db42412bd899909a14b97854ed",
+"s": 2617,
+"u": "faily/c30d2a715841/stena_1_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_2_0.nbt": {
+"h": "3505c95c46ec93d6e3481098de0e22640dc64394031dc51d3ed57b858263a008101bacbb7baa700bfd4beae0f994b279695927a3a916a1de40e1137c8700e8aa",
+"s": 14207,
+"u": "faily/3505c95c46ec/stena_2_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_2_1.nbt": {
+"h": "57c86b50545402e76085e111406072ed6d98ce23bd3faebb4fa7eb364116efb30d574c90080943b2a1cf26f7e5cafe1c91f6ccaedae6cd673ef43f7da645c7d7",
+"s": 7997,
+"u": "faily/57c86b505454/stena_2_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_2_2.nbt": {
+"h": "e8f18d0b08f09f52c54f87d4947cba80484a54e18f5b0e646b555b344220c6f916cbf053517c1936d3e788e68501125c829edc77e73cb16f2be7e8505d5e96a8",
+"s": 6596,
+"u": "faily/e8f18d0b08f0/stena_2_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_2_3.nbt": {
+"h": "f99c8fe1bc6cb511033f7578fcbad2e1b3b4f04b477db56680c0686734e28dbc3a9fc9a66722a8db4e2ebb378d65414e7696f99b2abb78c8e37e815a25f23ea6",
+"s": 5870,
+"u": "faily/f99c8fe1bc6c/stena_2_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_2_4.nbt": {
+"h": "f4175a7592870d4327cb280744b6d30158e0de10c5829a3680826679ce4df6f9959a9fbc7f0cc9ede7e8f761e63599411ff0f019ff66bcc08fc4fada13b2cb19",
+"s": 5777,
+"u": "faily/f4175a759287/stena_2_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_2_5.nbt": {
+"h": "4db3fad616b9ef552b9e707914979c88fe0a17e645e668841d173f24bc8fe2447b439c13cb6f2ad45b1bb837886aad0954cc3024618905b2d1d2d3d839b1ced1",
+"s": 9770,
+"u": "faily/4db3fad616b9/stena_2_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_2_6.nbt": {
+"h": "1a80f9319813dce0f225708088751adb5edbd83ca6e954fc40f9ac575b6f5e2155f6bddb66985b9f12b26ddfd676ffc2d29f3f8ec7b95ca9cada13d10bbf489d",
+"s": 8161,
+"u": "faily/1a80f9319813/stena_2_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_2_7.nbt": {
+"h": "eab62acf076b27230709d91b8509be7913550abac78fce4d6136ddfd551d1b4fc86bb8be2f3b7752c8005aec8ec4842c3a33ee8f9a1d83a88a06802bb7a3cfb3",
+"s": 2599,
+"u": "faily/eab62acf076b/stena_2_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_3_0.nbt": {
+"h": "f37493ea5b77f6a4c141493c3016f7785c5042d7d9c05675e9e58d99b8fce28d1b4af72c35a0030dcdc057cdee7c29851d63878a3e506ed94a2e52c4376a5858",
+"s": 14223,
+"u": "faily/f37493ea5b77/stena_3_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_3_1.nbt": {
+"h": "5d53f7b01b12ac5c45796a69bd54935328d8604f95ffbaea4dd99155f390ed7ea7fb6f97d4d714c9750ef4d3e5f98000d704be40e87f732e03068a21b31b8cfc",
+"s": 8001,
+"u": "faily/5d53f7b01b12/stena_3_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_3_2.nbt": {
+"h": "1aa7226d5b7030f0b54018e6473131905da32fcec1589c83873e0bceb9001c2b96fb2262021c2c8400343454ef7f80cfa7c97ba0fd528389cccb43881496bfd2",
+"s": 6610,
+"u": "faily/1aa7226d5b70/stena_3_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_3_3.nbt": {
+"h": "e09ea65c91a7271441a741ed274cea12d0357e2a84bc2755e124998cfd646a6eaa427b33883ce63e55896357c8b7b1e37548765a66ab4b0c840fb94a12a27a1c",
+"s": 5879,
+"u": "faily/e09ea65c91a7/stena_3_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_3_4.nbt": {
+"h": "874c9e56c667c12abc3380b7980387b283fb2b0e2a6b5317cb966c3a868a4a28668e0dfb3c93bacab7d6b92550796484f955363501d567add9c1d1fa08624e4e",
+"s": 5800,
+"u": "faily/874c9e56c667/stena_3_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_3_5.nbt": {
+"h": "bd1c100d1286b3bd1ffd179ce3a8dc713505642297455c321843cf704c006d832107ccd0346747cdbff1891eacb831b3587c228e93f818c9dde55d55777fea3f",
+"s": 9795,
+"u": "faily/bd1c100d1286/stena_3_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_3_6.nbt": {
+"h": "126d22c0a3d4fdede8a8263f3d42abdc346cf9ab0b462765b1a65445ef774ca8dac45cee2c284e0b8bad48e258ba069dadcd8e101f5d3841e9303ce4822b64ce",
+"s": 8165,
+"u": "faily/126d22c0a3d4/stena_3_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_3_7.nbt": {
+"h": "7f69f052069fef51fa1cf4dddaea7f998c58330f8dcebbafec615f34deda2a331cd6dbecda58485a58bc0897ba9b78543eeb4fec403a545862619303dae184b7",
+"s": 2619,
+"u": "faily/7f69f052069f/stena_3_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_4_0.nbt": {
+"h": "1ef14e15a5027397fb43d9b3a8680c3ad7f1e271e66c6feafad27e7807cc4e4dbfe139f13f18d44bd25674fedc3f52b2565525d6f41dcf62de0534ff3cbdae89",
+"s": 14197,
+"u": "faily/1ef14e15a502/stena_4_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_4_1.nbt": {
+"h": "e7763a302612f0540957f52215e2992cd8eb75d5b6e3915133740885f6a1571b63423ee0d7a638f9b686c24c9dcb17eda5fc0b4bad28e4e30a97eec6e7f31954",
+"s": 7992,
+"u": "faily/e7763a302612/stena_4_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_4_2.nbt": {
+"h": "0c7bbcda08923cebd4e9fd18302c350936db78e4b9371ac9664d58fb5b764331b1fdbc3479c083bafba116ca7f3db0b885a786f2a0e4f09cf1e882efef070f89",
+"s": 6595,
+"u": "faily/0c7bbcda0892/stena_4_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_4_3.nbt": {
+"h": "a84b42937cfc2ac5ae4e1baafa19f9397312a595a80c9b31f7693208d2697fe53dab159d2aa2f36b939e2ab22eb7243f751ba11675048bebe50a933082821997",
+"s": 5869,
+"u": "faily/a84b42937cfc/stena_4_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_4_4.nbt": {
+"h": "fdda2894c49c57affad82ae2cb8de0bab1824e0dd5e1778ed256289fe3fe6092c71a05a9a608a17f103f7f8319d712f300ea100b64f0cc095d9d032a132d238a",
+"s": 5776,
+"u": "faily/fdda2894c49c/stena_4_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_4_5.nbt": {
+"h": "33f8a9577a7d067be00606e14c1fd96ac01790b752c6ce0059a141379249ad42a8d07eb5e68ff91761e94c4ac43d808754d29c968b8fd39ce60e7d4ed92bf8a2",
+"s": 9759,
+"u": "faily/33f8a9577a7d/stena_4_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_4_6.nbt": {
+"h": "f7c4925793076e7f7e4d4b4eb9fcc23707bec3fe841b913823df3862b940d618dc7650bcb6e2cb5640169add11523586f4aaf59bc70815fb994b27d4d0116092",
+"s": 8126,
+"u": "faily/f7c492579307/stena_4_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_4_7.nbt": {
+"h": "99cbfb0499613c76d20233bc62ff14a62ca9930fbf87991370721f99d63ebff6a0041858f2107fcfc4960e2230b4c28f8088fbc5b6948edc3895846d299d04a1",
+"s": 2599,
+"u": "faily/99cbfb049961/stena_4_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_5_0.nbt": {
+"h": "49b910cd1a7715032a17b5ce5a0071a3e6ddf2a7c31afa6ce99bf5cc7f177a3bb1f7f590a1651d9f3c2ce17e7c56f4803a2c0342516938fe50890d2f2e0feacf",
+"s": 14235,
+"u": "faily/49b910cd1a77/stena_5_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_5_1.nbt": {
+"h": "b6cd33c7f19283e6a53951265a50c605388726514b961c517e14cae3ec2cb406424076779fc781af4cdeb968c733e17eeca1fd0352801944813876f3d9e382df",
+"s": 8088,
+"u": "faily/b6cd33c7f192/stena_5_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_5_2.nbt": {
+"h": "48f8de645d6d88ce86abb55febe67ef33ac45640d40ad2004a783e1fdd2ddc47d7c1bb8f129161379b0f6977d5e9dae8205eeaab98d8e55495e727ad97f7e03f",
+"s": 6640,
+"u": "faily/48f8de645d6d/stena_5_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_5_3.nbt": {
+"h": "844946728be7392f6f5008fd92de0cdf660cbaffb1126243c99d8e17b5e77274658b400743214fc906c22cccc6e5cd6fd654e643829860bfe09f0b8fc9086a1f",
+"s": 5913,
+"u": "faily/844946728be7/stena_5_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_5_4.nbt": {
+"h": "2f1e714a9764342854ea69d5e4cf6b0cd57773cf951552a6f1c20676c95b0e3eb26f1af5119aca2d21e9d51c367ae20ae8a6b70df7a224fe652f98d379a090a1",
+"s": 5836,
+"u": "faily/2f1e714a9764/stena_5_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_5_5.nbt": {
+"h": "d46ad8a9acfa1a2be3736e67aa1ad6ed1415595d07019dedd97a6d605edb1e477dff3f69c21f09bece77f2586577b9aa9b0b5692cedab2f2535b24f901eb30b6",
+"s": 9851,
+"u": "faily/d46ad8a9acfa/stena_5_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_5_6.nbt": {
+"h": "a83175f42dcf6b790349d1364d761b63660ff0923712ea4ae874133bc5923ec8ee32f29cb59863c3c381807e8e433cca88fa52530ab2e287321ef57bf3ee1f82",
+"s": 8225,
+"u": "faily/a83175f42dcf/stena_5_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_5_7.nbt": {
+"h": "3859cf8770c1a11124d4512457f5020795c29bfeab4977f85f210d916213faa4e753133086d6b8a7c791d98a692d51a5087a29d5b79071130077f6c46054037d",
+"s": 2652,
+"u": "faily/3859cf8770c1/stena_5_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_6_0.nbt": {
+"h": "829a44574598d79adb1aea86f7eb889e121a09f54d97f43bc1b15bf9d285caee035df2219c4347f9cb847cd4275c0efb003921ce32358f376c21b4d3b7543fc3",
+"s": 14240,
+"u": "faily/829a44574598/stena_6_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_6_1.nbt": {
+"h": "2614d0c6fdf669f0494d4b1d887da81fd2d6fe5c041badd58e1cb679e75df040b612019a816b8347c9a883fda56fa0135b10103b58be2b622abbef34986ba1b9",
+"s": 8081,
+"u": "faily/2614d0c6fdf6/stena_6_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_6_2.nbt": {
+"h": "0ee499ca7f4dd030bbd0c73782ff843ee0e71d6d1fc528b7ef94d977be168b172cf7ef404ed8b6b8d10a7c61defe481e60e08fa77c5d620d3d96b27330275f7b",
+"s": 6634,
+"u": "faily/0ee499ca7f4d/stena_6_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_6_3.nbt": {
+"h": "9322fa8ba07adf70733d90105cbaa24c87eb3dbba0c4a690f68490f94b874546eff6b7d3de4f1645ba4447f66b7b1b1d26e6972d1ab60b7603c905f7b0722d40",
+"s": 5903,
+"u": "faily/9322fa8ba07a/stena_6_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_6_4.nbt": {
+"h": "a7244134afc5a65d5b042fe778c5ef7f25d0a2ca8e77b8c7efcdfc360d8e2b93936a59c86761d36f7e7a3c07fa3c22e827ec3b69be4a44d199323b212727818e",
+"s": 5832,
+"u": "faily/a7244134afc5/stena_6_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_6_5.nbt": {
+"h": "e298ae59e374a2516feb0eba14437d0f01ebb4ba5b5f5a7e85eedfe32da458bb00c310455f873feac630295b3cf8f39a963038e44ee60e12b8d4e515e8a0f17c",
+"s": 9822,
+"u": "faily/e298ae59e374/stena_6_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_6_6.nbt": {
+"h": "de67801149091bc5ccfb6e20c11911a1e7a900c60bdc1b53b0d813fc9d6fe668393997371d24750a2f41a5eb928ff609b4ed8e7a96217bcdf3bec2d56dd2db54",
+"s": 8216,
+"u": "faily/de6780114909/stena_6_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_6_7.nbt": {
+"h": "dcd38e8b5381b2e2903c16afbe6488f20191bc64735a5ff7fe84aa204daa55e4a420da1810156a2b697854a01e66ad9b14515702438484ee0a4b68f47837421b",
+"s": 2650,
+"u": "faily/dcd38e8b5381/stena_6_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_7_0.nbt": {
+"h": "d5a392ca7879f185f8912e1e5f3aefab84906a3402d16c1785d2f8b92b24b653a30d0fba49ebf9facf147d3b57204b61074339960e39b81314ab8d77e0401f32",
+"s": 14243,
+"u": "faily/d5a392ca7879/stena_7_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_7_1.nbt": {
+"h": "a919d92c098a00d5c8cdb33cebfb6aa422b2162fb33f8bcaf5896aa366d7cd220aad4a8418420671d734a5bdc68da259aade303288691660fe9b18137b476f7e",
+"s": 8067,
+"u": "faily/a919d92c098a/stena_7_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_7_2.nbt": {
+"h": "9cd6c6b5e91d1dc1a1b68c249de655766113de7c6068e29399b727d9bce1fa49a8d5bab26fae1b983e75d49c5ee79a710bd4cf1856491f510f0bfaf18f999d41",
+"s": 6654,
+"u": "faily/9cd6c6b5e91d/stena_7_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_7_3.nbt": {
+"h": "446d40a077125b08a87890517b3a32564031813050fd1870b0f2eeb3aa1713c762a666f5a43200ba29193af3ea0a74d0c919ecb207780774cbc9d88de8255c5d",
+"s": 5919,
+"u": "faily/446d40a07712/stena_7_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_7_4.nbt": {
+"h": "d59603146db7bde50cc81079ad86f43f80a848caecc132fe02ed7b4fd488b2664ed12216b05bc8f85f3d0e9f43ea5f3be6d62177386381714356528a0bc93359",
+"s": 5836,
+"u": "faily/d59603146db7/stena_7_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_7_5.nbt": {
+"h": "ba57ad7f6bd0f76be87edae96da45be78d9a6853cbbec28713e94f3f193262897c2824eee73c276742e8f593de24f730bed1f02f99fedb326107bc03742fee67",
+"s": 9851,
+"u": "faily/ba57ad7f6bd0/stena_7_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_7_6.nbt": {
+"h": "dce9bb384136881cce8edb9423e8ffb2e2746f93c3dc1c47b0e46ee4d61b650293bdcfd8db1137fdd6bf16957269e7119028eb44024f7cca4a864ed0552f3caa",
+"s": 8237,
+"u": "faily/dce9bb384136/stena_7_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_7_7.nbt": {
+"h": "76d5dc49e02ce18e0c825a89631ab770ab9adca006dc1fa5b3434effedee217823892df31bba89cf13dae21bbbd792e74c1926005418b84b0a16297b58aff3b9",
+"s": 2647,
+"u": "faily/76d5dc49e02c/stena_7_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_8_0.nbt": {
+"h": "293f663520f347790c7978b9056c7ee15a364711289f31570bf801c5e7b1f12da1fa3e78954ec7ac910037fae20809ad148de2f68b661ab2c8c1114e24cf3f59",
+"s": 14250,
+"u": "faily/293f663520f3/stena_8_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_8_1.nbt": {
+"h": "37f299b66434aed20e8de7669096c56fcd88b9d2c597e5a88f783c699ca69e2a428fb788b1c660559435b71cd235250ae67c1ce0a0d5969c8e61721d4c565ee7",
+"s": 8070,
+"u": "faily/37f299b66434/stena_8_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_8_2.nbt": {
+"h": "bd255ce5894a16a9038313d4a1844248b7e2028e833b9fc141d354d8a3683ecdd9ba1ed6edf69357a0768825515e3aebdfbcff45768fe982d5945cc011554499",
+"s": 6640,
+"u": "faily/bd255ce5894a/stena_8_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_8_3.nbt": {
+"h": "4f628245b67e384b42fd4713ef11b290a6b14baddbf2649e111cc82355254e1afec9d5bcb1d711e2ca9a69eb8426eb6667f91fefb8784d0cd9724d77855a1264",
+"s": 5918,
+"u": "faily/4f628245b67e/stena_8_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_8_4.nbt": {
+"h": "4feab128e7246f0a729c60e1470a2eb5d80a9fdcea1c83b20d63cc500d0d8b60261fc0eada7cdb25b8587e956acc79bbc5aea1261688b1567fe1c5bce31af942",
+"s": 5831,
+"u": "faily/4feab128e724/stena_8_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_8_5.nbt": {
+"h": "a0bf60463a06c8efe15487d8b97f10ea5f1ca55f254f7cbd0bd9a701098c4cffa46e3232a2324c6534716aa2798be4aae3cdec73b7d12d13d1b282bc01a4ab67",
+"s": 9851,
+"u": "faily/a0bf60463a06/stena_8_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_8_6.nbt": {
+"h": "795a46aedb18d74092f85b7e372d8585c99f4d3e9b580448438a8dcf5036bf73aba17e8cbe18e806e05b87fd6b7bc350f3d8ec641369ac93d33ee5e6cde122ab",
+"s": 8230,
+"u": "faily/795a46aedb18/stena_8_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_8_7.nbt": {
+"h": "7cfc2553964b6264ea18b5d293325710050f362cb88a10258beaa9283d9fe1bf6d85dd6948a08c532b7166ca229bb062181e4c332303beae429bfd05d1407026",
+"s": 2655,
+"u": "faily/7cfc2553964b/stena_8_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_9_0.nbt": {
+"h": "d3f909b156257de8b1d8a74e0c4b49be62f892999ddb55af1a4fc5cc00e4ec401d4eabb84c3ef2324b9f17a1600de7d4c115acbd6175576c2691b3d2c3613279",
+"s": 14245,
+"u": "faily/d3f909b15625/stena_9_0.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_9_1.nbt": {
+"h": "d546e8e6f69e51ee0356bd0b47d2175760baa1b168fc1784db4b4199e8f792fa30dc20c0af4fd35fc7664d270c744d0004466ac839b0f2d5d53a92f41b2d6773",
+"s": 8074,
+"u": "faily/d546e8e6f69e/stena_9_1.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_9_2.nbt": {
+"h": "e88926d500baa3c2f160c92e29b248c73012c1d30e418f51c14931596d2c0adfef54419324a0c41fba63600ec2908ae290a59ab85c9d593822ae5a3f5d78aa5d",
+"s": 6638,
+"u": "faily/e88926d500ba/stena_9_2.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_9_3.nbt": {
+"h": "3d154bba36d8864bd8b4c817f3f6f7881f250aa4d397d811ac45e95dcec30d5b7d5db111647fb3b344188745ef5985245a37c86d4472a4c08a85ddee029f9ad3",
+"s": 5921,
+"u": "faily/3d154bba36d8/stena_9_3.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_9_4.nbt": {
+"h": "c5295f7a2137e527eb159c85503225175ce2cab9dca8806ba3cb4a3ac7383a6557f97820a939e78c6b01eecf37900e6ab4c83fb31f9abf6b462f806b9ce8c3ee",
+"s": 5828,
+"u": "faily/c5295f7a2137/stena_9_4.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_9_5.nbt": {
+"h": "fe6e8eab31afb946bdc1838f707db2c4b860dee70eaa517bdfada1ee15fc72c596de21d7736b6ea85e012a6c2c2392ebeebb29adc9e5650a28663a892dd10508",
+"s": 9857,
+"u": "faily/fe6e8eab31af/stena_9_5.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_9_6.nbt": {
+"h": "4b4802b6510b80167b1afa7d54f73ca63c191db1c604376d656c335303449a1a71dd333f046aba4aceffc42ad1817a4295b53a5ae3344af002741bd6d196d8bc",
+"s": 8218,
+"u": "faily/4b4802b6510b/stena_9_6.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/structure/stena_9_7.nbt": {
+"h": "80574452b3df6c6d5a593f6bf4ea6fa72fd2b466690dd95e91f17584b756a68962405af2da13c8d11a0747cf811064ed03b7a529ee459f6a1138908dceb9963c",
+"s": 2626,
+"u": "faily/80574452b3df/stena_9_7.nbt",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/areny/tags/item/nagrada.json": {
+"h": "d7696b254c7a0f9bd4ab71c9bb71125326ab636c1a0ba586409e578aff2412aef10bc13d365bfcf955cb62251fb79d80614f6d278af1de246eb75850c5982e51",
+"s": 90,
+"u": "faily/d7696b254c7a/nagrada.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/data/minecraft/tags/function/load.json": {
+"h": "20e2a91d27255082c14cc4d65e3eb28c16e53630b5aa29a2c7140ed474a55106ff523f766388131ceb8a553a12617a0c6180c353601bc55ebcb23293efd4d306",
+"s": 34,
+"u": "faily/20e2a91d2725/load.json",
+"p": "5.29"
+},
+"karty/areny/datapacks/areny/pack.mcmeta": {
+"h": "4c86322ea3602e3cc7bfaa519795cd68f9fecb2185bcba556ecd3c9f93e642080c2c366fa403012e5801f5f7c7126bd7e9e7ff4bce2bfc11408b9729074280f2",
+"s": 68,
+"u": "faily/4c86322ea360/pack.mcmeta",
+"p": "5.29"
+},
+"karty/areny/dimensions/zgl2/zona/data/neoforge_data_attachments.dat": {
+"h": "bae7fe65ba09f77bb912380471ba30bae8962b70031cf389ef1e17d268e51af00b0130f6c6427f7db3ab86d367a0daba1870e347494b9c530d86121aea98b968",
+"s": 48,
+"u": "faily/bae7fe65ba09/neoforge_data_attachments.dat",
+"p": "5.29"
+},
+"karty/areny/dimensions/zgl2/zona/data/raids.dat": {
+"h": "a95d1f405536bc3dd1b8d57f1df1ad8f39005654424d18428dbc913b598a3ba303563c91e94978b452a769042923731a83605bb2ddea1fced38f2d6918bb255b",
+"s": 91,
+"u": "faily/a95d1f405536/raids.dat",
+"p": "5.29"
+},
+"karty/areny/entities/r.-1.-1.mca": {
+"h": "a50b3045a1d3a65b1c1bd4cda6d7c044ff4d1337a5824ceef26ba23dc4210bb0ab2350f4d6e358fded6ed588e1a20281392ba10279fbfa9d7fae98c79a642578",
+"s": 28672,
+"u": "faily/a50b3045a1d3/r.-1.-1.mca",
+"p": "5.29"
+},
+"karty/areny/entities/r.-1.0.mca": {
+"h": "c76cfcc9a5c48fa2721a191f409928d63c93c1f53a096c6ec881b2c42a3752f13c010608309b4d4124a62a55a56dc854109c190cfb8ba8f37ceaae15919084b4",
+"s": 28672,
+"u": "faily/c76cfcc9a5c4/r.-1.0.mca",
+"p": "5.29"
+},
+"karty/areny/entities/r.0.-1.mca": {
+"h": "1c790761cd0e806094e46d094411e7ccf8f99630375bdb47c7946c89024928022653a684d4ac50065141789979a1c86415d83b960e14028864731174d4a4f979",
+"s": 40960,
+"u": "faily/1c790761cd0e/r.0.-1.mca",
+"p": "5.29"
+},
+"karty/areny/entities/r.0.0.mca": {
+"h": "c09b0365718f5d900c1de16787b0d03b4401ca880df923810a88b9e8447b7c33b8b478805a8200d0a8630cb68a6724cd386088f7a8976f49ff77b8c67287ee9c",
+"s": 69632,
+"u": "faily/c09b0365718f/r.0.0.mca",
+"p": "5.29"
+},
+"karty/areny/entities/r.1.-1.mca": {
+"h": "7601cb3e9f0e453d1eda09c6ed70374103c3d5598aa59a2fccce0f05235414666ca7e308f2ec76f517f11ffd82eb758704b15661809a3aed8b08d89ed5d401f5",
+"s": 32768,
+"u": "faily/7601cb3e9f0e/r.1.-1.mca",
+"p": "5.29"
+},
+"karty/areny/entities/r.1.0.mca": {
+"h": "e05ebee6026ed5f2fac38e80cfa6ea716c0846bbb472047a541ed0e2887abeae2dd6ae8352d96e8671dda2a7526b1c174a983207928fc20e8976b5d8c42de5cb",
+"s": 73728,
+"u": "faily/e05ebee6026e/r.1.0.mca",
+"p": "5.29"
+},
+"karty/areny/entities/r.2.-1.mca": {
+"h": "c24b6c31d1e8caf0374e9c40642a1ecf9ac37a424c36b9918bce93d89a45aada176b4bd270c04aa51b87276c6c6fd8f8d369660bc91d57f2e28bb68963074a92",
+"s": 20480,
+"u": "faily/c24b6c31d1e8/r.2.-1.mca",
+"p": "5.29"
+},
+"karty/areny/entities/r.2.0.mca": {
+"h": "46af9b4de9ad5ca5a7d2c83e72dfe42b64e0ab6f4c305d26dbbf26710b4057bee7b030bccdafe91531dff310efede4036f9be9e979cc745f59ab4342986736e8",
+"s": 49152,
+"u": "faily/46af9b4de9ad/r.2.0.mca",
+"p": "5.29"
+},
+"karty/areny/icon.png": {
+"h": "8f8d7bd3634fd6a682a8da7cbde6dcdcb26af35b79888c608dc986f6dda4a903c06b03ed740532eb79adfbce4744013fe42d77c2779b4b52adf3f86fe6f80372",
+"s": 7116,
+"u": "faily/8f8d7bd3634f/icon.png",
+"p": "5.29"
+},
+"karty/areny/level.dat": {
+"h": "f34bb85a3dfaf55a9b11ac0760af0c2522dbfa2829947aae7f7bc7c158cfa80e46bd7490a23e998d512016c1169e8a46d6017d786ba06da6664c98ba54ebba0f",
+"s": 3531,
+"u": "faily/f34bb85a3dfa/level.dat",
+"p": "5.29"
+},
+"karty/areny/poi/r.-1.-1.mca": {
+"h": "e367871560b0ae52f20788b8a3a096128855f5e2920a58860323429c2672373234689f8b06e77779e6875238ab27619d948da9db4780aff08e95654b77b7c3ba",
+"s": 20480,
+"u": "faily/e367871560b0/r.-1.-1.mca",
+"p": "5.29"
+},
+"karty/areny/poi/r.-1.0.mca": {
+"h": "9594acb9eb49d88fd68a397888187f3f09b9b424a50177663a3ab552660d61bb73480848135d94a4cb60603f0716de3cb50a309bf7513f7e1b1fa4ee342e8561",
+"s": 40960,
+"u": "faily/9594acb9eb49/r.-1.0.mca",
+"p": "5.29"
+},
+"karty/areny/poi/r.0.-1.mca": {
+"h": "89da2add4ae9ba9c0928dccff506852dd3691558e91237393a6771ff2bdaf5c614e8bfd41606c3987daf8258fd9c96053e4ca5b1adcde0a278bebebe5ad7133e",
+"s": 40960,
+"u": "faily/89da2add4ae9/r.0.-1.mca",
+"p": "5.29"
+},
+"karty/areny/poi/r.0.0.mca": {
+"h": "c665c5914067308253aeb1f2cf3df8e45bcefb8ca8cd951f96325bbb2912bbc23836da7f4d177e4dd1e6f5792e22867761e51cecb61a9d25bb2ad0d67d8396b7",
+"s": 221184,
+"u": "faily/c665c5914067/r.0.0.mca",
+"p": "5.29"
+},
+"karty/areny/poi/r.1.-1.mca": {
+"h": "548181f734dafad311c46a4111ccc23db59bc14a05c99167a7ee061606370cb8d387fed70b8b4c2124f7f7c547df05d5a70b0fa800df6c2e1b5385daa3b4d971",
+"s": 12288,
+"u": "faily/548181f734da/r.1.-1.mca",
+"p": "5.29"
+},
+"karty/areny/poi/r.1.0.mca": {
+"h": "1dde81f6d2e8a256ed9c0b37c8eaa92b5e2a8a68c44433c37dca25efe13317e1442bd9be2e46f9534cd0bf045b345bcc068fed99d593b288f996837a5c59f55f",
+"s": 196608,
+"u": "faily/1dde81f6d2e8/r.1.0.mca",
+"p": "5.29"
+},
+"karty/areny/poi/r.2.-1.mca": {
+"h": "84054ef983fcb86e2a2e61ab287bcd9c51be82a82637c8f98a3fea62bd9def86d384e683895b46a225d923e7061ae4a285b593f872389ceb679f7e1472aa2b12",
+"s": 16384,
+"u": "faily/84054ef983fc/r.2.-1.mca",
+"p": "5.29"
+},
+"karty/areny/poi/r.2.0.mca": {
+"h": "c04d8671c997bcfc9f16cc0d9392c347b750309fd228d249f3542a3721140fa07f2de147a4a4228e8c4fa7ba0ae52bfbe63620415934c7c265621403def0fb9f",
+"s": 266240,
+"u": "faily/c04d8671c997/r.2.0.mca",
+"p": "5.29"
+},
+"karty/areny/region/r.-1.-1.mca": {
+"h": "b9f8b762c032339525e74ace0af953080b4d9eccf218b1b23c215a2b89bdfdabb981a4f50a848dd85b4653876ca2709ce5b660dfaf243ecd2745b7fd492c2802",
+"s": 1585152,
+"u": "faily/b9f8b762c032/r.-1.-1.mca"
+},
+"karty/areny/region/r.-1.0.mca": {
+"h": "3a10833c728c6c7aeb0732a596a85425c9207b27d625d049429f80d5e56d8f76e7a7d30a20fae79eb72ca5a682b8878b0ed9c1560ed0559aa1b4918875d99d3a",
+"s": 1671168,
+"u": "faily/3a10833c728c/r.-1.0.mca"
+},
+"karty/areny/region/r.0.-1.mca": {
+"h": "e8ffb62ddde638ab16f9f45aacfe57a3b73ed711bfb3133909d7c2f24bc9f99cef97675023880bdba77ab005ed41fab507bb1abd7fca1adce4a5987b15e26a88",
+"s": 2498560,
+"u": "faily/e8ffb62ddde6/r.0.-1.mca"
+},
+"karty/areny/region/r.0.0.mca": {
+"h": "632320f3bad2b8ac4bbd3278d8887eeb33fe971604a2341d0861e8530628ef878554fa477610ab49fa949a5fd693d786a99963c1893365266649a2f1a2e919f8",
+"s": 2957312,
+"u": "faily/632320f3bad2/r.0.0.mca"
+},
+"karty/areny/region/r.1.-1.mca": {
+"h": "bec226a4689196cb4c4ebffef708d406304d31a56d8f96f2206f6bb009f22aaced76324061eb62673f5b69feac0ccc41208fa27a09df0fa151542704f80d5e48",
+"s": 2080768,
+"u": "faily/bec226a46891/r.1.-1.mca"
+},
+"karty/areny/region/r.1.0.mca": {
+"h": "58792ad4749f17b9c2aa27c4c4be00377fc18f84ec89489fdbf14e1ca6f9561c7b9dc0ae29b263e94b83fa45e6dee83bb94b2691114524f49dc7ea7899eae27f",
+"s": 2985984,
+"u": "faily/58792ad4749f/r.1.0.mca"
+},
+"karty/areny/region/r.2.-1.mca": {
+"h": "47e300d4c67d1d26c839a04a41260feb862eb1aabe3a19fb3470fd2d0c8068a4aed6c5d565647608a8d7923c87c2a01eac68aeeab36ded8845ee63854bc9a0f8",
+"s": 2048000,
+"u": "faily/47e300d4c67d/r.2.-1.mca"
+},
+"karty/areny/region/r.2.0.mca": {
+"h": "180f9c7e0194b41a22241ae2d306a57582b438a0be997198552425add5b87e27cbb46b540d0851f3fafab88e55a710f67d14f140726de121be8e56f703aa9ea2",
+"s": 3014656,
+"u": "faily/180f9c7e0194/r.2.0.mca"
+},
+"karty/areny/region/r.3.-1.mca": {
+"h": "72783ed7b8d373a150a303502eff5d22dc21bf47cab8bbb3aeb2beee8c740d4e6fdc22e821847694fcc7acd64d7f541cc178870b9e33332f1f8decf5322cf3d2",
+"s": 352256,
+"u": "faily/72783ed7b8d3/r.3.-1.mca",
+"p": "5.29"
+},
+"karty/areny/region/r.3.0.mca": {
+"h": "9b1b6aa36991118db27dc548effee9f590da41d8b4236b9caea54bded7f8965fa1d058f08f8a59e0915dcc848ded11d298d55c786f598a04df45da9c699396ce",
+"s": 499712,
+"u": "faily/9b1b6aa36991/r.3.0.mca",
+"p": "5.29"
+},
 "karty/syuzhet30/datapacks/zkarta/data/c/tags/worldgen/biome/is_overworld.json": {
 "h": "dc8e9b5d31d7625f5025c6dd7026a4ad1a9b28f74cbcc5757b7c8b902a2c4d6299f027e541c295c7f35242db74fc7f31d6be58afcb5ecbbcd02656c9b6f7b96b",
 "s": 176
@@ -9776,9 +12348,25 @@
 "h": "d0fb122270f9784186e05ab68c08afebea5fa0c161fb6924c1428896f80c46aecef13f9111e533e1dcc3be6b3e8801976b0cd587467bf7596ed15be4e019714d",
 "s": 1291173,
 "u": "faily/d0fb122270f9/paket.zip"
+},
+"5.29": {
+"h": "b49c55edb8ea0dc259d767b56b94af2ed461a389f6ec717f42b270f9255f3523ba60a0cb868ecca7d52125778acef5b8c4fa3545e2270b9359433a1b4cba54e9",
+"s": 984765,
+"u": "faily/b49c55edb8ea/paket.zip"
 }
 },
 "history": [
+{
+"version": "5.29",
+"date": "24 декабря 2026",
+"added": [
+"Мини-игра «Арены»: «Начать выживание», режим «Мини-игра». Десять арен подряд, на каждой волны зомби и босс. Играть можно от 1 до 4 человек, сложность выбирается там же.",
+"Между аренами торговцы продают оружие, броню, патроны и блоки за гнилую плоть. На старте у каждого Глок, 100 патронов и бронежилет.",
+"Посередине каждой арены есть зона, где можно построить укрытие.",
+"Со второй арены приходят зомби-ломатели: они медленно разбирают укрытие, крепкие блоки держатся дольше.",
+"С третьей арены приходят зомби-строители: они ставят лестницы и дороги, по которым к тебе поднимаются остальные."
+]
+},
 {
 "version": "5.28",
 "date": "24 декабря 2026",
