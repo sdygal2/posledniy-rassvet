@@ -1,0 +1,13 @@
+{
+ "name": "Баба Валя",
+ "category": "patchouli:people",
+ "icon": "zapoc:textures/gui/ic/people.png",
+ "sortnum": 0,
+ "advancement": "zstory:s/valya",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Жила в погребе с радио. Знает всех по голосам.$(br)$(br)$(l)Меняет на плоть:$() Еда, золотые яблоки, дробовик."
+  }
+ ]
+}
