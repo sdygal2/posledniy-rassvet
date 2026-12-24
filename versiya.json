@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.23",
+"version": "5.24",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -8876,9 +8876,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "bf7e21bd467c0c49b3a08f8ea63e4ab04dda45c3deb2dea5f0b4f75b67cb9d716a3c9ecb2fd482abb1cb1e8997a020bb4ed0735be2d88a4efeb498183349fe31",
-"s": 927401,
-"u": "faily/bf7e21bd467c/zapoc_start-1.0.0.jar"
+"h": "cd346bfb4fd35cab0a728bf592a28b505393ad0e8849344536f94a138c6169af481be04c1e64c1451b2d37824761f62628d15e955e222192453098c27477592d",
+"s": 932920,
+"u": "faily/cd346bfb4fd3/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -9611,7 +9611,17 @@
 "u": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
 }
 },
+"packs": {},
 "history": [
+{
+"version": "5.24",
+"date": "24 декабря 2026",
+"improved": [
+"Обновления качаются намного быстрее: мелкие файлы идут одним пакетом, остальные по нескольку сразу, а не по одному.",
+"Если связь пропала, игра сама пробует дольше, а зависшую закачку перезапускает. Уже скачанное второй раз не качается.",
+"Быстрее станет начиная со следующего обновления: это ещё ставит старый загрузчик. Обновиться нужно каждому, миры не меняются."
+]
+},
 {
 "version": "5.23",
 "date": "24 декабря 2026",
