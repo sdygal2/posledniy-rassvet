@@ -1,0 +1,13 @@
+{
+ "name": "Рустам",
+ "category": "patchouli:people",
+ "icon": "zapoc:textures/gui/ic/people.png",
+ "sortnum": 3,
+ "advancement": "zstory:s/rustam",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Чинит всё. Первым делом спросил про кота.$(br)$(br)$(l)Меняет на плоть:$() Железо, порох, канистра, рюкзак, СКС."
+  }
+ ]
+}

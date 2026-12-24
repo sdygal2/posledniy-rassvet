@@ -1,0 +1,13 @@
+{
+ "name": "Нина Сергеевна",
+ "category": "patchouli:people",
+ "icon": "zapoc:textures/gui/ic/people.png",
+ "sortnum": 5,
+ "advancement": "zstory:s/teacher",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Увела детей на лодки и вернулась за Аней.$(br)$(br)$(l)Меняет на плоть:$() Опыт, винтовка, тотем."
+  }
+ ]
+}

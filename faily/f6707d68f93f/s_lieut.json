@@ -1,0 +1,13 @@
+{
+ "name": "Лейтенант Ч.",
+ "category": "patchouli:people",
+ "icon": "zapoc:textures/gui/ic/people.png",
+ "sortnum": 6,
+ "advancement": "zstory:s/lieut",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Стрелял по своим на мосту. Открыл всем оружейную.$(br)$(br)$(l)Меняет на плоть:$() Броня, автоматы."
+  }
+ ]
+}

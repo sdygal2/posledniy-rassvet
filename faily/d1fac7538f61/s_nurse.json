@@ -1,0 +1,13 @@
+{
+ "name": "Айгуль, пост 3",
+ "category": "patchouli:people",
+ "icon": "zapoc:textures/gui/ic/people.png",
+ "sortnum": 2,
+ "advancement": "zstory:s/nurse",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Вела журнал дежурств. Помнит Марата: он боялся уколов.$(br)$(br)$(l)Меняет на плоть:$() Бинты, аптечки, антидот."
+  }
+ ]
+}

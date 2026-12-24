@@ -1,0 +1,20 @@
+{
+ "name": "Сбросы и костры",
+ "category": "patchouli:guide",
+ "icon": "zapoc:textures/gui/ic/guide.png",
+ "sortnum": 6,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ящик с самолёта: хорошее оружие, но туда идут зомби.$(br)$(br)Просят о помощи по рации? Есть 15 минут.$(br)$(br)Спасённые меняют гнилую плоть на еду, патроны и стволы. Потом сами приходят к вам."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "zapoc:textures/pic/radio.png"
+   ],
+   "border": true
+  }
+ ],
+ "read_by_default": true
+}
