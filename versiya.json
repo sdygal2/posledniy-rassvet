@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.21",
+"version": "5.22",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -88,8 +88,9 @@
 "s": 1486
 },
 "config/hordes-common.toml": {
-"h": "31c5367ecc2742b419d2d2f52cca21f62da9083b896031258cbdb906f10a4c6cf894e5129487d00fe9d13dc2d2d171dac573fa87a2cbc34d6d2f91f8cf995718",
-"s": 5688
+"h": "922f88ae99bf0d7e8b7a3c3b840c8326d70cc2bfe9d92ee38ac106f59fd9653f53409876bbd4c07fe244fce50c63b810b269d509aa9b366fef2b38d3de97eade",
+"s": 5781,
+"u": "faily/922f88ae99bf/hordes-common.toml"
 },
 "config/hordes/assets/hordes/attributes.json": {
 "h": "3d3690f6ec834c2f498e7a9b81f845299a64e6fb0c4f1f895c1645408c6b8fe5e97bf3e6b8c743b14cd14f4c7fe0b88a239f15d077a01e9f8da42094478a27a0",
@@ -8495,9 +8496,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "fd7722bfe4ee55a1e44e9fc991d99ea2fb4a871cd589a3d090cc855a291b8f40adb2723584fd90ce8bb76efb96b1d3e8c7afbb2dcc0028bce56961fa95f8e178",
-"s": 903037,
-"u": "faily/fd7722bfe4ee/zapoc_start-1.0.0.jar"
+"h": "ac4ff6b20025c64c157b353104c40f582e13652aa6a46024313c550efd60095c1047fd8a59bf18bc1fa3ebfe251ceead2a7bb8578e627638b313133dd1f9551e",
+"s": 903810,
+"u": "faily/ac4ff6b20025/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -9231,6 +9232,15 @@
 }
 },
 "history": [
+{
+"version": "5.22",
+"date": "24 декабря 2026",
+"fixed": [
+"Снова можно спать. Раньше «Чувство надвигающегося ужаса мешает вам заснуть» могло держаться много ночей подряд, хотя орды ещё не было: мод орд считал проспанные ночи отдельно.",
+"Теперь спать нельзя только пока орда идёт и в ту ночь, когда она вот-вот начнётся.",
+"Правка нужна тому, кто открывает мир, миры не меняются. С 5.21 можно играть вместе."
+]
+},
 {
 "version": "5.21",
 "date": "24 декабря 2026",
