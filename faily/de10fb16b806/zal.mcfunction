@@ -1,0 +1,11 @@
+execute store result score #tut ar if entity @a
+execute unless score #menu ar matches 1.. run scoreboard players operation #nv ar = #tut ar
+execute if score #menu ar matches 1 if score #tut ar >= #nv ar run scoreboard players add #zd ar 1
+execute if score #menu ar matches 1 if score #tut ar < #nv ar run scoreboard players set #zd ar 0
+execute if score #d ar matches 0 if score #menu ar matches 1 if score #tut ar < #nv ar run title @a actionbar ["", {"text": "Выживший. Ждём игроков: ", "color": "#ffd27a"}, {"score": {"name": "#tut", "objective": "ar"}}, " из ", {"score": {"name": "#nv", "objective": "ar"}}, {"text": ". Кнопка в конце зала начнёт без них", "color": "gray"}]
+execute if score #d ar matches 1 if score #menu ar matches 1 if score #tut ar < #nv ar run title @a actionbar ["", {"text": "Тяжело. Ждём игроков: ", "color": "#ffd27a"}, {"score": {"name": "#tut", "objective": "ar"}}, " из ", {"score": {"name": "#nv", "objective": "ar"}}, {"text": ". Кнопка в конце зала начнёт без них", "color": "gray"}]
+execute if score #d ar matches 2 if score #menu ar matches 1 if score #tut ar < #nv ar run title @a actionbar ["", {"text": "Кошмар. Ждём игроков: ", "color": "#ffd27a"}, {"score": {"name": "#tut", "objective": "ar"}}, " из ", {"score": {"name": "#nv", "objective": "ar"}}, {"text": ". Кнопка в конце зала начнёт без них", "color": "gray"}]
+execute if score #d ar matches 0 unless score #menu ar matches 1 run title @a actionbar ["", {"text": "Выживший, игроков: ", "color": "#ffd27a"}, {"score": {"name": "#nv", "objective": "ar"}}, {"text": ". Кнопка в конце зала начинает забег", "color": "gray"}]
+execute if score #d ar matches 1 unless score #menu ar matches 1 run title @a actionbar ["", {"text": "Тяжело, игроков: ", "color": "#ffd27a"}, {"score": {"name": "#nv", "objective": "ar"}}, {"text": ". Кнопка в конце зала начинает забег", "color": "gray"}]
+execute if score #d ar matches 2 unless score #menu ar matches 1 run title @a actionbar ["", {"text": "Кошмар, игроков: ", "color": "#ffd27a"}, {"score": {"name": "#nv", "objective": "ar"}}, {"text": ". Кнопка в конце зала начинает забег", "color": "gray"}]
+execute if score #menu ar matches 1 if score #zd ar matches 4.. run function areny:novaya
