@@ -1,0 +1,13 @@
+{
+ "name": "Дождь",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:sunflower",
+ "sortnum": 5,
+ "advancement": "zgl2:e10",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Мы залили в ракету вакцину и запустили её. Она прошла дождём над всем миром. Заражённые остановились."
+  }
+ ]
+}

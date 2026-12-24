@@ -1,0 +1,13 @@
+{
+ "name": "Ампула «Рассвет-1»",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:glass_bottle",
+ "sortnum": 1,
+ "advancement": "zgl2:e2",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Колонну со своими расстреляли люди в чёрном. В квартире на пятом лежала военная ампула."
+  }
+ ]
+}
