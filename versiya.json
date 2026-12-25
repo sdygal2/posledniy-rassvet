@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.43",
+"version": "5.44",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -4469,24 +4469,28 @@
 "u": "faily/666afe9cb7e6/bridge.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/dk.mcfunction": {
-"h": "e6ecb67c5869c18c118cb0cab18bb34578eb84f188aaf270b7f4f81e16530ca53ab01a221c350bd7172b33f85b7ce5bc025dae10adbc8a793522f4947f711c88",
-"s": 308,
-"u": "faily/e6ecb67c5869/dk.mcfunction"
+"h": "c863f73a3215fab08d4d7a52e425ca7c00fed912062cecb6ff777b5c569f45fafc9fce441f5fb1595eb32e13857875a6b4f62b073a574e1703b4eebf5e445306",
+"s": 332,
+"u": "faily/c863f73a3215/dk.mcfunction",
+"p": "5.44"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/dom.mcfunction": {
-"h": "45690d0e21c9f9659b8a0434a243d5290394b7cce0123decdb0896dcf85e8944db85202ddfbc60e2330bbe4cd3ed76c1dae5a615b8397bffc813321542e6e1c0",
-"s": 308,
-"u": "faily/45690d0e21c9/dom.mcfunction"
+"h": "20f6d507f5f3c88dce95f726fa8088ae34665e6eb35fff7cba5cc33be3ed89a5e1712673ccd7e6f6aae609c8d0558d3bea41c40d155892a6c9799ff0c0a0a209",
+"s": 347,
+"u": "faily/20f6d507f5f3/dom.mcfunction",
+"p": "5.44"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/gorot.mcfunction": {
-"h": "e1416989f5d247b53af1381c2e2c63be7c89568133936571890cc64c24792be01755cee8772f3e9ed7c7042d8fac8470c935d0bbf051e7e0791a21f9c70dfa44",
-"s": 310,
-"u": "faily/e1416989f5d2/gorot.mcfunction"
+"h": "6167a929594b9fb1065ce05cb8b0ba23ea4215f1cb68e631e425a3f593bb1cd1c5a9315bf861bbbd4c7abf58e3a97132adfede3736fb820355b6fdc57b4acaca",
+"s": 322,
+"u": "faily/6167a929594b/gorot.mcfunction",
+"p": "5.44"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/hosp.mcfunction": {
-"h": "e9c458686278927be870f8ce0e1ab94d293ec0f93b6070b3850b925b1b37afc7d18cee621635d48bfe49f277f41149fa72ab35386da3f0d8d537a82862d475fa",
-"s": 291,
-"u": "faily/e9c458686278/hosp.mcfunction"
+"h": "39e3ceb66276bcae9bb54828ccd088f525613741a7923eec39f1dca199872477409a58f683aad265a8b9db5e10f489de6e9313d6163b5bd73d547a03fbed8216",
+"s": 332,
+"u": "faily/39e3ceb66276/hosp.mcfunction",
+"p": "5.44"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/krysha.mcfunction": {
 "h": "469337a4deb13ae9bbf1872aeedccad9a6c1a1ad710ef78380ccab9552baa4c83cf54f8da0ed089c246208b9e2fe6bb5160ce7a29070777d12895de8848da1f6",
@@ -4499,9 +4503,10 @@
 "u": "faily/5a4686dd1618/lab.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/lager.mcfunction": {
-"h": "b4965e60aa8e8f170c10f432ba6468c0ca517ed3d7d0e3075fee0d49f1fba6f18a1bfc729a5137794af122391f3a8ef03774f376d1ad9665a1082e8afcc0f56b",
-"s": 301,
-"u": "faily/b4965e60aa8e/lager.mcfunction"
+"h": "75cc1e91d20589dc6f69c08967fb3b00742c22dceb478d9f6fd4440b049fa25db77f5ef00d13e38eb6551de211404840aa2134266d14b540300e884fb75ba1f6",
+"s": 328,
+"u": "faily/75cc1e91d205/lager.mcfunction",
+"p": "5.44"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/pila.mcfunction": {
 "h": "6dac3ca3340f82d84c6023b14e99949e84fca358b4e629a8ce0c72ce2dac73a08d5b377e9eace5aa7d52cf8d0d1ec19393ebd0525462a9fe537e90217f9f344e",
@@ -4509,9 +4514,10 @@
 "u": "faily/6dac3ca3340f/pila.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/school.mcfunction": {
-"h": "e262a1f09163174579e4a6db796082663a4dc01aa76f6177ca31957ab8a8dc41c34387d581f5ffb257986236c822bd309a1f4246f974e9afb1f9e754855186d2",
-"s": 300,
-"u": "faily/e262a1f09163/school.mcfunction"
+"h": "6878e0e4b0fa8e60bc40348c89bde39a1a7bc7524914acedfbc806a3000f3ed1f7184fba1a6d70ce7806fe4a3e04d493d7b5a872b89bceb4ce0e760be9c6b8eb",
+"s": 324,
+"u": "faily/6878e0e4b0fa/school.mcfunction",
+"p": "5.44"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/shahta.mcfunction": {
 "h": "30ff8482877165c34d0cadad060c931445797484933f5c05affdcb097caff7a4e01aa7a781697a2e469e56cab4cf6deafe7badfdc8677c965ecb13f1a135366d",
@@ -4519,9 +4525,10 @@
 "u": "faily/30ff84828771/shahta.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/stan.mcfunction": {
-"h": "64a01e097de1cd501c83104c50d490a2c7c5a43558dc4a539e75587002e2b1c639f8ad97c2a66a325f64043127b35fab61f2c577b916a2bfdf78fc4363053966",
-"s": 296,
-"u": "faily/64a01e097de1/stan.mcfunction"
+"h": "3a556063c9ce2fada43ce825b0b99fd15532a2ddcd255534eaabae9931947ac43acb69f4f8f571d433800c94360351bb410171832b5d12f6fdd2102363478cec",
+"s": 316,
+"u": "faily/3a556063c9ce/stan.mcfunction",
+"p": "5.44"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/gun/vyshka.mcfunction": {
 "h": "f01345fa1b47a69a6936ebd43aab486104e79380dc73e9020874fd52eba81b360836978679b69ddd118ddc755acafa5a95deda8f90289b21c7b8d67642c85d42",
@@ -5043,9 +5050,10 @@
 "u": "faily/583bb5715e02/camp.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/radio/next.mcfunction": {
-"h": "f98c9e9a0f709ecdce9af20ad58aeecbefc7f6aa39a4fb48b70243cb30c60ce3a88f5f4c0f8a8f240535da044cd08de9f39ca194c2f562f777a8b233059124b5",
-"s": 6644,
-"u": "faily/f98c9e9a0f70/next.mcfunction"
+"h": "a503bd867c5c7eca98a02f4207fdbbec2f6cae811285f39d5da6d3bbc1db345b1225f2c3b219a16d59891d5b4314742c10124227912777c18c559a7765337cfb",
+"s": 6838,
+"u": "faily/a503bd867c5c/next.mcfunction",
+"p": "5.44"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/radio/sos.mcfunction": {
 "h": "d5764c1163baacce4e7dc2f7a32d5428edcd12dea387d6309c1c454b5bc9b199fbbe9d1b791737d6e28f01fbab21bc6c376421d622f7c5a4f0492320f8f64efc",
@@ -12112,9 +12120,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "f0f0cad4efbe9ff5be6639fdd2d077cd66d4700a1772a2be05a984172079f433847f80a64a472e5f431b89e2969575b1f09311b5120c379c7e0bb68585581c88",
-"s": 16415687,
-"u": "faily/f0f0cad4efbe/zapoc_auto-1.0.0.jar"
+"h": "248c0d7ee2ddfb3f8f0e1b1363aa7f6fdb19fe7319055b0942cd8adea4f1e93b4de99bc40c59c614169def35e5484c9f5067362b4692f6f3eed130dccfca57b7",
+"s": 16383774,
+"u": "faily/248c0d7ee2dd/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -12122,9 +12130,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "5e2cf3b4436da8e33a0fecdffd2195d95190ef61d16f279a0c2529856944a37bf750535abd54d2a53bccc7bc54a4833201c12078c98febd7a3c0748875859a4b",
-"s": 3402543,
-"u": "faily/5e2cf3b4436d/zapoc_start-1.0.0.jar"
+"h": "52a13fbf4e955e4d68e18219eceb7e00b3a92a38a17c7b794d1da72ae326da375ab8f039be28fa497441f1051a5035ba346989668e337a7be3264c8c2e0238bc",
+"s": 3410372,
+"u": "faily/52a13fbf4e95/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -12233,9 +12241,10 @@
 "u": "faily/039b9380bb38/b_runner.json"
 },
 "patchouli_books/diary/en_us/entries/beast/b_scream.json": {
-"h": "d97d709a061c558ec28a80aa13ef04a4e39f7469bc886418c481ebc0698db0e9974441313240e15691644322874f5ac21231990dcb93c896858347302a003e9d",
-"s": 308,
-"u": "faily/d97d709a061c/b_scream.json"
+"h": "21e8f7a45f9535cd6fc1d8a61426f0b9b98fcb9a3ed385457d7c6b21387726d7563a86457629a424fc3d7b8047ac701d1712c0f919482025c12e86587a603ce5",
+"s": 361,
+"u": "faily/21e8f7a45f95/b_scream.json",
+"p": "5.44"
 },
 "patchouli_books/diary/en_us/entries/beast/b_shade.json": {
 "h": "818b36e1bc088193f5b3f2aedeba586933e919bd33398d8e92b3f989e5b6782d800f5b2e3253c7090ae432e46e06f5b9233ff94b76f80cea047a6ad4872ae2cf",
@@ -12518,9 +12527,10 @@
 "u": "faily/65f7113378f7/p2.json"
 },
 "patchouli_books/diary/en_us/entries/force/p3.json": {
-"h": "a4ce96c45aba6507f28deb0fcd17d78b90ed6aa86bfb1d9acaa871fe6cbcb376635e988e9e6f5a27628e5f6c2d70551252af390b59b3cddbfc6d7f78aa980f74",
-"s": 352,
-"u": "faily/a4ce96c45aba/p3.json"
+"h": "3637ab344a7a840e20fc4528bf3f41ce7bcf91b46c85d076b76621af677f605bf95f8c9af4718541e2c0edbb8c8de212d8c3004b8bc507f38ade97ed06e588d3",
+"s": 373,
+"u": "faily/3637ab344a7a/p3.json",
+"p": "5.44"
 },
 "patchouli_books/diary/en_us/entries/force/p4.json": {
 "h": "a2e51b151b1a3c1864cb032f29fe411804f153080d1bc31e66a0a447cf20a74b95caf579df2d72f29f9a25ba4bc0faad8c479c58dca272dd9c3b2e6dc67d7485",
@@ -12977,9 +12987,29 @@
 "h": "e13cf6a05b7161d4ad81eac77ab299018aab3f53151d579a21b9903c2d6d56364fb82d29481e6e654d0e03c9d1e6f17737e5582c56791edab554082306b4e559",
 "s": 4688,
 "u": "faily/e13cf6a05b71/paket.zip"
+},
+"5.44": {
+"h": "5abbb4ad0c672a1c4e97566a90b5ee1b59486202cb0e55ab9b9df6cbd7d3c393293ac957b390df71e1bc8e2853af7147cc8627488bde161120051ca66fa0df90",
+"s": 4770,
+"u": "faily/5abbb4ad0c67/paket.zip"
 }
 },
 "history": [
+{
+"version": "5.44",
+"date": "25 декабря 2026",
+"added": [
+"У мотоцикла появился багажник на 8 ячеек: ящик за вторым седлом. Присядьте и нажмите правую кнопку мыши. Вещи хранятся вместе с мотоциклом, у мотоциклов в начатых мирах багажник тоже есть.",
+"Цвет точек, по которым ведёт игра, теперь можно выбрать: меню паузы, «Цвет точек». Девять цветов, отдельно для сюжета и для заданий торговцев. У каждого игрока свой выбор."
+],
+"improved": [
+"Советы по рации стали прямыми: кто такой зомби в красной каске, как зомби попадают в дом и где искать стабилизатор. Они заново озвучены.",
+"Первая глава: герой теперь говорит, где нашёл оружие. Например, глок валялся во дворе дома 42."
+],
+"fixed": [
+"Сюжетное оружие, награды и части вакцины больше не пропадают, если инвентарь полный. Что не влезло, падает рядом и не исчезает."
+]
+},
 {
 "version": "5.43",
 "date": "25 декабря 2026",
