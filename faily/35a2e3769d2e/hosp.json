@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:name_tag",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Бейдж главврача\"}"
+   }
+  },
+  "title": "Главврач",
+  "description": "Место: Больница",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

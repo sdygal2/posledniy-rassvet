@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:ender_eye",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Глаз образца\"}"
+   }
+  },
+  "title": "Образец ноль",
+  "description": "Место: Лаборатория",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

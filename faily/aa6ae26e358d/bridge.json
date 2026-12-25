@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:flint_and_steel",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Подрывная машинка\"}"
+   }
+  },
+  "title": "Подрывник",
+  "description": "Место: Мост",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

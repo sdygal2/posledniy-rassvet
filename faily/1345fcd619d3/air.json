@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:blaze_powder",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Запал огнемёта\"}"
+   }
+  },
+  "title": "Огнемётчик",
+  "description": "Место: Аэродром",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

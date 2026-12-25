@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:lantern",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Лампа проходчика\"}"
+   }
+  },
+  "title": "Проходчик",
+  "description": "Место: Шахта № 2",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}
