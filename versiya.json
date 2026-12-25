@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.33",
+"version": "5.34",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -11772,9 +11772,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "94ef7186adfc04afa8070bef56d087d2e488ad95607253b08e7523f7f29d89baec59f994453d89afaf55b06164b44ab9f7480c476164b6f8498ef811d9bbbdc5",
-"s": 13408212,
-"u": "faily/94ef7186adfc/zapoc_auto-1.0.0.jar"
+"h": "86b3d48123e471647b7ab37886676d011fa1136f637bc6532cf86cbcccb0fb4bca90fae1534df19d47e5794844d09dfd7e4c0f10fe23583f1ea3d38ea111957c",
+"s": 13481824,
+"u": "faily/86b3d48123e4/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -11782,9 +11782,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "74460846acdeaa34b99242944afea726de2f9acf53c65eed7ff20c28e86ca78c1835ea6b444c6d79cd104e3eba5c0bb293aaa023ce549087f4be6b3dedc58ed7",
-"s": 2647563,
-"u": "faily/74460846acde/zapoc_start-1.0.0.jar"
+"h": "ec93cf2ce57e4c6720b30629944fdc6db1ace77bb77d84cfbba4cb95c4eceb8451881482f4b09c4fc6c8c1acd2a7af3585d8c252372bf90217b2e4329e412361",
+"s": 2657336,
+"u": "faily/ec93cf2ce57e/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -12200,10 +12200,9 @@
 "p": "5.32"
 },
 "patchouli_books/diary/en_us/entries/glava2/gospital.json": {
-"h": "0bcec593facdf0bdfd38918081c0890d1df4102ef16b5e2e5a8d8c2a9c8798999fe545674fe84461c222e92cdcad477dfb4814a8d93002d839edd77781dc7fb1",
-"s": 469,
-"u": "faily/0bcec593facd/gospital.json",
-"p": "5.25"
+"h": "60fb117f19bfe4ce6aad76f2d22a806e27c8b1a762c7527ea2d4c9bc58dfcbc0d2b75b1413a93b680ab0aaa8fc18f4a01aba4c02535fbc6c048a22f760b48730",
+"s": 619,
+"u": "faily/60fb117f19bf/gospital.json"
 },
 "patchouli_books/diary/en_us/entries/glava2/lyudi.json": {
 "h": "ffe47eb0adc1b46c5299da9c505a7874aa4588e7c9ed8c4e206006ecdaf68d1e39b9974aebb34f6beacd6a728b0a5cdfa6df7149da26de85cd0b34ff6a134650",
@@ -12607,6 +12606,18 @@
 }
 },
 "history": [
+{
+"version": "5.34",
+"date": "25 декабря 2026",
+"improved": [
+"Вторая глава, госпиталь: теперь это другое здание, военный госпиталь за городом. Кирпичный корпус буквой П, двор за забором, площадка на крыше и лаборатория под землёй.",
+"Стало понятно, как туда попала доктор Ким: она сбежала из Рассветного и весь месяц говорила с вами по рации оттуда. Новые реплики у Гранита, Ким и Айгуль."
+],
+"fixed": [
+"Во второй главе снова есть дневник: он лежит в рюкзаке, и новые записи можно прочитать сразу.",
+"Кто остановился внутри госпиталя, начнёт эту операцию сначала, уже в новом здании."
+]
+},
 {
 "version": "5.33",
 "date": "25 декабря 2026",
