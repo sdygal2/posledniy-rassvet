@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:music_disc_13",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Та самая пластинка\"}"
+   }
+  },
+  "title": "Дирижёр",
+  "description": "Место: Дом культуры",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:lightning_rod",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Обрывок антенны\"}"
+   }
+  },
+  "title": "Связист",
+  "description": "Место: Радиовышка",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

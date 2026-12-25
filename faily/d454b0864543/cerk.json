@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:bell",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Язык колокола\"}"
+   }
+  },
+  "title": "Звонарь",
+  "description": "Место: Церковь",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

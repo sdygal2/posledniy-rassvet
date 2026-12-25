@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:shield",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Щит сержанта\"}"
+   }
+  },
+  "title": "Сержант заслона",
+  "description": "Место: КПП «Заречный»",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

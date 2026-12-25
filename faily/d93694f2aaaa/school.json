@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:slime_ball",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Свисток физрука\"}"
+   }
+  },
+  "title": "Физрук",
+  "description": "Место: Школа",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:goat_horn",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Лагерный горн\"}"
+   }
+  },
+  "title": "Вожатый",
+  "description": "Место: Лагерь «Чайка»",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

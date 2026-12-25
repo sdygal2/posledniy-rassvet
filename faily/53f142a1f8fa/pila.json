@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_axe",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Топор пильщика\"}"
+   }
+  },
+  "title": "Пильщик",
+  "description": "Место: Лесопилка",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

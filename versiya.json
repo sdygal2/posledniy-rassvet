@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.44",
+"version": "5.45",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -1572,64 +1572,90 @@
 "s": 54
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/air.json": {
-"h": "d438ceef90a91c6a2d708602b5040bf7d37208f3bd4a97b660d181fe21641dcf5a16996e0fc092f50126829fca77fe9d1513caf7e93609664dedce63da6e3b65",
-"s": 324
+"h": "1345fcd619d35c8a9c950ece24463762e072214ce8e3aa4bcc2cfb6d4bc4cefbf2cda6596dd3b7796ae7d673c630f0e3353752a27eac8da304200569b5bd4c11",
+"s": 423,
+"u": "faily/1345fcd619d3/air.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/bridge.json": {
-"h": "d63cdac3f2968365fd6d8f98d925ef0dfe23f6681a1fbd2f02dcb6e16477ad8caa193633ee9eed44ba638dfb114234974ca3d48f59e7b032b2ae910a356a30ef",
-"s": 317
+"h": "aa6ae26e358df0501c4272f2aff7dc522d021a401ba702d19d3fdb4dd361642ad2f89a8a9b2c35ca8a01452c4cb4bd3e8ca901aaa3ddb620d93159a459b7639a",
+"s": 422,
+"u": "faily/aa6ae26e358d/bridge.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/cerk.json": {
-"h": "a7918da729a9f636cc9d61a780d001a9559ca7c62c4ff0ea1a3505897f10bc637f9161903a43d11982386f44b2d97eb4bd2729376147ba5c57239b0f5b6f9c17",
-"s": 308
+"h": "d454b0864543a667befd1f536f1e3c06b970329281f58b628d4500d83a2e864ae4f91a92ed2487589f982a9a231aa3799b84a765192b688ec6651ca6ad123a19",
+"s": 405,
+"u": "faily/d454b0864543/cerk.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/dk.json": {
-"h": "1ce911453e10688c9a3125299e3bab2194b313c84b8e8b3e6d0bad3f43a0ae9ae89edd8c513eeaa407859c86075c9a1f1e07425280daf88ee4e0c2a403fe57f9",
-"s": 326
+"h": "c760474fa04a9f16f055c7bcaa46de3262bc5a477adf15d24589a788856b4040fc30b414a472d2bc1e5d7866695dc19df08964d6c08782253feee36b1f13899f",
+"s": 432,
+"u": "faily/c760474fa04a/dk.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/gorot.json": {
 "h": "4d7ee3398fd5d1c6e85e01bebcdb1901c135860ff7e79628f9bfb7d99f854281b928385fcddc6aacf4ec8614a85ac11a43adcf643391d5695ff62bebe6e491ae",
 "s": 310
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/hosp.json": {
-"h": "d63fb559fe05135a019b0e06d2b7804717aa691b4184abce8f1b9f01f702927dea965183ebe7c27916cb943b9ee32f0592a93b1ca627128cee8ec2e41e37df37",
-"s": 316
+"h": "35a2e3769d2ed2ca63d9852757aa11c9d63fcf5354e684f7b17944f0661eb7f869d0d9b37386648f6ba8f9d1b72758d50b20df8ef2ccc18d350dde47981ffb9d",
+"s": 417,
+"u": "faily/35a2e3769d2e/hosp.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/kpp.json": {
-"h": "073eb14747a241b239332910f742596d81bd634e3cb95118c93b87a6160779539a2c86da68b2bd5589bc3fb00e26ac32e595902f2ce5fc95fa7a19c2f814899c",
-"s": 338
+"h": "aa2ff83be649905d86591f559a80cb176fbb68c05ea47ac6a8ec038eb99ad047f3d46c129aeb6beeb590ef1e4cb77ade85e6f4d2cfb682b8bf83da848e264281",
+"s": 433,
+"u": "faily/aa2ff83be649/kpp.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/lab.json": {
-"h": "005abc9a2d46a8c164d571e5e647d0f4a981a6265f5a598611c284060cba5bfe32050aec7a57c4c3f0cb6c2c0c30f37b8172b4d7258ae2ce281d9e8107fb66c7",
-"s": 330
+"h": "a893dafe8cc1f8c711bb006df0d748abd363e4615437caed16182fc58e0423c72d0a9149febe238877ff20dcc8ab8d491a7726c2204fdd96e6aab5cb99c59756",
+"s": 425,
+"u": "faily/a893dafe8cc1/lab.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/lager.json": {
-"h": "b9e8b7b87bf306321ff05351b29324bfb039bfb25e18f2bb45e283c57eb114563ac5f91c819e5f5a6b4a05171084354a027ea9adc2fe11fec8dc6a86410cb056",
-"s": 326
+"h": "c0d946bb1945de5f4b69ebbfb051332ba4bb744d890f6d7a38b12a2282a408fe19972e005d5f6975f80f30fccce67511bf03846181afa2b07d96733e90ed5cf2",
+"s": 423,
+"u": "faily/c0d946bb1945/lager.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/pila.json": {
-"h": "48eea33f5f63c8cd6ba0502ffbce0d2da84ac50c7d2205eeec2e59047ba4ed107803c16e0060915dd8b43faff5bcde9b51bcb64a1a0e9ed671642de589596644",
-"s": 316
+"h": "53f142a1f8faccf78229039d5e136b698c777a45893c80afcd9f150433f22c2760dd680ed73997cf8a3c3b51313d7f2133d2a27b3957c5ab3c117029d088dba4",
+"s": 415,
+"u": "faily/53f142a1f8fa/pila.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/root.json": {
 "h": "c0a0c598c8bc87619c09758791049b927a25990c2325f4244b5e5eca7822d19286348a6b7b0266248911a647bf4fc54d073504e98fec5cd6c576cdcc7df5d009",
 "s": 388
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/school.json": {
-"h": "3920d7f1d440c75661d8784b8038dc6182646e50a70532d526f600beb6b4d498d64e9c1ca6846880931a0a95fa8849812ac3c622f24dce64775e6531544b6221",
-"s": 308
+"h": "d93694f2aaaa6a18f1073e72e36ffe54bb4ac8251011d8b6797bec2c7cc2244cf403887dbd17c30007c4e3fb7926df81f4c24e6507e9d7acbc60ba808aa49155",
+"s": 409,
+"u": "faily/d93694f2aaaa/school.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/shahta.json": {
-"h": "e6db6cccfc1a5a29a20b72be70e670897423918e2f1e25481915837a0ad0af59f81509e6895e9206a90ee634adfc1c3f35802b9bf66140186ba7fce941673d15",
-"s": 317
+"h": "26a264ff164921aecafbba6dd250e8293ff1abeb98c7588e9b76a5268daa00be0881f52dc79d9fb3504672219e8d310898715a100dcb4649f936292d3b5d91c6",
+"s": 420,
+"u": "faily/26a264ff1649/shahta.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/stan.json": {
-"h": "d576f13cf68d45bcd965f9d42f419d612af9286c60d7252cb8909a9d9d3191881836ea3987b485b400f1d8a8779b52d861d045ebfd7298ffbef6eb4af707f089",
-"s": 311
+"h": "39808300f1635207f699041a9e39051c004b7b04f35efe2e1d34eb798c93639f09b97f66ce220438ad2f5e197135efc4c02cd186db1af1cf566d20582470ece0",
+"s": 410,
+"u": "faily/39808300f163/stan.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/advancement/vyshka.json": {
-"h": "2c42fe4b4ee9d50f600b524875478e765c11d5856a1726663d2cc8f4e6bdf741fa025b932e024d9af0fc6f168297e2e5bd1a4dd99b92105c364a937f356ed1fd",
-"s": 323
+"h": "22099731d5c1ebac19dca852a5e7ed3720878a3664565d2c6ee7893ffd7198d583f39e44bcfad86c98a072b66d902f455519ae2ef0c2a606d0e89084f5471e5f",
+"s": 424,
+"u": "faily/22099731d5c1/vyshka.json",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_mini/data/zmini/function/a/acid.mcfunction": {
 "h": "7cf7779d0c2de83ad5453e7b8bae4b91b8177a1532beded2fd60a4db7ada882fab6c9fb79e334c44a8d978849ff64c054fc5566c40e71138253cd590100f5cf2",
@@ -3592,8 +3618,10 @@
 "s": 1052
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/a/school19.mcfunction": {
-"h": "081f94db2a76864427e6161bb6e0d2dc9d910b5d4fac753ab182ea67ce6732350e0d894ce4df19b8535897219ec771b7b16725b941870e026f70a7e70a365d0f",
-"s": 349
+"h": "b7fe86a5d1e55638d8cd5beccbcf2450efc0062b6431081d6e9f99594cd3b54f227f92e31204d12607d9239d88d01e2f83634371beaa69f4a03b5d7c2fbf26e7",
+"s": 620,
+"u": "faily/b7fe86a5d1e5/school19.mcfunction",
+"p": "5.45"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/map/a/school2.mcfunction": {
 "h": "382c67da70b31412b0e528568ece359cdc5e83da5a1b77e30ba022bddf59991ed86be30b42f67e7f27c3fbe0085408d84d77a29a118a017e413f1952e255981d",
@@ -12120,9 +12148,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "248c0d7ee2ddfb3f8f0e1b1363aa7f6fdb19fe7319055b0942cd8adea4f1e93b4de99bc40c59c614169def35e5484c9f5067362b4692f6f3eed130dccfca57b7",
-"s": 16383774,
-"u": "faily/248c0d7ee2dd/zapoc_auto-1.0.0.jar"
+"h": "938c142ab84939c3ffade002ab7bbb68a4c3c79148e2dbce1b783ea5370d22afe387a069739a540490795854bef2c52dc5d045204008ac6bf178d2c5e8e3b0f6",
+"s": 16383894,
+"u": "faily/938c142ab849/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -12130,9 +12158,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "52a13fbf4e955e4d68e18219eceb7e00b3a92a38a17c7b794d1da72ae326da375ab8f039be28fa497441f1051a5035ba346989668e337a7be3264c8c2e0238bc",
-"s": 3410372,
-"u": "faily/52a13fbf4e95/zapoc_start-1.0.0.jar"
+"h": "a17daef97ebba611e5b5de7cb6bc77e82aacea20d26c4277559a3f425a6a8a8c799ac287477bb71d58cad2b14b5e52ea9f5f58085eea3496ba9c32af18998ef5",
+"s": 3483165,
+"u": "faily/a17daef97ebb/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -12992,9 +13020,26 @@
 "h": "5abbb4ad0c672a1c4e97566a90b5ee1b59486202cb0e55ab9b9df6cbd7d3c393293ac957b390df71e1bc8e2853af7147cc8627488bde161120051ca66fa0df90",
 "s": 4770,
 "u": "faily/5abbb4ad0c67/paket.zip"
+},
+"5.45": {
+"h": "df9de34a436321eb4c752ee63658c1fc5e5ec83cd76cb652261b6e63c0d9d80f65d11eacaa86c64ad3204e625b57347ad14fc8d85dfee4866952e55d3048d0a7",
+"s": 5329,
+"u": "faily/df9de34a4363/paket.zip"
 }
 },
 "history": [
+{
+"version": "5.45",
+"date": "25 декабря 2026",
+"added": [
+"У самолёта появилось хранилище на 25 ячеек. Слезьте, присядьте и нажмите правую кнопку мыши по самолёту. У самолётов в начатых мирах оно тоже есть.",
+"Вещи персонажей теперь выглядят как в истории: карандаш Ани, свисток физрука, щит сержанта, часы машиниста и ещё десять. Те, что уже лежат у вас в сундуках, тоже изменятся."
+],
+"improved": [
+"Награды за минибоссов показывают новую картинку его вещи.",
+"Карандаш Ани в школе лежит на парте карандашом, а не листком бумаги (в новых мирах)."
+]
+},
 {
 "version": "5.44",
 "date": "25 декабря 2026",

@@ -1,0 +1,21 @@
+{
+ "parent": "zmini:root",
+ "display": {
+  "icon": {
+   "id": "minecraft:clock",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"Часы машиниста\"}"
+   }
+  },
+  "title": "Машинист",
+  "description": "Место: Станция",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}
