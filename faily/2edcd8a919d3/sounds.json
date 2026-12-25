@@ -1,0 +1,220 @@
+{
+ "creak": {
+  "category": "block",
+  "sounds": [
+   {
+    "name": "zapoc:creak1",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "zapoc:creak2",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "zapoc:creak3",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "zapoc:creak4",
+    "attenuation_distance": 28
+   }
+  ]
+ },
+ "rumble": {
+  "category": "block",
+  "sounds": [
+   {
+    "name": "zapoc:rumble1",
+    "attenuation_distance": 36
+   },
+   {
+    "name": "zapoc:rumble2",
+    "attenuation_distance": 36
+   }
+  ]
+ },
+ "quiet": {
+  "category": "music",
+  "sounds": [
+   {
+    "name": "zapoc:quiet1",
+    "stream": true
+   },
+   {
+    "name": "zapoc:quiet2",
+    "stream": true
+   }
+  ]
+ },
+ "sirena": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:sirena",
+    "stream": true
+   }
+  ]
+ },
+ "vertolyot": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vertolyot",
+    "stream": false
+   }
+  ]
+ },
+ "bombery": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:bombery",
+    "stream": false
+   }
+  ]
+ },
+ "final": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:final",
+    "stream": true
+   }
+  ]
+ },
+ "vstup_muzyka": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vstup_muzyka",
+    "stream": true
+   }
+  ]
+ },
+ "vstup_konec": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vstup_konec",
+    "stream": true
+   }
+  ]
+ },
+ "vstup_gorod": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vstup_gorod",
+    "stream": true
+   }
+  ]
+ },
+ "vstup_motor": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vstup_motor",
+    "stream": false
+   }
+  ]
+ },
+ "vstup_noch": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vstup_noch",
+    "stream": true
+   }
+  ]
+ },
+ "vstup_kashel": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vstup_kashel",
+    "stream": false
+   }
+  ]
+ },
+ "vstup_vizg": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vstup_vizg",
+    "stream": false
+   }
+  ]
+ },
+ "vstup_udar": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vstup_udar",
+    "stream": false
+   }
+  ]
+ },
+ "vstup_vystrel": {
+  "category": "ambient",
+  "sounds": [
+   {
+    "name": "zapoc:vstup_vystrel",
+    "stream": false
+   }
+  ]
+ },
+ "vstup1": {
+  "category": "voice",
+  "sounds": [
+   {
+    "name": "zapoc:vstup1",
+    "stream": true
+   }
+  ]
+ },
+ "vstup2": {
+  "category": "voice",
+  "sounds": [
+   {
+    "name": "zapoc:vstup2",
+    "stream": true
+   }
+  ]
+ },
+ "vstup3": {
+  "category": "voice",
+  "sounds": [
+   {
+    "name": "zapoc:vstup3",
+    "stream": true
+   }
+  ]
+ },
+ "vstup4": {
+  "category": "voice",
+  "sounds": [
+   {
+    "name": "zapoc:vstup4",
+    "stream": true
+   }
+  ]
+ },
+ "vstup5": {
+  "category": "voice",
+  "sounds": [
+   {
+    "name": "zapoc:vstup5",
+    "stream": true
+   }
+  ]
+ },
+ "vstup6": {
+  "category": "voice",
+  "sounds": [
+   {
+    "name": "zapoc:vstup6",
+    "stream": true
+   }
+  ]
+ }
+}
