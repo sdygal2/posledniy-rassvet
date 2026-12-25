@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.40",
+"version": "5.41",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -12106,9 +12106,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "6ca3342e9902715978ebbc48eb71afdd6a40c3fb74ab3af9fe2ff1c7aaf89c978d7c6d2c6783d746b4e3e089582adc7324d6b17554686d5bde60f7da480c1780",
-"s": 2726963,
-"u": "faily/6ca3342e9902/zapoc_start-1.0.0.jar"
+"h": "786bd6a70012b4e1d4f44f32d548ad613e6d34663489247bbd874bb7192cecaa58466edecf99268fca79cd54c609da94eee5cb6a5fa76e528a3c14712eb5e288",
+"s": 2727277,
+"u": "faily/786bd6a70012/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -12935,6 +12935,15 @@
 }
 },
 "history": [
+{
+"version": "5.41",
+"date": "25 декабря 2026",
+"improved": [
+"Вторая глава: вместе с основным оружием теперь растёт и пистолет, у каждого класса свой.",
+"Штурмовик идёт от Glock 17 к Timeless .50, снайпер получает пистолеты с глушителем, а в конце крупный револьвер, пулемётчик автоматические пистолеты, медик лёгкие с большим магазином.",
+"Патроны к новым пистолетам выдают вместе с остальными, под каждый ствол."
+]
+},
 {
 "version": "5.40",
 "date": "25 декабря 2026",
