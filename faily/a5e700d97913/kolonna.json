@@ -1,0 +1,13 @@
+{
+ "name": "Две машины",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:chest_minecart",
+ "sortnum": 8,
+ "advancement": "zgl2:e14",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Довезли сырьё для вакцины до посёлка. В кузове трясло, стволы раскалились, груз цел."
+  }
+ ]
+}

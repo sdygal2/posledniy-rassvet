@@ -1,0 +1,13 @@
+{
+ "name": "Генерал Воронов",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:wither_skeleton_skull",
+ "sortnum": 13,
+ "advancement": "zgl2:e18",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Очередь пережидайте за столбом. Волну по полу перепрыгивайте. Заманите его в столб: он оглохнет. Держат его зелёные колбы."
+  }
+ ]
+}

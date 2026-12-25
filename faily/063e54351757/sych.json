@@ -1,0 +1,13 @@
+{
+ "name": "Сыч",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:spyglass",
+ "sortnum": 9,
+ "advancement": "zgl2:e15",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Лучший стрелок Воронова. Генерал обещал вылечить его дочь. В тайнике нашли форму чистильщиков."
+  }
+ ]
+}
