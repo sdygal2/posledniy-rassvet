@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.42",
+"version": "5.43",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -4533,9 +4533,9 @@
 "s": 1117
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/shahta.mcfunction": {
-"h": "e37c1cb11205fda60853d2c9e2e1e0a5b2cce08437608059c2251e13e5c903d8ea0d47c2c8083703f8d0760927369deab26c1bd9e53913b35c746cbd0e7bbec7",
-"s": 2045,
-"u": "faily/e37c1cb11205/shahta.mcfunction"
+"h": "58d172f5642a598e06372c109e5f0d33655b6aa0f6b8af0ff8a89de1c18d2afc49973bb03f34236621e453876a81e8e7f1463db20efa912e92f78c28f74aacd3",
+"s": 2901,
+"u": "faily/58d172f5642a/shahta.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/shahta_go.mcfunction": {
 "h": "b14a632c575924bdb4fab4c7d5119120c40acd6ffdc4ef6a2a83edaff96bc204854aec9db3dea4b191de207ae354ce6dcb4dfd3f3c196cf10207f8f814559d04",
@@ -4571,9 +4571,9 @@
 "s": 683
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/vyshka.mcfunction": {
-"h": "05d51372b12f8631e02840d8da41983c1a1af045fc10a5565377c4cc49606a5b0377ab958cef49b7700320e10447623ead72783db3fd367802519d01ec86ffca",
-"s": 1883,
-"u": "faily/05d51372b12f/vyshka.mcfunction"
+"h": "596f754a99dd853165c2fca22475d0cebef589bd3c95c90581ecf97953911ba0524780b3a69c7b918744c77173a13a69044607ad11f23915a1df54e28d730af3",
+"s": 2628,
+"u": "faily/596f754a99dd/vyshka.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/p30/h/vyshka_go.mcfunction": {
 "h": "0516c5271b29ef81ce52b00471ac907b982843e20223ad9007bf585febae6e58bc3c089b84c2493be1b893a9845a683ceed64bc594a020be40a3107a7e5b998c",
@@ -12122,9 +12122,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "365b269baabfa039e7ee9a4c5c47bb5505b6c7a1639431a5d81e1d4c9647d749a6dfc2ade60c5fcf06fc4fb06b2532365f0d31fd91757cba4b9cd68c5ebdc104",
-"s": 3402129,
-"u": "faily/365b269baabf/zapoc_start-1.0.0.jar"
+"h": "5e2cf3b4436da8e33a0fecdffd2195d95190ef61d16f279a0c2529856944a37bf750535abd54d2a53bccc7bc54a4833201c12078c98febd7a3c0748875859a4b",
+"s": 3402543,
+"u": "faily/5e2cf3b4436d/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -12980,6 +12980,17 @@
 }
 },
 "history": [
+{
+"version": "5.43",
+"date": "25 декабря 2026",
+"improved": [
+"Сборка подогнана под четверых: врагов там, где вчетвером было слишком легко, теперь больше.",
+"Операции второй главы: вчетвером расставленных врагов примерно на четверть больше.",
+"«Тихий лес» и «Чужая форма»: втроём и вчетвером добавляются часовые. В лесу их до 16 вместо 12, на аэродроме до 22 вместо 17.",
+"Первая глава, оборона вышки и шахты: одному и вдвоём как раньше, 15 и 18 зомби. Втроём 24 и 27, вчетвером 30 и 36.",
+"Мир сам подстраивается, если играть пришло больше людей, чем выбрали при создании. Команда больше не нужна."
+]
+},
 {
 "version": "5.42",
 "date": "25 декабря 2026",
