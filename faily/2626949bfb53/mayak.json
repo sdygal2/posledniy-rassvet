@@ -1,0 +1,13 @@
+{
+ "name": "Сгоревший Рассветный",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:lantern",
+ "sortnum": 3,
+ "advancement": "zgl2:e6",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Посёлок спит стоя, и будит его только шум. Мы нашли журнал и увели с колокольни живых."
+  }
+ ]
+}

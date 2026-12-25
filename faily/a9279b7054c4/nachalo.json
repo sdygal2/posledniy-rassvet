@@ -1,0 +1,13 @@
+{
+ "name": "База «Рубеж»",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:shield",
+ "sortnum": 0,
+ "advancement": "zgl2:e0",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Нас забрал майор Гранит. Теперь мы спецназ.$(br)$(br)Класс берут в оружейной, в шкафчике. Он навсегда, и в отряде каждый класс один."
+  }
+ ]
+}

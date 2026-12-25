@@ -1,0 +1,13 @@
+{
+ "name": "Приказ Воронова",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:paper",
+ "sortnum": 4,
+ "advancement": "zgl2:e8",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Генерал выпустил вирус нарочно. Посёлок Рассветный был испытанием на тридцать дней."
+  }
+ ]
+}

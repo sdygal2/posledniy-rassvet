@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.30",
+"version": "5.32",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -6839,6 +6839,18 @@
 "s": 83522,
 "u": "faily/f03d53659f4e/air.png"
 },
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/anya.kk": {
+"h": "732f16079676035ec2e58b1ccf31561d12e1c7294b1765b82ab97a8101240bf7073f20717beaecbc14ac8cb6d820e12fd78730a4f57c98413924c98b8af3cc27",
+"s": 16205,
+"u": "faily/732f16079676/anya.kk",
+"p": "5.32"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/anya.png": {
+"h": "4b14f4bee3c95a7c3fb36419e779fd99983a11801787753a21b790487ac9fc3de4b095994c6e6473fac7db49857105c1f44ff76346e2818a4ba38305bc43c4bc",
+"s": 59532,
+"u": "faily/4b14f4bee3c9/anya.png",
+"p": "5.32"
+},
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/bridge.kk": {
 "h": "e25a5f6346e5d3cc4f08272df66f70713c15279a737119b66c3afd0c2ddf7ce77ffe45fb2a48f6de5acd1ffd51aaf700936f9898c519f2eb86266bd23a9de37a",
 "s": 39863,
@@ -6955,6 +6967,18 @@
 "s": 66090,
 "u": "faily/0d9dd594e628/lager.png"
 },
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/lera.kk": {
+"h": "3ca305090bf9883abfebf0c5da1de0a2ad8039adad621206f39e52ca566bcb4d74d031985b1988cf18172f29f82d2cfa009ba5f610228a7c99c203e2be63b83a",
+"s": 19522,
+"u": "faily/3ca305090bf9/lera.kk",
+"p": "5.32"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/lera.png": {
+"h": "6d98e1b86cb60ae5b2b9ac9c0ff7e5aabc3fc9da7e3bae6b1d8718c35e7d29b920ef5eaa4e59406b91c195b91e11c3004121c7855a19d526eba80dfce14b297a",
+"s": 58791,
+"u": "faily/6d98e1b86cb6/lera.png",
+"p": "5.32"
+},
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/lieut.kk": {
 "h": "1d8e1dfb05e45acb31507c6c65771b6a7555369204af7a26140cdda849c389a43e2bc3683255b00161dd50a60aefa80276f71b29da026a7bc5df6b76526f6197",
 "s": 19648,
@@ -7044,6 +7068,18 @@
 "h": "5544be34f5918295e8ee4300a8193fad371c414263d630f5ac34f24bdd8dde30fe280c67d2c6f4393db61a2dbf18182548f339c00a13c06d45ff17abae28ac17",
 "s": 80977,
 "u": "faily/5544be34f591/stan.png"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/sveta.kk": {
+"h": "7040392a6295a669409470bce1866b033123217d17d73747038b1a27a166b93a652d283c2cd1d1c64410dc94aad85f046557e37fe55c950641906f3012daa5d9",
+"s": 18288,
+"u": "faily/7040392a6295/sveta.kk",
+"p": "5.32"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/sveta.png": {
+"h": "45da6a4f9c42524d733764896434f876d24fdf9851d31fbfab0eb3e4a90b72a17e95cfd4b1ba069e7ed0a828b3b31a621e593b3c7d36c9b21b96d2fa3fa18f67",
+"s": 66719,
+"u": "faily/45da6a4f9c42/sveta.png",
+"p": "5.32"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/teacher.kk": {
 "h": "92d390fd09c8f0d5c5f7ced98f4ec09285ff78465f13869a6b74048655f79dabc7261a47d1e07788418479469996073abc184770146df8c50ed9d34f9edaa7df",
@@ -11544,9 +11580,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "d29569b1475d0cfb2362d5d19d2fbf0ad5ae685d587b2a76b8e66a9716e5add55ec34830ace62ae8cc6a9d35c88c8742ed45b5ca3422774c1a7f2dc2f7a1392f",
-"s": 11326084,
-"u": "faily/d29569b1475d/zapoc_auto-1.0.0.jar"
+"h": "1ee302d289d4a0048c4d791a9344cae37bd5d9c136b99c9bbe04df00b0686b545ff686d7a15a3ee439e9ca1ccd5e46fd489ddaf496aa74fb5ca613ff650f86a4",
+"s": 13160717,
+"u": "faily/1ee302d289d4/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -11554,9 +11590,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "72efceeffa2e303923c57945f8505be5eedb4873ea523918d6d12371e04985a6a211ef9deab3a6560a5415b7f6e55055ad6daeccd3f543e9ef55dde564da45b6",
-"s": 1709016,
-"u": "faily/72efceeffa2e/zapoc_start-1.0.0.jar"
+"h": "d4e46756f8010a3344d00794b60fbe65ec4c076c8fe24d74e9e8137d42b1b509f8ac3166e011a781cbdfdd0e29cc6d9efa1da066a99b57c6155282939f61e998",
+"s": 2330306,
+"u": "faily/d4e46756f801/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -11960,16 +11996,16 @@
 "u": "faily/a2e51b151b1a/p4.json"
 },
 "patchouli_books/diary/en_us/entries/glava2/arhiv.json": {
-"h": "e2afbbb3a314e28a342f9ba06dfee3f19fed3da36296163b838d5da1daa36d99b2ee03ca0a3eec0941a032b7111175a825cd0caffddc83e288a434254a42996c",
+"h": "a514a9e9e63771008995357b45ad6e7af86c6e722eaed2fa6ec48ae6627c8559930b87c4f81191ecfd8fbab82d42d13b12b8c9370b033e5a779b55304d3e009e",
 "s": 368,
-"u": "faily/e2afbbb3a314/arhiv.json",
-"p": "5.25"
+"u": "faily/a514a9e9e637/arhiv.json",
+"p": "5.32"
 },
 "patchouli_books/diary/en_us/entries/glava2/eshelon.json": {
-"h": "e81da41b27bd80fe8478f3c826b817da7b840f5c5f5709e4bb92fcb3988e596b6e6bb724160c620984b01e60ba8064fe85eb29a55913ee935a627817c48a26ed",
-"s": 345,
-"u": "faily/e81da41b27bd/eshelon.json",
-"p": "5.25"
+"h": "ec30a687ad044deaeba809e101e9a2b591f2d3a010eab9c9598ccce7a8a8551dd1be75b5f60b872a3f9a48b121afae266b443cbe601735dc0e0d69c1c815e997",
+"s": 346,
+"u": "faily/ec30a687ad04/eshelon.json",
+"p": "5.32"
 },
 "patchouli_books/diary/en_us/entries/glava2/gospital.json": {
 "h": "0bcec593facdf0bdfd38918081c0890d1df4102ef16b5e2e5a8d8c2a9c8798999fe545674fe84461c222e92cdcad477dfb4814a8d93002d839edd77781dc7fb1",
@@ -11978,28 +12014,40 @@
 "p": "5.25"
 },
 "patchouli_books/diary/en_us/entries/glava2/lyudi.json": {
-"h": "cfc85707968f1ceb1f2082a47714b89461d5bfaaf3b8af3ad01ba5efe62b5ba2eaefd13878739070a856a8af1a65835dc119aebe3ec871f9b364c1ac6b9f1d7e",
+"h": "ffe47eb0adc1b46c5299da9c505a7874aa4588e7c9ed8c4e206006ecdaf68d1e39b9974aebb34f6beacd6a728b0a5cdfa6df7149da26de85cd0b34ff6a134650",
 "s": 509,
-"u": "faily/cfc85707968f/lyudi.json",
-"p": "5.25"
+"u": "faily/ffe47eb0adc1/lyudi.json",
+"p": "5.32"
+},
+"patchouli_books/diary/en_us/entries/glava2/mayak.json": {
+"h": "2626949bfb53bd51bb5cbc6e302e25cd3caed8ed550c890aa7b2ce23d2b8b8a7419b32e1d7aa392d4b7cbad8b4b986c525393519263ebc9624c45db527640fc0",
+"s": 380,
+"u": "faily/2626949bfb53/mayak.json",
+"p": "5.32"
 },
 "patchouli_books/diary/en_us/entries/glava2/nachalo.json": {
-"h": "ddc106ebbb774d1630254c4b82d08051f8510edfa9386cad2aa15853bb6c7d7242eca960f4924007b8230b3b5a4b2134ef89d58e009d37aed9fd6a56e2911550",
-"s": 454,
-"u": "faily/ddc106ebbb77/nachalo.json",
-"p": "5.25"
+"h": "a9279b7054c4bcf0f4cca3a73b00d2079c220a08be8f1c0fac4eec91ab36de9a461e47440804b5322506ac35d7d84036527bdd80858b0ee811a6f706b0c96379",
+"s": 438,
+"u": "faily/a9279b7054c4/nachalo.json",
+"p": "5.32"
+},
+"patchouli_books/diary/en_us/entries/glava2/oborona.json": {
+"h": "6de7b497283f066c89a73b381f26c5f3d588ea58f1c6c2c82598ee9a1db2b1c7cce8ae88dc0985f6f91a3aec34be1f893a5fbaeb940ee7f7572631271b780ae4",
+"s": 342,
+"u": "faily/6de7b497283f/oborona.json",
+"p": "5.32"
 },
 "patchouli_books/diary/en_us/entries/glava2/obyekt.json": {
-"h": "8bf100b83b9d128e34ea62f236aedc67be5449cfa4d0f70b9ebb13e48672cbfec76e85e5c410f2f1000079ebae9469dd00fe2a1bc0f771faf17ed7fb0568acb8",
+"h": "a7c3bd51a604a07c57e33a88c836c225400177fc4de648fd7db1c5c112feddb8961b5f801b1e4aa78a4320341609b14031c7b564c51939ce80c78afa95877713",
 "s": 384,
-"u": "faily/8bf100b83b9d/obyekt.json",
-"p": "5.25"
+"u": "faily/a7c3bd51a604/obyekt.json",
+"p": "5.32"
 },
 "patchouli_books/diary/en_us/entries/glava2/voronov.json": {
-"h": "bdc928ad138f3181015bab7637ead1e7b408259a344da317720795d53c0de34870de935b82e8e213e73267fe70b528eded8b8a40dd20c1a640ff3dd0d130f8de",
-"s": 452,
-"u": "faily/bdc928ad138f/voronov.json",
-"p": "5.25"
+"h": "a8e099840d8c163389c882670e581889a0cda529ef614e8629f9a2c16a3dc20a17567a3b5aabb5e5cd01056c3c570e1ab6538ce6681481843d6df32edaf25c4f",
+"s": 453,
+"u": "faily/a8e099840d8c/voronov.json",
+"p": "5.32"
 },
 "patchouli_books/diary/en_us/entries/glava2/vysotka.json": {
 "h": "bba346dc71a91f749d2f58421bdb24f6d08e908536d94b264ffe650964272410f3032f4ecce4bee4b04e705ca55703459cd6d20549d43bacca0766d263b95020",
@@ -12353,9 +12401,42 @@
 "h": "b49c55edb8ea0dc259d767b56b94af2ed461a389f6ec717f42b270f9255f3523ba60a0cb868ecca7d52125778acef5b8c4fa3545e2270b9359433a1b4cba54e9",
 "s": 984765,
 "u": "faily/b49c55edb8ea/paket.zip"
+},
+"5.32": {
+"h": "297160686bba2f180080ee7fe0e2f2df47d1d1974757b22945edc46277f909112e2cac4917cb314116c137a719697488539c10f3a5c48ead5211d2663f0c1a65",
+"s": 236110,
+"u": "faily/297160686bba/paket.zip"
 }
 },
 "history": [
+{
+"version": "5.32",
+"date": "24 декабря 2026",
+"added": [
+"Вторая глава длиннее примерно на треть. После госпиталя новая операция «Маяк»: сгоревший Рассветный, темно и мало патронов. Мёртвые спят стоя, выстрел будит всех вокруг.",
+"После эшелона новая миссия: ночная оборона базы. Воронов пригнал к воротам мертвецов, а за ними идут его люди. Гранит, лейтенант и рядовой стреляют рядом с вами.",
+"На базе новые короткие сцены и новые жители: Аня, Света и Лера. Любую сцену можно пропустить: все присели на секунду."
+],
+"improved": [
+"Оружейная: вместо плит на полу шкафчики. Подойдите к своему и присядьте. Класс остаётся навсегда, и двух одинаковых в отряде быть не может.",
+"Перед операциями в оружейной вас ждёт оружие получше: зашли, и оно уже ваше.",
+"Разговоры на базе заметно быстрее: следующая реплика идёт, как только договорили прошлую.",
+"Число врагов во второй главе теперь зависит и от сложности из меню, а не только от числа игроков.",
+"Начатая вторая глава продолжится. Класс нужно один раз выбрать заново, в шкафчике."
+]
+},
+{
+"version": "5.31",
+"date": "24 декабря 2026",
+"added": [
+"«Сюжет, 30 дней» теперь спрашивает, с какой главы начать: с первой, «Рассветный», или сразу со второй, «Спецназ». Для второй первую проходить не нужно.",
+"Если начать сразу со второй главы, после победы вы попадёте в посёлок со своим снаряжением отряда."
+],
+"fixed": [
+"Игра зависала на сохранении мира, если выйти во время второй главы, пока строится следующее место.",
+"Во время титров второй главы зомби больше не могут вас убить: защита держится минуту."
+]
+},
 {
 "version": "5.30",
 "date": "24 декабря 2026",
