@@ -1,0 +1,13 @@
+{
+ "name": "Крикун",
+ "category": "patchouli:beast",
+ "icon": "zapoc:textures/gui/ic/scream.png",
+ "sortnum": 1,
+ "advancement": "zstory:b/scream",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Зомби в красной каске. Криком зовёт всех зомби поблизости. Убейте его первым."
+  }
+ ]
+}
