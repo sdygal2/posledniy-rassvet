@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.34",
+"version": "5.35",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -11782,9 +11782,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "ec93cf2ce57e4c6720b30629944fdc6db1ace77bb77d84cfbba4cb95c4eceb8451881482f4b09c4fc6c8c1acd2a7af3585d8c252372bf90217b2e4329e412361",
-"s": 2657336,
-"u": "faily/ec93cf2ce57e/zapoc_start-1.0.0.jar"
+"h": "bbbb2d2f4c5b3f276be0780626c9aa993ae499e746970dd5aa8f745e67657480797c7bb7849fe32dc72615ff9faa6c7d6f064bdf2c311656377e7e86ff01e6e4",
+"s": 2657659,
+"u": "faily/bbbb2d2f4c5b/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -12606,6 +12606,14 @@
 }
 },
 "history": [
+{
+"version": "5.35",
+"date": "25 декабря 2026",
+"fixed": [
+"Вступление: пассажиры в автобусе больше не бегут на месте, а сидят и дремлют. Водитель держит руль, роняет голову и поднимает её уже зомби.",
+"Вступление: пропал пустой кадр в начале поездки, когда дальность прорисовки маленькая. Посреди ночи больше не мигает день."
+]
+},
 {
 "version": "5.34",
 "date": "25 декабря 2026",
