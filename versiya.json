@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.41",
+"version": "5.42",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -860,17 +860,27 @@
 "h": "76d3c6e7a14ba1388275b88120b2118c0adce0db5b20063dcb0ced6d29457039c8db83fc773cca48d15eac3a4dd01d80d3d8a493cfe14c669e7cf583fbd4efec",
 "s": 217
 },
+"config/paxi/datapacks/zapoc/data/zapoc/function/boss/hp.mcfunction": {
+"h": "4f412e7d23b07ea35dc72c1323205a7e4e8688fbd3ff1434d826da3113e4d302b5f178491d3c75d6c61567e790ed1869516214baba3fd77faf10f1ede7059a7a",
+"s": 97,
+"u": "faily/4f412e7d23b0/hp.mcfunction",
+"p": "5.42"
+},
 "config/paxi/datapacks/zapoc/data/zapoc/function/boss/idle.mcfunction": {
 "h": "5c70430291cd1615d8303e4d60583fa13f992ceebc80bbfcf6f1023cc93f9c24cb7ff68caa0528b77031d98470b6bf0e061472dd7fe8954a16abed300e6082cc",
 "s": 299
 },
 "config/paxi/datapacks/zapoc/data/zapoc/function/boss/init.mcfunction": {
-"h": "60ff893c0eecad52a4e3efd3b81970c1a40555450cb910abfb01bc03b11475861f061051e7e20fd7e965e0efa6a4adf494b5aaa64e2b956e00934a0a01552680",
-"s": 1494
+"h": "a8810e15499f3eba73c57f6efab44c9dfb79f71717a2e347ca8a80f39a7c11ed38fb7703e88c6f14568eede92c8c32fe680683300796244a925b76901312e539",
+"s": 1521,
+"u": "faily/a8810e15499f/init.mcfunction",
+"p": "5.42"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/function/boss/live.mcfunction": {
-"h": "9b179a2a3794d0608988733960fe66bb68d70345ae2577b6946ab5ec78081d46cf9b663d18ae60ca4eae80188f3963f8a053b20b09b72cede64fab8edf748578",
-"s": 1121
+"h": "0a81541a6426c2e1ac64e21b48162f4f0e5b2f60007d44795c901c7ec0ff27b13db2d682811d660bfe6fca01df771cdea04fa930335b33c50c4b57f2db4d13c4",
+"s": 1234,
+"u": "faily/0a81541a6426/live.mcfunction",
+"p": "5.42"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/function/boss/load.mcfunction": {
 "h": "9f54b5b3f37f1b76ad392dd7bcd3aace124ade43f88f4ce4093a48b7d138d340f97766854747902ea08491b011daed40cc20cf65ff7edfa7e094ea71b699bd36",
@@ -891,6 +901,12 @@
 "config/paxi/datapacks/zapoc/data/zapoc/function/boss/rocks.mcfunction": {
 "h": "be2a0150b729b883f8f3f1929d3816d1746fe737a1f9e5e915a74743b4c7949c3990537ec95644bef0b2f0511161c248b64a46640a265235e5564559075b4143",
 "s": 1220
+},
+"config/paxi/datapacks/zapoc/data/zapoc/function/boss/skolko.mcfunction": {
+"h": "95eb16b9c58121fa5a1c0ade82b54be4ec732a23aa6c6592b2b2b2873b4054883287c8eb11596f3159e18a4c54797c503f06edf4b6c9694af2ba1dc1ee19809b",
+"s": 1148,
+"u": "faily/95eb16b9c581/skolko.mcfunction",
+"p": "5.42"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/function/boss/spawn.mcfunction": {
 "h": "aa3b4995ee4f61e1d274fe200e0da9550c56ca54c1bbb6fc61236d1b2db2fbf69b54d4a3032e4a0832f61705806ec35b3ad97c5c9da15fdb62656bd7e5cb1d3e",
@@ -12096,9 +12112,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "2bf53077b293b3a238e587148e825d9f200265fcdd3df5e8efac6c2b6b87117c35301f2d99f0eb50212aa920bf3d26f223b299cc1ad2a6b6988875c7a5d71425",
-"s": 13668552,
-"u": "faily/2bf53077b293/zapoc_auto-1.0.0.jar"
+"h": "f0f0cad4efbe9ff5be6639fdd2d077cd66d4700a1772a2be05a984172079f433847f80a64a472e5f431b89e2969575b1f09311b5120c379c7e0bb68585581c88",
+"s": 16415687,
+"u": "faily/f0f0cad4efbe/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -12106,9 +12122,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "786bd6a70012b4e1d4f44f32d548ad613e6d34663489247bbd874bb7192cecaa58466edecf99268fca79cd54c609da94eee5cb6a5fa76e528a3c14712eb5e288",
-"s": 2727277,
-"u": "faily/786bd6a70012/zapoc_start-1.0.0.jar"
+"h": "365b269baabfa039e7ee9a4c5c47bb5505b6c7a1639431a5d81e1d4c9647d749a6dfc2ade60c5fcf06fc4fb06b2532365f0d31fd91757cba4b9cd68c5ebdc104",
+"s": 3402129,
+"u": "faily/365b269baabf/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -12511,6 +12527,12 @@
 "s": 365,
 "u": "faily/a2e51b151b1a/p4.json"
 },
+"patchouli_books/diary/en_us/entries/glava2/aerodrom.json": {
+"h": "0cc2b869ebf5ae98aa1f26c08ddede7d486d3930641a78e23cb748585c238a66e18f40f53cc1e3d3d7e1dd5de85453a319554351d043e41061a67a921865ba38",
+"s": 386,
+"u": "faily/0cc2b869ebf5/aerodrom.json",
+"p": "5.42"
+},
 "patchouli_books/diary/en_us/entries/glava2/arhiv.json": {
 "h": "a514a9e9e63771008995357b45ad6e7af86c6e722eaed2fa6ec48ae6627c8559930b87c4f81191ecfd8fbab82d42d13b12b8c9370b033e5a779b55304d3e009e",
 "s": 368,
@@ -12528,11 +12550,23 @@
 "s": 619,
 "u": "faily/60fb117f19bf/gospital.json"
 },
+"patchouli_books/diary/en_us/entries/glava2/kolonna.json": {
+"h": "a5e700d97913f37bf3a6e5d6af43dfb75cbb224575946a34a9404000278157116ce432fc7ec710437c03de76cf20ee8c0af9e56c2236bcf7cd6c6f9ed141b2a4",
+"s": 366,
+"u": "faily/a5e700d97913/kolonna.json",
+"p": "5.42"
+},
+"patchouli_books/diary/en_us/entries/glava2/les.json": {
+"h": "1602a804a129a9aa70bda38bca784f4de64f0d8471c50ea42c976c9ca11cae19af5687df38c37fd26862186b599d312980779ed1f208e9d0f22e1f5e80ee714c",
+"s": 372,
+"u": "faily/1602a804a129/les.json",
+"p": "5.42"
+},
 "patchouli_books/diary/en_us/entries/glava2/lyudi.json": {
-"h": "ffe47eb0adc1b46c5299da9c505a7874aa4588e7c9ed8c4e206006ecdaf68d1e39b9974aebb34f6beacd6a728b0a5cdfa6df7149da26de85cd0b34ff6a134650",
-"s": 509,
-"u": "faily/ffe47eb0adc1/lyudi.json",
-"p": "5.32"
+"h": "e033d84f4a9c66da2f1e0f4f5d05b14a216d1e77acc4c6fa8a55f592e2b603e8521c1eb2eb269150a0eb3eebcc0f2191121f075b64c00425046f8a3589747f40",
+"s": 510,
+"u": "faily/e033d84f4a9c/lyudi.json",
+"p": "5.42"
 },
 "patchouli_books/diary/en_us/entries/glava2/mayak.json": {
 "h": "2626949bfb53bd51bb5cbc6e302e25cd3caed8ed550c890aa7b2ce23d2b8b8a7419b32e1d7aa392d4b7cbad8b4b986c525393519263ebc9624c45db527640fc0",
@@ -12553,16 +12587,22 @@
 "p": "5.32"
 },
 "patchouli_books/diary/en_us/entries/glava2/obyekt.json": {
-"h": "a7c3bd51a604a07c57e33a88c836c225400177fc4de648fd7db1c5c112feddb8961b5f801b1e4aa78a4320341609b14031c7b564c51939ce80c78afa95877713",
-"s": 384,
-"u": "faily/a7c3bd51a604/obyekt.json",
-"p": "5.32"
+"h": "23097fd1188137747b2ec398b2c073d47a58e6e8e5732246b8599b1d1c2292af9906155ca48e56acd9a65cf58d8e050572c7e0ab56f43e918d918a94856a51fe",
+"s": 385,
+"u": "faily/23097fd11881/obyekt.json",
+"p": "5.42"
+},
+"patchouli_books/diary/en_us/entries/glava2/sych.json": {
+"h": "063e543517574fef78bb0b39506a198450272f9759605933c39ebf688d34cfaf7a5e52516d2edcaa2be7fdd1f631f534576d99140034a9a048e7c3412288e2da",
+"s": 368,
+"u": "faily/063e54351757/sych.json",
+"p": "5.42"
 },
 "patchouli_books/diary/en_us/entries/glava2/voronov.json": {
-"h": "a8e099840d8c163389c882670e581889a0cda529ef614e8629f9a2c16a3dc20a17567a3b5aabb5e5cd01056c3c570e1ab6538ce6681481843d6df32edaf25c4f",
-"s": 453,
-"u": "faily/a8e099840d8c/voronov.json",
-"p": "5.32"
+"h": "33fde8f279f1757a1587da3c6473db06247f0cf12193b3c35bdc50405fc266f6fe850231adbf50670516326ffda52171d35872e9a5ca465f66c863978068e23b",
+"s": 454,
+"u": "faily/33fde8f279f1/voronov.json",
+"p": "5.42"
 },
 "patchouli_books/diary/en_us/entries/glava2/vysotka.json": {
 "h": "bba346dc71a91f749d2f58421bdb24f6d08e908536d94b264ffe650964272410f3032f4ecce4bee4b04e705ca55703459cd6d20549d43bacca0766d263b95020",
@@ -12932,9 +12972,32 @@
 "h": "23fcf2a854f62286c574241a0ffcc9029b7246afcd5903bb35a45d03ace265c19d1acd7c44206703757d0920b32e96cab599ad5e32df290ab930bdbf0d5acb3d",
 "s": 1910353,
 "u": "faily/23fcf2a854f6/paket.zip"
+},
+"5.42": {
+"h": "e13cf6a05b7161d4ad81eac77ab299018aab3f53151d579a21b9903c2d6d56364fb82d29481e6e654d0e03c9d1e6f17737e5582c56791edab554082306b4e559",
+"s": 4688,
+"u": "faily/e13cf6a05b71/paket.zip"
 }
 },
 "history": [
+{
+"version": "5.42",
+"date": "25 декабря 2026",
+"added": [
+"Вторая глава стала вдвое длиннее: после обороны базы четыре новые операции. Идёт она теперь около двух часов.",
+"«Тихий лес»: ночной лагерь чистильщиков. Прячьтесь в высокой траве, обходите патрули, убирайте часовых ножом со спины. Заметили: поднимется тревога, но можно скрыться и продолжить.",
+"«Колонна»: едете в кузове грузовика за пулемётами и защищаете машину с грузом для вакцины.",
+"«Сыч»: один снайпер на весь заброшенный посёлок. Меняет место после выстрела, ставит чучела, раненый оставляет кровавый след.",
+"«Чужая форма»: аэродром генерала, вы в форме чистильщиков. Ходите шагом, держитесь подальше от офицеров.",
+"Генерал Воронов: отдельная арена под ракетной шахтой и новые атаки. Длинная очередь по лучу, гранаты веером, волна по полу, рывок, обвал потолка, огонь из пола, колбы, которые держат его живым."
+],
+"improved": [
+"Врежется генерал в столб: столб рухнет, а он на несколько секунд оглушён.",
+"Первая глава: финальная осада и Хозяин теперь зависят от числа игроков. В осаде 70 зомби на одного, 130 на двоих, 190 на троих, 250 на четверых. Здоровье Хозяина 320, 713, 1107 и 1500.",
+"Начатые миры продолжаются: новые операции идут сразу после обороны базы.",
+"Новые записи в дневнике и около ста озвученных реплик."
+]
+},
 {
 "version": "5.41",
 "date": "25 декабря 2026",

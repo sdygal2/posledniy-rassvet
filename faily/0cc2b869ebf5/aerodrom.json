@@ -1,0 +1,13 @@
+{
+ "name": "Чужая форма",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:leather_chestplate",
+ "sortnum": 10,
+ "advancement": "zgl2:e17",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ходили среди врагов в их форме. Зенитки молчат. Генерал колет себе что-то, пуск на рассвете."
+  }
+ ]
+}

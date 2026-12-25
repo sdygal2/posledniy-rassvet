@@ -1,0 +1,13 @@
+{
+ "name": "Ночь в лагере",
+ "category": "patchouli:glava2",
+ "icon": "minecraft:fern",
+ "sortnum": 7,
+ "advancement": "zgl2:e13",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Мы прошли лагерь чистильщиков так, что они нас не увидели. Вывели Егора, водителя колонны."
+  }
+ ]
+}
