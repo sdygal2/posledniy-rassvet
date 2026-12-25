@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.45",
+"version": "5.46",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -1266,71 +1266,90 @@
 "s": 3534
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_burnt.json": {
-"h": "02430c855cee8a5bb1a7560aaad4740653934dc18d91a658680d2bbe7a37dfebafc042710de1a203be6fb0c71dcd72c9e40077dce705a23a1aa698b2d0f6ca9d",
-"s": 17938,
-"u": "faily/02430c855cee/city_burnt.json"
+"h": "bd0ed9ed90972faab8ba4271c870d0fe61167d72762882e7f89bafb28262056f00aac8735b83fd66994cb8257cbe2d30cc7e37b42995fb8e4a9066569bac3264",
+"s": 16938,
+"u": "faily/bd0ed9ed9097/city_burnt.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_capital.json": {
-"h": "ef7a7f0ae2563eda3a146794b1f3ee52e45e91c0872705328ebf9ff88fefeaf80316f3f41ce72384391520ae3bd7f3821fd6c351bc735c51bd3fb1ba2f94d464",
-"s": 15104,
-"u": "faily/ef7a7f0ae256/city_capital.json"
+"h": "683f963e0a173c5bbbae59eafe1f110370fceef783c5e1585eeca8a064cfdb8fe5f9311208a3a4749cae4756d215661939809fc170bc9c1ce6a63b26e917cb59",
+"s": 14104,
+"u": "faily/683f963e0a17/city_capital.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_desert.json": {
-"h": "8a1efe111affdf69a98bb69c7a852a23f387751aaec09135d29f483bbbf44ea885ff3cd77205a6659911bd942dab249a4aa027697a9471ff379a394d12991aa7",
-"s": 14689,
-"u": "faily/8a1efe111aff/city_desert.json"
+"h": "22eec3e58d71b615d284536c0e9b26c083d2a8ccde93d3a5d0ea328b19151ae8d9d979a990a0807f4ed8ab1ebd0e3fd59ab1e735d5eeaec411a81ae0b6f31cc8",
+"s": 13282,
+"u": "faily/22eec3e58d71/city_desert.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_factory.json": {
-"h": "f48740a439ebabc39ac4e2dd2ad0dc1e527f31e5346765df86cb6f31c7610fa5aec7f239c4b231a43dc48bfeff6a686ba6b0c062e6b93dfdab9262ac0da8c128",
-"s": 8150
+"h": "883a68fed21ad0a72cbf5afa6cbca1af8759bf09a735228d66cfbab5e8c3d544621de83c47132fae5b6cc2c4e266be7994a3df66942890a38010697107bbc549",
+"s": 8151,
+"u": "faily/883a68fed21a/city_factory.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_green.json": {
 "h": "fe708e41df10f6a1b736be822881f8a2c7256506aaaa9d38b4960cbcd8def534cabad021bbc37c562fdc44f7f8baeda6e49423fa12551640e72e9a836bd1e61d",
 "s": 3825
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_port.json": {
-"h": "e33d817e8207a67af03bcb9586045aa3af4980f83ddc2a2b792ee02ffdecc5390466f9d1f362fc3110510950e64022607e05145ea347c3c28963206ccdacf407",
-"s": 13530,
-"u": "faily/e33d817e8207/city_port.json"
+"h": "315a999b5e005624019c155364158ec16d7f588d5860f0a021d8248f533868af7fdcceab14bb78d794de82b2d332511ed1ccde14e498c845e3c053a1918882f0",
+"s": 11716,
+"u": "faily/315a999b5e00/city_port.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_snow.json": {
-"h": "383bf19f70b7e07616a2febf28e06a32af8585a4e51515ed89a272aa8338c8fe4c0bc9c43eb768ba0dc7f451392435fa18e6bfef700d9c69779b9740dbf81d14",
-"s": 11359,
-"u": "faily/383bf19f70b7/city_snow.json"
+"h": "0bc1829016b19f01639c0c42bc447864527df6d27505b1d0c11176cfeb53763ff83b2c46868188cf5540cf2367c521fc00d09b328e91babc92a3f34d1e4a0c31",
+"s": 10359,
+"u": "faily/0bc1829016b1/city_snow.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/city_suburb.json": {
-"h": "ca8b6d963a2c0571d8b171b18025f157de79802e7f0866771bd10ed785bc4814c8ad136e335270ee0c9c15d704bb23043af599749baf650b7f0af8953ce340a7",
-"s": 10913,
-"u": "faily/ca8b6d963a2c/city_suburb.json"
+"h": "4cc6c8b0e64c246c44c9f60e80385b6b883e2260092a1c28bb53f1b7dcfd8a908de736107359f5f8f2728c19edc676c8e5a6e4791a9869827b26aebfe4a52692",
+"s": 9920,
+"u": "faily/4cc6c8b0e64c/city_suburb.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/elite.json": {
-"h": "29f035d32e9ea4d769b2ec2fb3829127672de195b2b36b859a540e0329f3d2ec873afe9df81686f4283842dee6390cfc5bdb9e5dff0c35b081fb009f41cacc66",
-"s": 45931,
-"u": "faily/29f035d32e9e/elite.json"
+"h": "430975c5dc697bd2a396a57595b0304e2690dcf172afdb2c13c02ac67e48b8cd0aa4134673fd2a1ebe099e51e878f39a07c107a2ed8b64056e7cd5ecc00ab99b",
+"s": 44381,
+"u": "faily/430975c5dc69/elite.json",
+"p": "5.46"
+},
+"config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/fridge.json": {
+"h": "2d48656997340664bec3cd05adf6d72b27557a48a0d44db0830fa3bfe6bcbd6a287d31a8a027fa63b5da403c54270e9314800550f2ff4d9fb62b72fc3c8ed122",
+"s": 3136,
+"u": "faily/2d4865699734/fridge.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/home.json": {
-"h": "2026b70e12ecf73d75de2ef0058b8f96e66ad9669d199420bc5d7a36cff7438f8c087368649c8a66e67d9a48776d8e016e4876165e52d3f79ad91299a9c83d77",
-"s": 12589,
-"u": "faily/2026b70e12ec/home.json"
+"h": "790fdb165be587fc9657f2db6e48878358ca21666afec6f682b0fb22b333cf5ea13a7fe24f9afe4cf15f411ccd327639347e2811c592d6e191331fdbba07ce5d",
+"s": 11522,
+"u": "faily/790fdb165be5/home.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/medical.json": {
 "h": "be49a9d19d7da612c71909a415e3699f088cfaa05b2d5c8fa34003e72997d8c9a6a6b2599033d951c7f7dd983d3a70fa7557ed28c4f73cc9832d1110bfe3dfc6",
 "s": 7642
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/military.json": {
-"h": "caebf6e1377f0f93ed8510da74df05ee4c759d0169cd8d6254f1fcf0328cdbb923d5ce48be8d2f71ef9d36e628ef30d9a832607dfe1413c1aafc615827854e4d",
-"s": 39215,
-"u": "faily/caebf6e1377f/military.json"
+"h": "09b0961b14e6d13e931be16685ee882740fa9cbe02986d8654889a6dd9ab0a61beb75e12a5ce3209517c8966ff0507cfbeeeacf6f690353e39c67db0d17730db",
+"s": 38664,
+"u": "faily/09b0961b14e6/military.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/police.json": {
-"h": "c914932969ab59460cf4db7d608df85ef0065e18b640cc751df0b7b4c7807b35defa361677adc8cafb88b75316877ae7865e920d146c169811cdbde311161bbd",
-"s": 16532,
-"u": "faily/c914932969ab/police.json"
+"h": "1c03e77de72f723170fc9957d9a6daa09ba0c8c67b20a180581622837a56e3e6fffb4829679fe37a6783a044b1f0e6d570e479fa259bba61befb2c9a5f00c6c6",
+"s": 15167,
+"u": "faily/1c03e77de72f/police.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/workshop.json": {
-"h": "2d746756cc1f7ef175587564d7f7eae86d34bb087632570af4d11485bf12480be0eb7e17361b1502eb5ceef622734784976306a3f6c22e9d0a1dc4fcaddec0b0",
-"s": 8384,
-"u": "faily/2d746756cc1f/workshop.json"
+"h": "82e69574cd4bf490fa496a1e0c9df75c0376373355837709625e181d05968d9a68de6ce4e446045657d5f08464c8e1014d62c9b539bcdb7a63f392b7e2c0e097",
+"s": 8385,
+"u": "faily/82e69574cd4b/workshop.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/part/a.json": {
 "h": "885b16ed1e5a41a6bcaf4fdd655b4e7c6313f23e247631633f3847ff2341a2def0650ee81128866f375946f26d603d6801face5ede5c248f1a472f1ddd36e849",
@@ -1545,23 +1564,26 @@
 "s": 756
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/bus.json": {
-"h": "08fa6e864d8d0d7645add981b88a2f416f42450ba7d4de75d2c29b58cfbcc8846df1cde56a7ac766de82c9e772c4586f3b68d6ff942b5a8804184deb28d6904d",
-"s": 4621,
-"u": "faily/08fa6e864d8d/bus.json"
+"h": "bd06ea8d1a9d8b3f9809212b5a7277d490c50d16488763ca84df8a008049fce3568c8be4811570f0b6d8c100b221ecc9614c6774b8eb388f7e2a1665946d717c",
+"s": 4353,
+"u": "faily/bd06ea8d1a9d/bus.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/car.json": {
-"h": "a272e777fc661e56437439d68aece6f38f66c2c3f9a234f3a3f500781d273a362bddcd9ff0e763dca287273de336fbe5fc186321f14b1349a71b06877f78c4d0",
-"s": 5209,
-"u": "faily/a272e777fc66/car.json"
+"h": "e328dfae90f5225d24186a44653fac47621c29c04f42fb1a2c496508afa30d93c30751a1c4a44cfcbb24560cc67aa224897bb44c65d9dd211974c49af4fdd8a0",
+"s": 4941,
+"u": "faily/e328dfae90f5/car.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/medic.json": {
 "h": "4270675b81b82847128048578dee5aea655273e7e63372563dd3de6d249ba035b98468bcdf7ff3324594dc3076e0dabf92505852de48eac84c7df5b07069134c",
 "s": 982
 },
 "config/paxi/datapacks/zapoc/data/zapoc_auto/loot_table/trunk/van.json": {
-"h": "31aad60cc1c0496ef5155e40b5655330ffe310d2651b08cc3ea4249049eacbc4987d2251a43e0b66787f5b2f74c9d3b42741e207906bce78baa373cff8c3919f",
-"s": 4594,
-"u": "faily/31aad60cc1c0/van.json"
+"h": "55c915884e693f65db06ad975084871028240c0e9c53dba6cba7c7b64cf4cb1182bbcca09abedad0975a4246b2de41cd7ba64061f10dfb5cd5135e2a3e415ed6",
+"s": 4326,
+"u": "faily/55c915884e69/van.json",
+"p": "5.46"
 },
 "config/paxi/datapacks/zapoc/pack.mcmeta": {
 "h": "d16fde37cfeab939e4ede87a813cca09e773e3bb2e9ced6f892bfce4c65e89b23c1f9710178cd2483373aa1ac0b2b64380b53021862640c7786cff3bdac51c78",
@@ -12158,9 +12180,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "180dbeb3f6fc863d11edea423d49fac065b9f1914ebce4340394bbeba460aa348fa2ca7e6b35b51fc46284528c68adb7f63b4408a56243bca8762112e355c689",
-"s": 8333655,
-"u": "faily/180dbeb3f6fc/zapoc_start-1.0.0.jar"
+"h": "1cae71e7f97704d96fb0ca862839576b11dac152b662dc6cf0dc81e32fefdf4048eba872605502591d7a6d1627393a38a29179c359507b4586338ffe9078fe68",
+"s": 8355673,
+"u": "faily/1cae71e7f977/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -13025,9 +13047,26 @@
 "h": "df9de34a436321eb4c752ee63658c1fc5e5ec83cd76cb652261b6e63c0d9d80f65d11eacaa86c64ad3204e625b57347ad14fc8d85dfee4866952e55d3048d0a7",
 "s": 5329,
 "u": "faily/df9de34a4363/paket.zip"
+},
+"5.46": {
+"h": "860605aecac308391723b4ef70d6c478b413a65309e252c8486b7dfb4ba09558bd5b008ac1e429453a392a21871ce55551424dfff4f9aae2f1649072cb4ac942",
+"s": 17649,
+"u": "faily/860605aecac3/paket.zip"
 }
 },
 "history": [
+{
+"version": "5.46",
+"date": "26 декабря 2026",
+"added": [
+"В домах появились холодильники с едой: в основном печёная картошка, ещё хлеб, мясо, вода, сгущёнка. Иногда попадается гнилое. Они есть и в уже начатом сюжете."
+],
+"improved": [
+"Из сундуков и багажников убраны луки, стрелы, светошумовые и дымовые гранаты и бумажный хлам.",
+"Еда из домашних сундуков переехала в холодильники, в сундуках осталось полезное. Вместо яблок и сырой картошки выпадает печёная.",
+"Меди стало намного больше: в домах, мастерских, у военных и в багажниках, а медная руда даёт вдвое больше."
+]
+},
 {
 "version": "5.45",
 "date": "25 декабря 2026",
