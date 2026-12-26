@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.47",
+"version": "5.48",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -12330,9 +12330,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "1cae71e7f97704d96fb0ca862839576b11dac152b662dc6cf0dc81e32fefdf4048eba872605502591d7a6d1627393a38a29179c359507b4586338ffe9078fe68",
-"s": 8355673,
-"u": "faily/1cae71e7f977/zapoc_start-1.0.0.jar"
+"h": "878f91277c6da69fba9c80b49147e49e83493ea86a378f574706d92c424e0d069c047c31925adde5e1e012ebbd30765f76aa48329cfd7dbbfb0ced0bc9170cc8",
+"s": 8355698,
+"u": "faily/878f91277c6d/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -13191,6 +13191,15 @@
 }
 },
 "history": [
+{
+"version": "5.48",
+"date": "26 декабря 2026",
+"added": [],
+"improved": [],
+"fixed": [
+"Четыре руки от первого лица: в прыжке на бегу, в паркуре и в транспорте с оружием в руках больше не появляется вторая пара рук."
+]
+},
 {
 "version": "5.47",
 "date": "26 декабря 2026",
