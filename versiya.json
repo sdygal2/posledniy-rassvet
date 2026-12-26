@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.50",
+"version": "5.51",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -12435,9 +12435,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "0ceb833e584c7670229a2709e9516bba54ff0b3d6b316c497bbf6111b377d1c129c85dbcd8483551598fb7ffa40befcf9703a3989e4cc5371516a3bc152abfbc",
-"s": 2137966,
-"u": "faily/0ceb833e584c/zapoc_start-1.0.0.jar"
+"h": "d987fcd4eaf634fe38a649abc7bdf1afee1eecc17d6d1d9ad4334e5769cbdeb5df9bbbf7320de284270063419e14f36b58465f46a50cde4c51be65e80e710d1c",
+"s": 2147236,
+"u": "faily/d987fcd4eaf6/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_start_data.jar": {
 "h": "1f366a643a17ef05541e0a7b53f5a1489c67f4faf90a1a7dc23a34affaf0b0c0df3dd87d94591161c3e50e8b165a6d6559c1a94ff74e2b4f61c7e677aaaae823",
@@ -13311,6 +13311,17 @@
 }
 },
 "history": [
+{
+"version": "5.51",
+"date": "26 декабря 2026",
+"added": [
+"После аварии во вступлении все приходят в себя с разбитой головой: на голове кровь (её видят друзья), а на схеме тела голова красная. Само не заживает: помогут бинт, аптечка или сон."
+],
+"improved": [],
+"fixed": [
+"Во время вступления меню по Esc было не видно за чёрным экраном, и нельзя было открыть мир для сети. Теперь меню видно всегда."
+]
+},
 {
 "version": "5.50",
 "date": "26 декабря 2026",
