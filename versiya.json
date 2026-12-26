@@ -18,6 +18,12 @@
 "h": "32eb792cbbae2a58fd510354a514a4cf7243d2dc0dca87eb67e0d41731d056b3289db8460505802ad2d89ad6167d65bf350a5459c0e57602fa7992334ac40618",
 "s": 3540
 },
+"config/bodycam-experimental.json": {
+"h": "1cf2b062b6841b63e24706486e87ffdc6140f57fd9412693df325e29b264dcd11b131bb169a2b137b69bbe006a32615cc5596873b64ffffcd90a3a8190bde0a9",
+"s": 1918,
+"u": "faily/1cf2b062b684/bodycam-experimental.json",
+"p": "5.51"
+},
 "config/carryon-client.toml": {
 "h": "d7f1045d72ecb40fdd9fdbc4ef3569f4b2183dbb820d9e1779dc53bf3eba2976c2b97a4b4fd6cc92f6d6851979116f02a1f8e0f89674e31fbfdbb26b8359c170",
 "s": 588
@@ -994,8 +1000,10 @@
 "s": 1004
 },
 "config/paxi/datapacks/zapoc/data/zapoc/function/collapse/decide.mcfunction": {
-"h": "5816ec41c65e30b80afdfeb7b47fc233993a510a428fea771c8dac53379b92f322a54cd5b3ac440c261a5a1d672e5324ac252af23c6bb488493ab57fd9fbd32f",
-"s": 427
+"h": "7aa50467de8dd463fe3bb21460414fef8e24bfa35a3948a133fe3adb94d7b5f9d018bbe61e1c494b44f79c1571fc7b83b7d60574487f6367ff5f55c3a3466def",
+"s": 427,
+"u": "faily/7aa50467de8d/decide.mcfunction",
+"p": "5.51"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/function/collapse/do.mcfunction": {
 "h": "05b62f61585c3ce6bdbb3c79c0efb1d6276b390ec6e3ba8d9f1ea792b81607a93cc6524b1e979e5668fe855cd23ca2420268286276d577307cf4c8e850a7346d",
@@ -12173,6 +12181,17 @@
 "s": 786009,
 "u": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar"
 },
+"mods/bodycam-neoforge-1.21.1-1.1.13.jar": {
+"h": "2c43629f9b77e534961920737f27e130c45249ef5c35ba78c32221c0d36286e6a0dd60d90f808e4094209a142b5ecd5a84ac684bf2ff51fb17306b8bbe73fdff",
+"s": 3602346,
+"u": "faily/2c43629f9b77/bodycam-neoforge-1.21.1-1.1.13.jar"
+},
+"mods/bodycam-tacz-realism-neoforge-1.21.1-1.3.5.jar": {
+"h": "8fc00f7771400a3c500635e7f412799b6e34c88c7051dafc2fbfc00e806ba2acfd2d7a13d985408511311a6bf4600534b364da85103abd5a403ddebfafb080bc",
+"s": 404179,
+"u": "faily/8fc00f777140/bodycam-tacz-realism-neoforge-1.21.1-1.3.5.jar",
+"p": "5.51"
+},
 "mods/carryon-neoforge-1.21.1-2.2.7.jar": {
 "h": "e8678d7793bb5fea30adbd4c55da3779734826852848a1277cd9d87cd3d2894047571e61a6975229da63008e361d2e73aa51ea96dd14266e2cb8c4cfc8cd5cc4",
 "s": 370951,
@@ -13308,6 +13327,11 @@
 "h": "55d7babdc8791a3b02233e47cfabafded0b4ca578b17f846f56b72357ab12bd9ba270ddca5b683616a860a9db1874fbcc67722d73015e24b0d08bb827e9dbc61",
 "s": 7861,
 "u": "faily/55d7babdc879/paket.zip"
+},
+"5.51": {
+"h": "0940683ef9c8f349d31dbeaeef4bd7ab69d82d5dc6b16eb0835606f6ab99e0296f5c9fbfe51f40a6d4abda3873e9633198b46dff537df6b81046d933d2696802",
+"s": 378530,
+"u": "faily/0940683ef9c8/paket.zip"
 }
 },
 "history": [
@@ -13316,9 +13340,12 @@
 "date": "26 декабря 2026",
 "added": [
 "После аварии во вступлении все приходят в себя с разбитой головой: на голове кровь (её видят друзья), а на схеме тела голова красная. Само не заживает: помогут бинт, аптечка или сон.",
-"Раны на теле: после удара на руках, ногах, груди или голове персонажа появляются ссадины, при сильном уроне кровь. Друзья это видят. Проходят после бинта или аптечки, сна или сами минут через пять."
+"Раны на теле: после удара на руках, ногах, груди или голове персонажа появляются ссадины, при сильном уроне кровь. Друзья это видят. Проходят после бинта или аптечки, сна или сами минут через пять.",
+"Body Cam для оружия TaCZ: вид как с камеры на груди. Оружие двигается отдельно от взгляда, камера плавно догоняет прицел, картинка покачивается. Настройки в игре: правый Shift."
 ],
-"improved": [],
+"improved": [
+"Обвалы потолка в зданиях случаются чаще: было в 20% новых зданий, стало в 50%."
+],
 "fixed": [
 "Во время вступления меню по Esc было не видно за чёрным экраном, и нельзя было открыть мир для сети. Теперь меню видно всегда."
 ]
