@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.51",
+"version": "5.52",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -12454,9 +12454,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "b7d65d7df555e5dc97607737d9c5790811cb33bbe8287d3bd24e3196039626162d94f319e7ef076b8a77df9b950331697042963829bcf9c8835d13f15bb02543",
-"s": 2162385,
-"u": "faily/b7d65d7df555/zapoc_start-1.0.0.jar"
+"h": "265f08c36e465ee8c1062fd90c5faeddc0d994dca6c00993b8ce83c3e7a3fa968e0f6c1370d1ce52850da3a86d6897bd62ccd34b12fa10224a33f5bfd42cb727",
+"s": 2165139,
+"u": "faily/265f08c36e46/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_start_data.jar": {
 "h": "1f366a643a17ef05541e0a7b53f5a1489c67f4faf90a1a7dc23a34affaf0b0c0df3dd87d94591161c3e50e8b165a6d6559c1a94ff74e2b4f61c7e677aaaae823",
@@ -13335,6 +13335,15 @@
 }
 },
 "history": [
+{
+"version": "5.52",
+"date": "26 декабря 2026",
+"added": [
+"Переключатель Body Cam: кнопка внизу слева в меню паузы (Esc). Каждый сам решает, играть с камерой или без, выбор запоминается. В «Управлении» можно назначить на это клавишу."
+],
+"improved": [],
+"fixed": []
+},
 {
 "version": "5.51",
 "date": "26 декабря 2026",
