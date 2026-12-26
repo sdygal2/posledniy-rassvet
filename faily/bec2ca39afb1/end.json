@@ -1,0 +1,22 @@
+{
+ "parent": "zstory:heart",
+ "display": {
+  "icon": {
+   "id": "minecraft:nether_star",
+   "count": 1
+  },
+  "title": "Последний рассвет",
+  "description": "Соберите четыре части и сварите вакцину у стойки для варки",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "rewards": {
+  "experience": 500
+ }
+}

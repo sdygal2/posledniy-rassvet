@@ -1,0 +1,23 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_model_data": 7701
+   }
+  },
+  "title": "14. Десять минут",
+  "description": "Глава дневника",
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "g": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "zstory:n/root"
+}
