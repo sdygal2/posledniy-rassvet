@@ -1,0 +1,93 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:wheat_seeds",
+   "count": 1
+  },
+  "title": "Первый росток",
+  "description": "Посадите семена",
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "wheat": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": [
+         "minecraft:wheat"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  "carrots": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": [
+         "minecraft:carrots"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  "potatoes": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": [
+         "minecraft:potatoes"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  "beetroots": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": [
+         "minecraft:beetroots"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "zstory:n/root",
+ "requirements": [
+  [
+   "wheat",
+   "carrots",
+   "potatoes",
+   "beetroots"
+  ]
+ ]
+}
