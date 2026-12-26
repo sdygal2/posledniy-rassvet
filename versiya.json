@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.53",
+"version": "5.54",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -7505,6 +7505,16 @@
 "s": 64056,
 "u": "faily/1a725fe93818/hosp.png"
 },
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/hozyain.kk": {
+"h": "701f4f82ce07579b4e344996d55abbacfa5d894c5952a9bb82415d6bd682569b5f6787570001729cb466c73e63a221958ec9368ebd8ee482b57e06388f2112d9",
+"s": 66427,
+"u": "faily/701f4f82ce07/hozyain.kk"
+},
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/hozyain.png": {
+"h": "721f5cb315cd4c873162b606bbbef46c0fb877f32e21c64335e12b394517b5a73e196ac27efe17d3f311a8e5ed82ef473c84b9938ce623234315d6c2de6cf70b",
+"s": 90652,
+"u": "faily/721f5cb315cd/hozyain.png"
+},
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/kukly/kim.kk": {
 "h": "bed8547b5d6031f614c7599a042701cf00430fc38a0352a32e10fccc7dbfbbe87dbe2b6ab2e20536637978bc17479418278966f8353df5e0e56b3f9e8e689db4",
 "s": 14129,
@@ -12453,9 +12463,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "1706dfeb1ae9005fc0757781fba31b281ac485c9ee19d7b8d9d318ea09fab83955f1a22aca240a6dd5ec708d30ffd6835cc9442ce9ff8a7c15675d484b4e293d",
-"s": 2168721,
-"u": "faily/1706dfeb1ae9/zapoc_start-1.0.0.jar"
+"h": "97d79eb6c4531125fb7ed74e4d4cc463aeaaeb0e40d3d1c97fda7cbf6d3949ce5891c99c9db0f91d0c92cce3fe982916867e1241358508ce400b9c1e0ce948e5",
+"s": 2168748,
+"u": "faily/97d79eb6c453/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_start_data.jar": {
 "h": "1f366a643a17ef05541e0a7b53f5a1489c67f4faf90a1a7dc23a34affaf0b0c0df3dd87d94591161c3e50e8b165a6d6559c1a94ff74e2b4f61c7e677aaaae823",
@@ -13334,6 +13344,15 @@
 }
 },
 "history": [
+{
+"version": "5.54",
+"date": "26 декабря 2026",
+"added": [
+"У Хозяина теперь своя модель: серый великан с раскрытой грудью и горящим сердцем, в остатках формы, со шприцами в спине и пожарным топором. Присмотритесь к нашивке и левой руке."
+],
+"improved": [],
+"fixed": []
+},
 {
 "version": "5.53",
 "date": "26 декабря 2026",
