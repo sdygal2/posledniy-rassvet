@@ -22,3 +22,4 @@ bossbar add zstory:hold {"text":"Держитесь"}
 bossbar set zstory:hold color yellow
 bossbar set zstory:hold visible false
 execute unless score #besk zrs matches 1 run schedule function zstory:second 1s replace
+function zstory:zach/load
