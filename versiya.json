@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.48",
+"version": "5.49",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -6698,20 +6698,28 @@
 "s": 857
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/container/crafting_table.png": {
-"h": "b6a88e60810a7fb9a857744b4c6aa49681887eeaeb2a891a6b78fae4dbb4877f445b12b035cf36e2eca3aa8c97cf68a7162c2da79aaf225a4eaabf79a8c74617",
-"s": 371091
+"h": "00cda4fd584e612a163cfab6367d1feaa329bfa58d07c367a3f41be4250b137d96962ff1b3e0865f3258cc0c788bf3e51759034432b0ab7b972762aeb2047c49",
+"s": 157520,
+"u": "faily/00cda4fd584e/crafting_table.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/container/generic_54.png": {
-"h": "f1bbc279e736746861a711158665bd418628658eea6f7ce90237f5c3d6a552613e12964cd790b27a6ff1a3404f7aa1fd0b6b780a4212eabea2910ad1904c712a",
-"s": 317111
+"h": "223ad39e35e08a0643b9af85b4f11c6790be1e3a5d01591b4ae597fd7a6d11f14a041bb09c5d1c98d54fada4f22b8c2625b4b2e4d76b335eb4bc804ede0ebea5",
+"s": 115777,
+"u": "faily/223ad39e35e0/generic_54.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/container/inventory.png": {
-"h": "36101ed8e03db1663ea7bd90588cb22978271faf67b070080a57bf41e13a7368ada6a8fa42ff4b7e800d3454d8437e43ea260fa1776690c25b4065baab4ef25c",
-"s": 319946
+"h": "e3a7d2358792ca106838e3f6942b7adddb2412278c95595862d0c60be4a5df5d9624d153f75d8006493b7ef7069fadbdd35a68fea6e511cb4b45265096c4e13d",
+"s": 125641,
+"u": "faily/e3a7d2358792/inventory.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/container/shulker_box.png": {
-"h": "37f9dab72e6da20756acd1153f387c44a38275f44a92f3c7c96cfffaba8cb14c8e2b120d7a730b72cb73a11599446fe0bb93655f3573f83b882f99b62f98c0cd",
-"s": 259011
+"h": "ad36366133ff3d58cbf408d0777eb9528cc27b4eb936cb1d2cee315746b508b629847b16a2bc9b82039846d69f47f88554f439c6421561554fdb647a77e17227",
+"s": 100778,
+"u": "faily/ad36366133ff/shulker_box.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/inworld_menu_background.png": {
 "h": "0afe4cbf811b0e2c3b11343f0a139a1b7a9aac5b4738f032ad714afcc20b494829494b5663693c7e006314d3e8d276a27b8ee7600413fa131b07f7385d2fbc57",
@@ -6910,8 +6918,10 @@
 "s": 1668
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/hud/hotbar.png": {
-"h": "e0a3144e273bed80c07d327101834dd25abe939ed07e3cd0a0cae0688fd5242d476ce3ffe5a9c39c7d39202985eaf33d60198e957077fcfb07c239fe25528d04",
-"s": 61528
+"h": "d95ccb54d7776e19a6095e120d1b63b18c552552b8c316d51f1c04b509ff1ce4028ba5d79184285a6b933ad4c414267904b6697bbd16db1daebf1ad21c8cee57",
+"s": 30888,
+"u": "faily/d95ccb54d777/hotbar.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png": {
 "h": "ee15eaabe7164e5d026984c44976c59218955d5063c338201aab9d8dec22638bf114b73e0f946294aa6d71103f5135aa8954d3c7b0cdbb8a334836879803b4d6",
@@ -6926,36 +6936,46 @@
 "s": 2968
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/toast/advancement.png": {
-"h": "7b83e6a9e32f39430a3a3a1b1fbbad277144bc4609c15e7b7a5b287a8ba3011dce3ca6af24b3e84d20e181be46257531b3fe57ee82ae90e78d21715257bc0337",
-"s": 70612
+"h": "2b15a75ea5c25706c6099e72a5424dc1968e1e09838dbbc5ce6aa5acfa9879ea367e25221bc13c3f83d84592fb14f06c89e9ae9026d1f3ee52ee1385ab42c45b",
+"s": 42601,
+"u": "faily/2b15a75ea5c2/advancement.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/button.png": {
-"h": "ef783a7bf953ca49947326659754ee2dfea113e12965e57224d1ae72f35a6c34752336d85cb2ef1ce1d04c14b1b2dd5e10cdcb0799bfdbad600d10dbe630840b",
-"s": 79938
+"h": "974a5968c476b7c1d451d5b7f4880285bc223d445923547eec58fe3f2878c33ab8ef5dae31f47daa70c26fe519cc917f13f4ce2ba5d0a83693244ae051ff61d6",
+"s": 37800,
+"u": "faily/974a5968c476/button.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta": {
 "h": "c1ddfc1254ea113acccc875e69d0b2657aec4718ac5bf1e3d7bd9880bc63c95b8eb181bf99234e4a33d9984848222aa7a165a7b15497300fa30b394fb617046b",
 "s": 85
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/button_disabled.png": {
-"h": "8d6d8963b221f86549a303dc7771b922cdb14f434d395a251db512f2fce146aa487550909bb6b7caa704ffc9029f22d74f0411e8655b5328839de0e3f1071ae5",
-"s": 64848
+"h": "9fcd047464a855a0a70d425a371974f68ae9759f955d70f64b7ad586b28dc0bbcaf90f2040d4622e3a705752dff6e63b7a340da0a6ba0b22baab45a83558c276",
+"s": 37896,
+"u": "faily/9fcd047464a8/button_disabled.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta": {
 "h": "c1ddfc1254ea113acccc875e69d0b2657aec4718ac5bf1e3d7bd9880bc63c95b8eb181bf99234e4a33d9984848222aa7a165a7b15497300fa30b394fb617046b",
 "s": 85
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png": {
-"h": "a0327c81973036dfa6a0a6426405d2b80f9a47e0e9e6625c394f6923dd0ff8cf7f56416a472094490f6f9d641a357bb7069ba46ae067a2e186a2641809791d8b",
-"s": 73591
+"h": "ad6e880107dbf6dce95c467bab59d64911044fa007641dc66d918d857dde8a46be744732934fa22704a55a4c462762a027a8a02cb500109aec697a12f45db0c9",
+"s": 39511,
+"u": "faily/ad6e880107db/button_highlighted.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png.mcmeta": {
 "h": "c1ddfc1254ea113acccc875e69d0b2657aec4718ac5bf1e3d7bd9880bc63c95b8eb181bf99234e4a33d9984848222aa7a165a7b15497300fa30b394fb617046b",
 "s": 85
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/slider.png": {
-"h": "eb2c61ce55c5e507e5695d58c419668e8dccb2e5b178858a4b1b26cf50881b3395dce2b95da81f7abb9ca16772734bcdbb565de2da3b0c11a5d002170e846862",
-"s": 63662
+"h": "1ab75d91cee2810cbe235dc352c8b91929f756949cbd42494c20c2b678e444d346f3e47d4e50c8489f295adaeb6448ba9607572ca16eeed34d8aa4413ddab924",
+"s": 36670,
+"u": "faily/1ab75d91cee2/slider.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/slider.png.mcmeta": {
 "h": "c1ddfc1254ea113acccc875e69d0b2657aec4718ac5bf1e3d7bd9880bc63c95b8eb181bf99234e4a33d9984848222aa7a165a7b15497300fa30b394fb617046b",
@@ -6978,68 +6998,92 @@
 "s": 83
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png": {
-"h": "ee59700273dd9c3080db3521966a8c4f3bc1de119159858b0449525c95023e7d76c849fc1f50ad227f12455b29e663e9b8353436154aef5e33f1c1456316f0dd",
-"s": 68503
+"h": "67c19a72117b419b537e3f62f0bec8d659253238ce39165848a6d16006ff9fefd1698641a86a7a308c910cfa2e67b05537213267c80ab2042090816f9055eac4",
+"s": 37327,
+"u": "faily/67c19a72117b/slider_highlighted.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png.mcmeta": {
 "h": "c1ddfc1254ea113acccc875e69d0b2657aec4718ac5bf1e3d7bd9880bc63c95b8eb181bf99234e4a33d9984848222aa7a165a7b15497300fa30b394fb617046b",
 "s": 85
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/text_field.png": {
-"h": "902edc0c3c2e3b89abc287c87bff55c14a7adab3e39437c6fa535e644174d309e9d78ceec758cf19fb295d21d749c00c26b12cb11cecddfdb5fba593474dccb6",
-"s": 35124
+"h": "637d724be2ae33bc823a6b3f9ce95dec98fd8db19162a509e6464fb4f92d5627ce5d0b093709185457da2584492048c03ffcf323ce5b57e7d6662447a642e959",
+"s": 19567,
+"u": "faily/637d724be2ae/text_field.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/text_field.png.mcmeta": {
 "h": "af2a02569e18f6775638d9f70907a8ce207c7428fca36085b893e109fd894d9647573f0b1eeab6011fc2e19779f9a09512b2765ec5f43d3fd4903bad981a37f4",
 "s": 85
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png": {
-"h": "cda018c7079dfce300552114fdf2ed9db8abb3edf4ef45da48dc8c777f2d2a8560bd91e0e0157ec01039f899425f842c08804e6cb2feb77ca315d65688e1cf9d",
-"s": 38607
+"h": "ecfb2f2a59d9dc6c5b8a1f7316617c73a00c5cb41f53b9bed3c063c76b7384e651117d245538055456c24b97cc0fe4443b0ed0ca3719cf00a00b61949fec1bf9",
+"s": 22788,
+"u": "faily/ecfb2f2a59d9/text_field_highlighted.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png.mcmeta": {
 "h": "af2a02569e18f6775638d9f70907a8ce207c7428fca36085b893e109fd894d9647573f0b1eeab6011fc2e19779f9a09512b2765ec5f43d3fd4903bad981a37f4",
 "s": 85
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/background/panorama_0.png": {
-"h": "4599cc5e1baa175474d165864c53186d9fe823e670c59677e07f55859a9da23618772010015e460c8f0bddb1a7d093495062efa6f54d9f5c8ef12bd5cac07b76",
-"s": 1342359
+"h": "dea6569ca582316f8b7fa5c0cb5e026985b53555208a8e7d17e099258cf8dd12f73d1df6295f582c9526d7c10fe0af1188f3cfbff6e871907112be9742618aea",
+"s": 521407,
+"u": "faily/dea6569ca582/panorama_0.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/background/panorama_1.png": {
-"h": "6d06f528f9ded0e3c4ed64e9a831acae3712d3629490483cffdad34dcba12411f758d8bacee6688c1228c25c8372e92168e81988f60c16ddaf4fc9db62900d9e",
-"s": 1340735
+"h": "7f7d96c33a2b07f05bbad048491f5adff1f4c2dbde2eb8c20a688cb80f5ff4d6e6e714ba012dbf03b0d6e8f271a4894273c874c80844e103d38f2f7f522f6d84",
+"s": 570869,
+"u": "faily/7f7d96c33a2b/panorama_1.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/background/panorama_2.png": {
-"h": "c4e7e27464357b483edefa303ddae3e014609ca30448111a62c677e3ced4238356c2d0ffb4970290862dfaa1f1f3672df260bfe67bd5a556f592453a28b08aba",
-"s": 1341025
+"h": "3170581f0d73b1ac01fdad62ce6c16f2d904fb153d1ee2b05aa8e0a16cd8b90b34cca2373b038863e815a8b7637c9c789876e4154a92c51569602c3cecbc59a5",
+"s": 677237,
+"u": "faily/3170581f0d73/panorama_2.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/background/panorama_3.png": {
-"h": "fcc4fd7722bd6d69fe3ce5ab84d04764ec27f061b694a5772f8338f4f6df18216feab8e5da173ba1189bd472cf38c3926873aabbe7e9819c9285dc0d6af0293f",
-"s": 1330580
+"h": "4772aba76724e984493431a3c3dec314c08fe5355a8f51eff36d968623f8fb0ad2f78588679c361778e1b0a60aeba8ea5867f4525c0fbb379d4d40e3bea0fdeb",
+"s": 613338,
+"u": "faily/4772aba76724/panorama_3.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/background/panorama_4.png": {
-"h": "1fa4cb648bf88ae630efe0cd3d57a145e44379ba024909ecba485946545885d66ef2a1f2a53e3b50c52d97146ecb11e538d4176cb3ec57b1b60be5814e0f10e7",
-"s": 1341522
+"h": "e5d8bc43b83dd88bf7f1e344a1620a6ba09ef48cb03729e18a688f0f0cd1880340062c3380bcb3fac6f0aa843bba6ef518598a6795218611ce250defc455b26f",
+"s": 766899,
+"u": "faily/e5d8bc43b83d/panorama_4.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/background/panorama_5.png": {
-"h": "2b4653fb3e1fa9afb4a717badf640be2e44407bfb6813bc76f50867113a7e62136e42d73d921f95409c477818efb6027f8970541d796c524d4d4157dd271333a",
-"s": 1314212
+"h": "e55b76bc9934750600c14a6bf2d3a484287868d430b3f2d2ab82e9c4ff76f9074670675575e37be6ce1b3054cf2afbb4d2283693fe1e7f8acdc55162b20ef907",
+"s": 694490,
+"u": "faily/e55b76bc9934/panorama_5.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/background/panorama_overlay.png": {
 "h": "384fd36682ca15c4635858e051700fcef508e9344a678b7b07ce81707c72ddc490ea88852922d989eb41d78ea65fbbcfd3d357f2e7c0feffa69772752b3eacd1",
 "s": 402
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/edition.png": {
-"h": "7644b2d5d58a1b745e02544e2f8e1f344103a9e4ce666a3b8e799e812b9234312565dcb996142ed468cd6ca7c41d94e24b8d16141523433e5d5cb6c5e5a17107",
-"s": 66641
+"h": "d2906e78d2eb9d57c0d1fbede15f9a0c67efed8564e4755df1581621975872151d4b9253d822494bf2406d212236ab566936bac6a3760798030dcf774a29e0c3",
+"s": 24596,
+"u": "faily/d2906e78d2eb/edition.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/minceraft.png": {
-"h": "202c937d16411bed6d659da04fe99cf32909250c8d1bc994ea4983ba847cb4904d855356058104eb9fb368c15bcd8769481561bd2b615e0fc107b3f55b9c2b47",
-"s": 867703
+"h": "4dc73746320ff7c9a614a99ca031baf6eb49dd3199723f352a07e397c8674977787237876ae15f8ff7439ac122c1d2fa82259f83b044d28efe243293c9a53e3a",
+"s": 182332,
+"u": "faily/4dc73746320f/minceraft.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/minecraft/textures/gui/title/minecraft.png": {
-"h": "202c937d16411bed6d659da04fe99cf32909250c8d1bc994ea4983ba847cb4904d855356058104eb9fb368c15bcd8769481561bd2b615e0fc107b3f55b9c2b47",
-"s": 867703
+"h": "4dc73746320ff7c9a614a99ca031baf6eb49dd3199723f352a07e397c8674977787237876ae15f8ff7439ac122c1d2fa82259f83b044d28efe243293c9a53e3a",
+"s": 182332,
+"u": "faily/4dc73746320f/minecraft.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/patchouli/lang/ru_ru.json": {
 "h": "17c5684ddc75f931d190a5ea52dc15baa36eca0862ebcc9eb04abb28993d83c44da1ff73afea6d595d0fa682ad60aa8621da611cb85527ca27b0e0f2fa7cf083",
@@ -8167,16 +8211,20 @@
 "p": "5.25"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/diary.png": {
-"h": "3bb6cc3431ccc61afacc7034e0e243dd95871c3867add8ac17543e297dd70ec39535d72eb9d57ff6ebca226c6196ed53575b15ad07e9564cfc18c0a0bcfc995e",
-"s": 1244806
+"h": "24366500c8af88b95d5306eee42209747f64a065079cf09e77a177b1e5f7d27863655759de7f3b0ceeb0912d489d48aa4c82291f63fa5ca2ea1b4b88e4b2c908",
+"s": 419725,
+"u": "faily/24366500c8af/diary.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/diary_craft.png": {
 "h": "98e77cca12a626e2f1c3d515cca1ff1c653bd43a48a89fa94bde524c2b392fefbdd484a6bcd95598644c4c41500c9a8c772a60ccdf23364a43dd848cbd30cd89",
 "s": 11398
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/diary_fill.png": {
-"h": "592f9d70090eb0c27dfc196a51821ab0887b8135e48f8ed0cae0a8e0b186c76c660281c1688a853016f9b786fe6a0113c3ce38598e5b0773d20830fc93e1feb9",
-"s": 31890
+"h": "4c909994937073dd9c44fd3afd2a9b75fe1209c392285a59268c2feeb92f0ccb658930d8dcaf99155d7ff1855c479a3f798d4fc86ab6b34a7c4e429009e74c6f",
+"s": 14717,
+"u": "faily/4c9099949370/diary_fill.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/gui/fon/aerodrom.jpg": {
 "h": "8510e6809a05158d8f5adcee8132d4b632407b17728fb7c8cd5d303bfbab379c2f841a7afd1c1d67cc066da840e38f7af27d9984161f3339c52c6b94d018400f",
@@ -8523,116 +8571,165 @@
 "s": 114
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/boss.png": {
-"h": "7db1a132d873fe2764de96dee8484efef6e862f1854cef76eb7e3e47c4901325403ae38fbbedd35c41b516966e6274fa45a836d0264fa32a6c5552463dd0c2ef",
-"s": 963169
+"h": "a8e931b58bbd8af7b6137706529ab8f0e59bac27195a8782772598b0635d61fc520623bfd80ab55f784de6cd11f11ca1f5317a0cac58a109f6d94389ea4e7c9c",
+"s": 221662,
+"u": "faily/a8e931b58bbd/boss.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/city.png": {
-"h": "724ba5d2427715316ce8b72474e180073e1b9d2358920cc0e946f748f9bf5a01a8c3c1eecdbcb740469a03ee6e8b601ae2ee46eb51cf2ba54c155f1a50282478",
-"s": 1064251
+"h": "cefca4ce04bad525c4f52d96cecd37ee9dba85af5114ef0de7e81a73fbdf531e19775db5a288253d89536a75e48ee72a2593a7efa1aef9ba3f72d1e920c3eba9",
+"s": 245734,
+"u": "faily/cefca4ce04ba/city.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/collapse.png": {
-"h": "9a01b1b1944fb18f3266c33fc464633704f6aeb77498b5bf5d25cf361c66343a3506f34b8a4276338c33c273214fed6b18d6867b96fc9cf82734f8092e34a0fb",
-"s": 957875
+"h": "469373f4f67e0f781b297aeed74425cbc3b3a113d96f74ee01cfb1d871029750ff519eede69a369541aba0c7e23dbfe36748a2681477ef115305005aa5d1e3aa",
+"s": 248456,
+"u": "faily/469373f4f67e/collapse.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_air.png": {
-"h": "f707f7a6dff132df3dc6fb2791a32a1fd898d2ae73797796ade08dc96e3a6dd01466e86e736ad00c2db159ac8f8290f17ce606e4453c686acc5aece52538f106",
-"s": 927722
+"h": "9ef2001cfdf8af817e45e068889654ca1da0149d656baae30a551066f52ed156117ad2be0e2e48b4dc8ff7b97429c1cf936720d1e5993b447c6c8f89b5476f87",
+"s": 357507,
+"u": "faily/9ef2001cfdf8/ct_air.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_bridge.png": {
-"h": "30799390a5fb5a4593498341870f04a7d21c877f3b45150ca7664b3fc00983407f60e0d1d0e4b3202ad79c601fdaaf7bf5b42ebe7b49c4d0e58dd18931dfd152",
-"s": 919523
+"h": "5487c49935163c1e2a237a1b35a20dbae35f0c65c3de5896daf24dd5a46fd5e99f89a4d9f06f0bb83ec5d43126372bacb79cdb447db27d15ad41be3898e573bd",
+"s": 381142,
+"u": "faily/5487c4993516/ct_bridge.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_cerk.png": {
-"h": "079bd08b660a6201cd7f994f8050878d23d9e3ba9623da762af34455d343b8746b05d65e3ad152206549b13e797f8f33a7b6e3b13904bae7006ccd1cccd6bc9c",
-"s": 860755
+"h": "ec09421e25fa69178cf645b99be613b7262b77b627ae54cc5cf2ee341dd597f1782d67b05f66478a0b511183d4b523c9dbeca939f1b76b4e0b2ea89f60c3c531",
+"s": 306247,
+"u": "faily/ec09421e25fa/ct_cerk.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_dk.png": {
-"h": "6478a1d0df0b6694b678407f0a07c341a76f4f0e6fa4fb057f2f322694c3f390747f01b88b1f0b09bca92f70cd91b568ed4046b6c22f410aca03a46ae42ccd5c",
-"s": 914154
+"h": "83744767e4c99118388872ccaedcd1030903a00d148ad4dc66f5353fc9739b2d60b4bb1c6ae92f45f2467ec1d9ceb6b3c2dc8d1d98719fd33f5366520b72e289",
+"s": 335943,
+"u": "faily/83744767e4c9/ct_dk.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_dom.png": {
-"h": "a6da3e45368db6572394a0046fe4944dacd77f2b34f74c671cb87c4d370eec7838d11a3f6609c660d9dc683d4dca760127c91be9aa4fdfb5c377c0575f45fbe2",
-"s": 983117
+"h": "6f1ed9f9355b40c1687cf2f8fc213267ac2cf1ffe7ea11656d582fcd8141713566f359b841150c2979c82e3cd26845b286ee4200a97d6a006da342904ff6657e",
+"s": 365704,
+"u": "faily/6f1ed9f9355b/ct_dom.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_gorot.png": {
-"h": "eda5764fd4ce6fcb41291df5983f6ae4f3f37aa3e5722f44c0e8b9a42140d04e4194b192bb070c83621aeacd4c713e99c1a0dec6940120226347c3d6b416c5ad",
-"s": 893504
+"h": "0b0f6e41ae9223bbd32bb6c5b3658b95ebbc7308f3da25dc6ff9d673ef13aa056b13708c7bb1ef88a234ac1f1251f148fbae2c69be8c444f83205743bf6448ca",
+"s": 331842,
+"u": "faily/0b0f6e41ae92/ct_gorot.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_hosp.png": {
-"h": "6cc98516ed76e0499cf65eb6ff25f87b00f0bbbaaf1b40d0c2df8924853ffa16460e021133001d696da57bc92f7e55a0d924b1884f60b6821d288b7225b5cd8f",
-"s": 975181
+"h": "67df10981e016f5852b7887f89455a30aaeec4ae46b91de9fccffad313ea28a0e8c394f237b1f7de8624bd7bd8c2b004d327a837bfb0cefcd6fbcee961a03165",
+"s": 365312,
+"u": "faily/67df10981e01/ct_hosp.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_kpp.png": {
-"h": "44f818a5bd3a5d72466e98da013b2fd51a009b66f6cd9804f984ead0c105eb656738be633e5b9bd276de146053e6aa3ee975a7ef7a8f492815754bd3b2e42867",
-"s": 997688
+"h": "deec3a202c2ce3c6890029cd3acb3de6f8d5e8c7a307d1cad96da283b75870aff0ece4c8ce880a86f37cc227b3f0f0b895d49a144d5f409c6ca78f9c15a5b6fb",
+"s": 355631,
+"u": "faily/deec3a202c2c/ct_kpp.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_lager.png": {
-"h": "a99df3bf99a27fdf3ba5827f759de7e2cbaa14ddc9f6070e710bb6f61ca0fb79fee3d413ffa6900cae260e7621ee15c2330a73f1c6c7771f39d2eafde39f6c21",
-"s": 955460
+"h": "9ef3e2eb58c3aa37138058bb220f19a7e284541c8298d4e988d214ea48ca5b58e5419c5edf35f9fb607d108c39b13dd44e4778f8919bfe6e0a4a40fd27a64447",
+"s": 358323,
+"u": "faily/9ef3e2eb58c3/ct_lager.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_pila.png": {
-"h": "c55a87843fec907c09d5e155b5250c3055a1738ee87e2ec155dcc331cd73bd09d07e5b30c63f94eb72dcd472a49be87c10b28a608adef5fbf3ca5e20c4f59984",
-"s": 954694
+"h": "0ed4cbc309069e36a4b024dbc3893108129d38e497c70dc99a4712b222e2b8b80a75504d6797f172d7d11494e99052455cf4692490c5d944328f294f262c03e6",
+"s": 360156,
+"u": "faily/0ed4cbc30906/ct_pila.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_school.png": {
-"h": "a2ef283fff2e8e3be844d8555888591c4151f3ffc35e3ea341446a8cf09150f5bbdae69cf3c54777af5f6111e00ae72c3cfec335d17b58af0fda0eab756aa681",
-"s": 932921
+"h": "17f56ab5afd7a72a74c92d4a0fd6a90ffcd79fa7e39971dedce791ccd7666ae6f1bb276de7e5f4943c23489db8b5145f3704676ef96a742c23bdd29554211e68",
+"s": 354355,
+"u": "faily/17f56ab5afd7/ct_school.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_shahta.png": {
-"h": "083d422a579ee20bed844298f5697588876176979fef096ec46d5562fd8178f85e6bb8295ff0377ca5298aa082653855a3c4bfa78be303576a3098d1bbd6327b",
-"s": 1141676
+"h": "f21330112733b476cd2d43430fd3b555dfee1e79db0806d66a1e9067c241ee4255acd24726767c87d97b81e50035765e6cb570f538ca0e2bdefd42f63c43dcec",
+"s": 458610,
+"u": "faily/f21330112733/ct_shahta.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_stan.png": {
-"h": "4d17a3f65f885e582d51bfd9e6a85bfe1b75be472469aec990e76b6bf35e2c1bff9d81168282dfa64d522a028581220773c5125e848dbfb3cf7eacf2ba5de6b7",
-"s": 917995
+"h": "4de5da2cd4666bef30a18ad0352411fdd0d6fa4aae0ed55bc5cd6f74909b8343732ea7ee3f6220b4a94784aa93c8d0345782f594f5f77070273d360fc7a2c227",
+"s": 333065,
+"u": "faily/4de5da2cd466/ct_stan.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/ct_vyshka.png": {
-"h": "0fb24e1ffe6bee6ae918ddb3f444db8817918676cfcaf00a5faae811b8e6c5e363603e20c637a99600f390f02352de54d40dc710c90d7a8e558f8d72cc1a7656",
-"s": 882409
+"h": "288701dcb0c28d8db1a39affd942178d067766b5aae91a4241025cce972638403c90bbdb38f9b6e0eb0ec8cfc99c60a565721fe55cae4ad1e4f85b1df891fabd",
+"s": 328804,
+"u": "faily/288701dcb0c2/ct_vyshka.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/dawn.png": {
-"h": "140df8d7bb1e4ccd3bc5df6c5969eefcfdbe3c45fead61cc0470a7a57cee62497fd52af44d8d12682fc3f894e34f6dfd529274c05b75141f1b4050c5394089f6",
-"s": 983420
+"h": "093908326c6eaf184ab5b0cd636875d1b0b6e4e5206820ec6c0d5623467b5d7cf7f8c3dcf3b926b3adcf488da7c0b33210d7e58e57b379455cf137fe03a5e03f",
+"s": 228589,
+"u": "faily/093908326c6e/dawn.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/home.png": {
-"h": "f9b209716ec51edc317733295b0e8de403962bc3c4c1b93b6f67451532f91b2cb07deac3b7cbf97c7b84c356a8dcc3f372359feebaf5132630081b2fec77adb1",
-"s": 983207
+"h": "53452fb5d77fd39ca073f708429b2a72726d6caa9d156d0893b80125cce8457974b08779ef240dfe81b040d49ac77c2da57724a168bc11928c0dcecca7f891ae",
+"s": 259419,
+"u": "faily/53452fb5d77f/home.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/horde.png": {
-"h": "83a98b4c1ddbe0c5bb3f8e383411122cfdde9300d5cb352e066476524166284fe58b1f6de4aa901d8682628abf0fcb51291f85f6c2948f7e2c3bbc373c72a21a",
-"s": 1137488
+"h": "2931ae2ee547dede4864216a6c9bb8a3e9115287caaeb6618616e2db4978aacb9c1ba7b43a3f69f1814d40bbcee71362f8c6f4d87d68db7d87739372cfc0a23c",
+"s": 276950,
+"u": "faily/2931ae2ee547/horde.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/quiet.png": {
-"h": "09bf0ca4f8981ede01c2bb74195987b686e714da7ac99de127fff061e2e3f0edfe80d5082d3a883e3617ce5a90555c198d83521d5351260ffa953d0bddc56342",
-"s": 1025402
+"h": "8e9e61278a9bf2a928222bbb342348663e0aa2e46a888ed62f06ddc341661e277f68fb44d0029a8643bac710d2122e641945f883d646a76e33cd852dd16b3319",
+"s": 242681,
+"u": "faily/8e9e61278a9b/quiet.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/radio.png": {
-"h": "9eb6d0f0d02d4e819087edfb92b15c5b8e46d3775dbc98c19bb787f1863216b295f3c8df6ae84f3159f64885a8aa9f9fd95f4fc9628e77891b279ebb4e541afa",
-"s": 1073258
+"h": "60aca9cc1340dd4e47b4c97db4589c249cb0f596915104c3bccd5c0f21c374385c5982ca2c4699b3bb7909f2dc261f7d2e24bbb471dde8b034360d9c221204cc",
+"s": 314941,
+"u": "faily/60aca9cc1340/radio.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/road.png": {
-"h": "eb346e10dffd17848649a5f5498085248c6d88dc8043bd6dfd1cfa6100a9202aa49d1256c798e3769d5d6016ed0e3e9ab799d09e447f403762385cbf08ee2cd6",
-"s": 882104
+"h": "8239bd5c81734028a9cc097ba1d1cc47e8c6c763e1d810b040f1a49b3780d36f335771d32ba7c28335aa990410b2c8cb95772d9d89c2290063e5da73082299eb",
+"s": 211826,
+"u": "faily/8239bd5c8173/road.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/pic/vaccine.png": {
-"h": "f536d77a8ce932cb395b73d0ee61587cd0ae6d73df08835fd7d8415025a7bd66390f4e3b7abda09f802a37bbb852b27ddeae8c119da4fcbc93046a2ed7dc078b",
-"s": 1101825
+"h": "64336c5f7c49e5690637dfc985858d91fc0ad82ce120ab8583eb388912b7b4d3b5919681535b820dd8ebac8ddec7284b2f7b758006643aeca4edf1308ed4048d",
+"s": 301012,
+"u": "faily/64336c5f7c49/vaccine.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/scena/dym.png": {
-"h": "36f01118816a7fa70f2930f64a333a01d204d30157a348bf4d672e42cc3a372c93e067221c80a9eeadccf00e22456db70b5f2da5ac0aa6613146ae0ef86fbc52",
-"s": 135671,
-"u": "faily/36f01118816a/dym.png",
-"p": "5.25"
+"h": "c2bdfd33a5549e50f6f977ac7591e6aa959ebc268be0743b978e6b89b43af1f7a535600dcb329165b913ddad373999479f862063a0eabcfc1d894cd7930b5d4f",
+"s": 63407,
+"u": "faily/c2bdfd33a554/dym.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/scena/plamya.png": {
-"h": "ab2aea4e8827d1b7bacd44c58e3e3494cbf568239cec0180de6d33008c096d162fb61ede0debd91f642a2df377aa4fdace76c547011afb17e89ce587a3975379",
-"s": 3651046,
-"u": "faily/ab2aea4e8827/plamya.png"
+"h": "f3678662278d7b2cd8fcd5f198bbbf4baa565af9600df34ac6574544ad3b0a13c75a60d7a2353a8ae8977336de667d20c5c382944667f88d95a11db77b75ec12",
+"s": 1140605,
+"u": "faily/f3678662278d/plamya.png"
 },
 "config/paxi/resourcepacks/zapoc_ui/assets/zapoc/textures/scena/vzryv.png": {
-"h": "563c7c1523464bb31ad163e1042a90dfc4172256ca0aba7c008954e9124f02fe33d6efa6ae363046cd4b5294085ee61db0d40dab9e355cc754cc37c97d36a6e7",
-"s": 1094873,
-"u": "faily/563c7c152346/vzryv.png"
+"h": "8f95db5194d810159daae8ae172ccacd9ea911a73c71b0c252062e0aedac80b5de36bbe3850edcfb49ee0a76d796740848537b1ec890df6253d076070a75f811",
+"s": 365443,
+"u": "faily/8f95db5194d8/vzryv.png",
+"p": "5.49"
 },
 "config/paxi/resourcepacks/zapoc_ui/pack.mcmeta": {
 "h": "402be808e1e8e0727fd7382148def9d82d69e9804ecd912213c6a140d8be4ed1bbb66a1fa83308036aabfff53a5e48b97d8a5de89f46a4f45767e58af52dc00e",
@@ -8651,8 +8748,10 @@
 "s": 1392
 },
 "config/simplebackups-common.toml": {
-"h": "37267e444ed5a45504348fbebe356e41dff9e72f227d6acb9634e89e44d6d12ab48922bb151bf77b229a8c2e23825b6dd9b74c3d4a30f44b7fb334d0464db480",
-"s": 3328
+"h": "7a89795e458d4b4185371f3a41a7a3860cf368cb9cf47e0da14d8071dd9fde2f1e6b72e3bf945ad24a9c04735d11014a63c4a204809efd4d567f5816902fcc41",
+"s": 3326,
+"u": "faily/7a89795e458d/simplebackups-common.toml",
+"p": "5.49"
 },
 "config/simplebackups-server.toml": {
 "h": "f3dfb677ab057e8fcc946fd2663f3e5e186553c07468faea9d6093f06e8e310869d4d425a87cb2bee512e543631f2224885459011a82d44deb78b893fe9a9a5d",
@@ -12320,9 +12419,15 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "cec29f84e32e3bec32fee8620ee34ce343cf78b2a89ac053b00537343817409fce0b5abf37970259610b09db1b56fcf7806314c3ef6e884551dbac61a749ac55",
-"s": 17023378,
-"u": "faily/cec29f84e32e/zapoc_auto-1.0.0.jar"
+"h": "5d47cd995197f6d5bcd6c770c7106649ab032ff65739ebf9e84d940ef83b730aacc203734b72aae301043a2270b849848e95bee679f455c285ccddc70c3dd82e",
+"s": 191766,
+"u": "faily/5d47cd995197/zapoc_auto-1.0.0.jar",
+"p": "5.49"
+},
+"mods/zapoc_auto_data.jar": {
+"h": "910597be0a3637fb02a8f1c683dc08fe31dd658322b9e90c0eb4178724e0a3ccba6e251946915c9fd1d72073da8f83ffe96f1e573a51f46cdd8655f6b9cd5560",
+"s": 16338831,
+"u": "faily/910597be0a36/zapoc_auto_data.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -12330,9 +12435,14 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "878f91277c6da69fba9c80b49147e49e83493ea86a378f574706d92c424e0d069c047c31925adde5e1e012ebbd30765f76aa48329cfd7dbbfb0ced0bc9170cc8",
-"s": 8355698,
-"u": "faily/878f91277c6d/zapoc_start-1.0.0.jar"
+"h": "9316f9093ce269e2286798ad1a9f19e7a2b78353ccbe1fa0898c24355c0bf140e63bb402be7ee65b499b6a086cc93a3fd990658d22aefc034b59e7ef21da8ba4",
+"s": 2137796,
+"u": "faily/9316f9093ce2/zapoc_start-1.0.0.jar"
+},
+"mods/zapoc_start_data.jar": {
+"h": "1f366a643a17ef05541e0a7b53f5a1489c67f4faf90a1a7dc23a34affaf0b0c0df3dd87d94591161c3e50e8b165a6d6559c1a94ff74e2b4f61c7e677aaaae823",
+"s": 6114474,
+"u": "faily/1f366a643a17/zapoc_start_data.jar"
 },
 "mods/zapoc_strelki-1.0.0.jar": {
 "h": "2168af0436c53271fd74c65d0baf583bea0ac2997024bd18340515a13686824452a09ed2c1b7b74c24231a3e86f5071b2ff62756f78d8425abd5b7c6a48f5fb7",
@@ -13188,9 +13298,25 @@
 "h": "1c113a5a2dbf9d72793457aedd4014b453f692a2335f44cbab324c8f938c4bda66b31c2323b47dad07455b8f27a39cf023db1cb8fcad38699b6f88e7c71aad61",
 "s": 23993,
 "u": "faily/1c113a5a2dbf/paket.zip"
+},
+"5.49": {
+"h": "12654fd4bcc390cf27a4f32fd4bd924f514c6ec3afeab7b738fe98fa88232f6c10fdd1ab6dbeb7577515c89a73afc6fd39e0fbae26ad7133bf1e943d2e138e2e",
+"s": 13345241,
+"u": "faily/12654fd4bcc3/paket.zip"
 }
 },
 "history": [
+{
+"version": "5.49",
+"date": "26 декабря 2026",
+"added": [],
+"improved": [
+"Обычные обновления стали намного легче: голоса, модели техники и крупные картинки теперь лежат отдельно от кода и заново не качаются. Один раз, в этой версии, скачается около 40 МБ.",
+"Картинки сборки весят в несколько раз меньше, на вид они те же.",
+"Автокопии миров занимают меньше места: хранятся 3 последние копии каждого мира и не больше 2 ГБ на всё."
+],
+"fixed": []
+},
 {
 "version": "5.48",
 "date": "26 декабря 2026",
