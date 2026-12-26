@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.52",
+"version": "5.53",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -12438,10 +12438,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "5d47cd995197f6d5bcd6c770c7106649ab032ff65739ebf9e84d940ef83b730aacc203734b72aae301043a2270b849848e95bee679f455c285ccddc70c3dd82e",
-"s": 191766,
-"u": "faily/5d47cd995197/zapoc_auto-1.0.0.jar",
-"p": "5.49"
+"h": "82da038c0e42dfc9414a0d7a46cb1dcae10e2108bc91730bb97438317573971c15d79ba7bb40afea5168e337ea4de90d2d989f629e07eed0dd9d045e43a67baf",
+"s": 192767,
+"u": "faily/82da038c0e42/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_auto_data.jar": {
 "h": "910597be0a3637fb02a8f1c683dc08fe31dd658322b9e90c0eb4178724e0a3ccba6e251946915c9fd1d72073da8f83ffe96f1e573a51f46cdd8655f6b9cd5560",
@@ -12454,9 +12453,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "265f08c36e465ee8c1062fd90c5faeddc0d994dca6c00993b8ce83c3e7a3fa968e0f6c1370d1ce52850da3a86d6897bd62ccd34b12fa10224a33f5bfd42cb727",
-"s": 2165139,
-"u": "faily/265f08c36e46/zapoc_start-1.0.0.jar"
+"h": "1706dfeb1ae9005fc0757781fba31b281ac485c9ee19d7b8d9d318ea09fab83955f1a22aca240a6dd5ec708d30ffd6835cc9442ce9ff8a7c15675d484b4e293d",
+"s": 2168721,
+"u": "faily/1706dfeb1ae9/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_start_data.jar": {
 "h": "1f366a643a17ef05541e0a7b53f5a1489c67f4faf90a1a7dc23a34affaf0b0c0df3dd87d94591161c3e50e8b165a6d6559c1a94ff74e2b4f61c7e677aaaae823",
@@ -13335,6 +13334,16 @@
 }
 },
 "history": [
+{
+"version": "5.53",
+"date": "26 декабря 2026",
+"added": [],
+"improved": [
+"Мотоцикл и самолёт нагружают компьютер заметно меньше: то, что за краем экрана, больше не рисуется, а в тенях стоит простая модель. На вид всё как было.",
+"Толпа зомби тормозит меньше: у дальних не рисуются самые мелкие детали, а у тех, что ещё дальше, второй слой свечения. Вблизи зомби прежние."
+],
+"fixed": []
+},
 {
 "version": "5.52",
 "date": "26 декабря 2026",
