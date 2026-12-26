@@ -4999,9 +4999,10 @@
 "p": "5.25"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/camp.mcfunction": {
-"h": "8a98836a82f2edb218ab12ddaf5a433041d7600ba76a38da771ce159df19338fbbb6b70ede9b2e5e0f77e8b4a1491e302bf94e24234eeb2f910148942bb0f649",
-"s": 2737,
-"u": "faily/8a98836a82f2/camp.mcfunction"
+"h": "bac942efade25454342045be91893027d08924a0aa907fb1841cb36c6982586a18a1ef3b0e8d2bbce148ddce39fa03d80b19526cd7b39319e0f211a726ed3378",
+"s": 5958,
+"u": "faily/bac942efade2/camp.mcfunction",
+"p": "5.47"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/est.mcfunction": {
 "h": "a30b33f5a5147e2776c538c72c76855f73884668b4512dc2d48465ebdd3a4fbefe1938c2c8aef3e138c989a4f9da4228034dc46e0c8a75721f7d4d21dd97813e",
@@ -5009,9 +5010,10 @@
 "u": "faily/a30b33f5a514/est.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/fight.mcfunction": {
-"h": "4f306aed94782f2c6aaa8957a24840e6a4c3a50d0f9d569c583e9c83d92f33939a116fc71b6a655859b65af646af52d1e69acb59bfeb3020d986742ad19abd56",
-"s": 1239,
-"u": "faily/4f306aed9478/fight.mcfunction"
+"h": "3f5f4fc6fd755dbd9bcea882450b86fdf59aac9d6327368e72f19b285ba10960d1178a8d004ab46626fc03dfa188c620d2f5f3961fed3e96ddf5fb37de740e00",
+"s": 4656,
+"u": "faily/3f5f4fc6fd75/fight.mcfunction",
+"p": "5.47"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/home.mcfunction": {
 "h": "b96933ec1fdc768e3d7892b8b11b8cac608c541b459c6f6f1d4b4eb56dd709ca8ce6803165968c069012f25b885e421f662f38c62f6755826ac3e0d03b279d49",
@@ -5129,9 +5131,10 @@
 "u": "faily/410f7949e76b/spas.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/stay.mcfunction": {
-"h": "2661ef10aca23e13ae3db0cdac8e9e637d54d806b71898f8f878cf4a1c612d527ca8c83856ccdbb10559427c7da353f877e34259320d3deb64221d83f3feabf2",
-"s": 865,
-"u": "faily/2661ef10aca2/stay.mcfunction"
+"h": "ab1a3549791773e6c3d10a3e891f6865866bd6ee0ba28eb19fbd40fc13e1c00809c574b7a53d8cd7b215463cedea3ddc4348e1c25dd6cbb9e0a2db6ad8e7e36b",
+"s": 5103,
+"u": "faily/ab1a35497917/stay.mcfunction",
+"p": "5.47"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/sos/tick.mcfunction": {
 "h": "48d1aab319fb26d44dcc8c7c3d4ca3144669b5e0fc5682f78eea83d81482894580eecf16295a15565329a1276fdb541b6b133da8208158a31583307021f62aed",
@@ -12317,9 +12320,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "938c142ab84939c3ffade002ab7bbb68a4c3c79148e2dbce1b783ea5370d22afe387a069739a540490795854bef2c52dc5d045204008ac6bf178d2c5e8e3b0f6",
-"s": 16383894,
-"u": "faily/938c142ab849/zapoc_auto-1.0.0.jar"
+"h": "cec29f84e32e3bec32fee8620ee34ce343cf78b2a89ac053b00537343817409fce0b5abf37970259610b09db1b56fcf7806314c3ef6e884551dbac61a749ac55",
+"s": 17023378,
+"u": "faily/cec29f84e32e/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_obnova.jar": {
 "h": "4191f6e0d0b6cdc0122192e574c52963fcce8f244c90ea7b159f5926ec1e4df03fb451e5d923644f71cfd2b8ac8c3048737504ce9bebdd9a93a123547a68c373",
@@ -13182,9 +13185,9 @@
 "u": "faily/860605aecac3/paket.zip"
 },
 "5.47": {
-"h": "5698ed4a849cbb45a267d8c98dab33723412a4e4214be1ad1632c73d446bb7904bd082811a3c752a6494700d821066406362962555f6a3c3ddb9c7f42edd05f6",
-"s": 21002,
-"u": "faily/5698ed4a849c/paket.zip"
+"h": "1c113a5a2dbf9d72793457aedd4014b453f692a2335f44cbab324c8f938c4bda66b31c2323b47dad07455b8f27a39cf023db1cb8fcad38699b6f88e7c71aad61",
+"s": 23993,
+"u": "faily/1c113a5a2dbf/paket.zip"
 }
 },
 "history": [
@@ -13196,7 +13199,9 @@
 "Из дневника убран раздел «Лёгкие задания» вместе с его наградами.",
 "Цель сюжета переходит дальше, только когда место зачищено. Сверху полоска с числом оставшихся зомби, последние шесть подсвечиваются. Если зомби застрял и его не достать, через 8 минут у места цель пойдёт дальше сама."
 ],
-"fixed": []
+"fixed": [
+"У костра по рации теперь говорит тот, кто вас там ждёт, своим голосом и под своим именем. Раньше звал мужской голос, а у костра могла стоять баба Валя."
+]
 },
 {
 "version": "5.46",
