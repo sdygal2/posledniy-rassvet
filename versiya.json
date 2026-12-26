@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.49",
+"version": "5.50",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -1312,10 +1312,10 @@
 "p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/elite.json": {
-"h": "430975c5dc697bd2a396a57595b0304e2690dcf172afdb2c13c02ac67e48b8cd0aa4134673fd2a1ebe099e51e878f39a07c107a2ed8b64056e7cd5ecc00ab99b",
-"s": 44381,
-"u": "faily/430975c5dc69/elite.json",
-"p": "5.46"
+"h": "5b45f5b1cff50b0d73bbf5386b4a4f4f7f459073ce3ae66f7c6e4a835b6ec6e6776a80d15c4762773633cb1aa14c48f7d5709a6754b7ce6d95272d75f4d6d9b8",
+"s": 45284,
+"u": "faily/5b45f5b1cff5/elite.json",
+"p": "5.50"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/fridge.json": {
 "h": "2d48656997340664bec3cd05adf6d72b27557a48a0d44db0830fa3bfe6bcbd6a287d31a8a027fa63b5da403c54270e9314800550f2ff4d9fb62b72fc3c8ed122",
@@ -1324,32 +1324,32 @@
 "p": "5.46"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/home.json": {
-"h": "790fdb165be587fc9657f2db6e48878358ca21666afec6f682b0fb22b333cf5ea13a7fe24f9afe4cf15f411ccd327639347e2811c592d6e191331fdbba07ce5d",
-"s": 11522,
-"u": "faily/790fdb165be5/home.json",
-"p": "5.46"
+"h": "163f8019022f1558776e20f8f9a5c9d2479f9d6ce7ef6592d4ce58863eb2b8f01289f9efe5b2f44ce5f48d685e4ff4e8f95d24120b311096da9e706c8be13b84",
+"s": 12423,
+"u": "faily/163f8019022f/home.json",
+"p": "5.50"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/medical.json": {
 "h": "be49a9d19d7da612c71909a415e3699f088cfaa05b2d5c8fa34003e72997d8c9a6a6b2599033d951c7f7dd983d3a70fa7557ed28c4f73cc9832d1110bfe3dfc6",
 "s": 7642
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/military.json": {
-"h": "09b0961b14e6d13e931be16685ee882740fa9cbe02986d8654889a6dd9ab0a61beb75e12a5ce3209517c8966ff0507cfbeeeacf6f690353e39c67db0d17730db",
-"s": 38664,
-"u": "faily/09b0961b14e6/military.json",
-"p": "5.46"
+"h": "ddd37d6fa60c68d5b69370f41f1ccf1f71152c7d64627c566774445bd74a6b62913f4cc253e0d575ac04ad895f261e28c18a085252d909216d090dec4d66c5be",
+"s": 39568,
+"u": "faily/ddd37d6fa60c/military.json",
+"p": "5.50"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/police.json": {
-"h": "1c03e77de72f723170fc9957d9a6daa09ba0c8c67b20a180581622837a56e3e6fffb4829679fe37a6783a044b1f0e6d570e479fa259bba61befb2c9a5f00c6c6",
-"s": 15167,
-"u": "faily/1c03e77de72f/police.json",
-"p": "5.46"
+"h": "1becb951bdcaea03d470c2680400406d76223170e1b1347081640bd8752ab8a732b870c4cc1ac7ad04659733af82ed66d71a91edcbe5285479d92bd1a6f7c539",
+"s": 16070,
+"u": "faily/1becb951bdca/police.json",
+"p": "5.50"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/chests/workshop.json": {
-"h": "82e69574cd4bf490fa496a1e0c9df75c0376373355837709625e181d05968d9a68de6ce4e446045657d5f08464c8e1014d62c9b539bcdb7a63f392b7e2c0e097",
-"s": 8385,
-"u": "faily/82e69574cd4b/workshop.json",
-"p": "5.46"
+"h": "b6e19fcc5c427b6566512b6a2b1ce3b99b52a031061c2ba6d7772b1cc7eed2465416287ad1b462bc141b53baeca84c708e6d9760c94a728921b7c14b86eefe7b",
+"s": 8388,
+"u": "faily/b6e19fcc5c42/workshop.json",
+"p": "5.50"
 },
 "config/paxi/datapacks/zapoc/data/zapoc/loot_table/part/a.json": {
 "h": "885b16ed1e5a41a6bcaf4fdd655b4e7c6313f23e247631633f3847ff2341a2def0650ee81128866f375946f26d603d6801face5ede5c248f1a472f1ddd36e849",
@@ -12435,9 +12435,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "9316f9093ce269e2286798ad1a9f19e7a2b78353ccbe1fa0898c24355c0bf140e63bb402be7ee65b499b6a086cc93a3fd990658d22aefc034b59e7ef21da8ba4",
-"s": 2137796,
-"u": "faily/9316f9093ce2/zapoc_start-1.0.0.jar"
+"h": "0ceb833e584c7670229a2709e9516bba54ff0b3d6b316c497bbf6111b377d1c129c85dbcd8483551598fb7ffa40befcf9703a3989e4cc5371516a3bc152abfbc",
+"s": 2137966,
+"u": "faily/0ceb833e584c/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_start_data.jar": {
 "h": "1f366a643a17ef05541e0a7b53f5a1489c67f4faf90a1a7dc23a34affaf0b0c0df3dd87d94591161c3e50e8b165a6d6559c1a94ff74e2b4f61c7e677aaaae823",
@@ -13303,9 +13303,21 @@
 "h": "12654fd4bcc390cf27a4f32fd4bd924f514c6ec3afeab7b738fe98fa88232f6c10fdd1ab6dbeb7577515c89a73afc6fd39e0fbae26ad7133bf1e943d2e138e2e",
 "s": 13345241,
 "u": "faily/12654fd4bcc3/paket.zip"
+},
+"5.50": {
+"h": "55d7babdc8791a3b02233e47cfabafded0b4ca578b17f846f56b72357ab12bd9ba270ddca5b683616a860a9db1874fbcc67722d73015e24b0d08bb827e9dbc61",
+"s": 7861,
+"u": "faily/55d7babdc879/paket.zip"
 }
 },
 "history": [
+{
+"version": "5.50",
+"date": "26 декабря 2026",
+"improved": [
+"Золота и лазурита стало больше: в мастерских, домах, у полиции и военных, а их руда даёт вдвое больше. В бесконечном режиме их жил тоже больше в новых местах."
+]
+},
 {
 "version": "5.49",
 "date": "26 декабря 2026",
