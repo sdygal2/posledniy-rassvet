@@ -1,0 +1,2 @@
+data merge block 52 65 68 {Command:"function areny:start_knopka",TrackOutput:0b}
+summon minecraft:text_display 52.5 67.1 68.5 {Tags:["ar_txt","ar_txt"],billboard:"vertical",Rotation:[0f,0f],alignment:"center",line_width:400,background:-1442840576,text:'["", {"text": "Кнопка: начать бой", "color": "#ffd27a"}]',transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[0.8f,0.8f,0.8f]}}

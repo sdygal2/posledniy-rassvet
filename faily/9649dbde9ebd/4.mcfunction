@@ -1,0 +1,27 @@
+execute if score #c3 ar matches 0 run function areny:stroy/3/t/0_4
+execute if score #c3 ar matches 1 run function areny:stroy/3/t/1_4
+execute if score #c3 ar matches 2 run function areny:stroy/3/t/2_4
+execute if score #c3 ar matches 3 run function areny:stroy/3/t/3_4
+execute if score #c3 ar matches 4 run function areny:stroy/3/t/4_4
+execute if score #c3 ar matches 5 run function areny:stroy/3/t/5_4
+execute if score #c3 ar matches 6 run function areny:stroy/3/t/6_4
+execute if score #c3 ar matches 7 run function areny:stroy/3/t/7_4
+execute if score #c3 ar matches 8 run function areny:stroy/3/t/8_4
+execute if score #c3 ar matches 9 run function areny:stroy/3/t/9_4
+execute if score #c3 ar matches 10 run function areny:stroy/3/t/10_4
+execute if score #c3 ar matches 11 run function areny:stroy/3/t/11_4
+execute if score #c3 ar matches 12 run function areny:stroy/3/t/12_4
+execute if score #c3 ar matches 13 run function areny:stroy/3/t/13_4
+execute if score #c3 ar matches 14 run function areny:stroy/3/t/14_4
+execute if score #c3 ar matches 15 run function areny:stroy/3/t/15_4
+execute if score #c3 ar matches 16 run function areny:stroy/3/t/16_4
+execute if score #c3 ar matches 17 run function areny:stroy/3/t/17_4
+execute if score #c3 ar matches 18 run function areny:stroy/3/t/18_4
+execute if score #c3 ar matches 19 run function areny:stroy/3/t/19_4
+execute if score #c3 ar matches 20 run function areny:stroy/3/t/20_4
+execute if score #c3 ar matches 21 run function areny:stroy/3/t/21_4
+execute if score #c3 ar matches 22 run function areny:stroy/3/t/22_4
+execute if score #c3 ar matches 23 run function areny:stroy/3/t/23_4
+execute if score #c3 ar matches 24 run function areny:stroy/3/t/24_4
+execute if score #c3 ar matches 25 run function areny:stroy/3/t/25_4
+schedule function areny:stroy/3/5 10t replace
