@@ -1,0 +1,3 @@
+place template areny:tema_19_3 924 54 48
+place template areny:tema_19_4 972 54 0
+place template areny:tema_19_5 972 54 48

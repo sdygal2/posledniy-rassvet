@@ -1,0 +1,27 @@
+execute if score #c9 ar matches 0 run function areny:stroy/9/t/0_5
+execute if score #c9 ar matches 1 run function areny:stroy/9/t/1_5
+execute if score #c9 ar matches 2 run function areny:stroy/9/t/2_5
+execute if score #c9 ar matches 3 run function areny:stroy/9/t/3_5
+execute if score #c9 ar matches 4 run function areny:stroy/9/t/4_5
+execute if score #c9 ar matches 5 run function areny:stroy/9/t/5_5
+execute if score #c9 ar matches 6 run function areny:stroy/9/t/6_5
+execute if score #c9 ar matches 7 run function areny:stroy/9/t/7_5
+execute if score #c9 ar matches 8 run function areny:stroy/9/t/8_5
+execute if score #c9 ar matches 9 run function areny:stroy/9/t/9_5
+execute if score #c9 ar matches 10 run function areny:stroy/9/t/10_5
+execute if score #c9 ar matches 11 run function areny:stroy/9/t/11_5
+execute if score #c9 ar matches 12 run function areny:stroy/9/t/12_5
+execute if score #c9 ar matches 13 run function areny:stroy/9/t/13_5
+execute if score #c9 ar matches 14 run function areny:stroy/9/t/14_5
+execute if score #c9 ar matches 15 run function areny:stroy/9/t/15_5
+execute if score #c9 ar matches 16 run function areny:stroy/9/t/16_5
+execute if score #c9 ar matches 17 run function areny:stroy/9/t/17_5
+execute if score #c9 ar matches 18 run function areny:stroy/9/t/18_5
+execute if score #c9 ar matches 19 run function areny:stroy/9/t/19_5
+execute if score #c9 ar matches 20 run function areny:stroy/9/t/20_5
+execute if score #c9 ar matches 21 run function areny:stroy/9/t/21_5
+execute if score #c9 ar matches 22 run function areny:stroy/9/t/22_5
+execute if score #c9 ar matches 23 run function areny:stroy/9/t/23_5
+execute if score #c9 ar matches 24 run function areny:stroy/9/t/24_5
+execute if score #c9 ar matches 25 run function areny:stroy/9/t/25_5
+schedule function areny:stroy/9/6 10t replace
