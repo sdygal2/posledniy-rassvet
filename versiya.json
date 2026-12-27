@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.60",
+"version": "5.61",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -24635,9 +24635,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "f88d77a8e65b59117622b7a2ff98940e038d72e4e0e8c766185831c07e1432580cb02e4adf2c485e3ff46552021cedffe94ba6c470eb12964025a74142ddd9b9",
-"s": 2339453,
-"u": "faily/f88d77a8e65b/zapoc_start-1.0.0.jar"
+"h": "82c7062b5177da7f14d4890141be4e0dad76c5646fd1c9100c039ff3445e94d85d7f985a344898cf0bbe842e30c4f2e69b057887c0b920382bf45734c6c8da4c",
+"s": 2340139,
+"u": "faily/82c7062b5177/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_start_data.jar": {
 "h": "96ac545c2da3e70f76bf0e18b9f8a2e01d3f6f451070d7eaf1a79bb245a38f46f73e47f233f1d53d9c669d339506c1044ff3af6c58312ea4d227d92e4b41f202",
@@ -25534,6 +25534,15 @@
 }
 },
 "history": [
+{
+"version": "5.61",
+"date": "27 декабря 2026",
+"added": [],
+"improved": [],
+"fixed": [
+"Если с кого-то или из ящика выпадает оружие, вместе с ним теперь всегда лежат патроны к нему. С Хозяина к минигану падает 300 патронов, к пулемёту тоже 300."
+]
+},
 {
 "version": "5.60",
 "date": "27 декабря 2026",
