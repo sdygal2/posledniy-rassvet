@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.61",
+"version": "5.62",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -5353,10 +5353,9 @@
 "p": "5.55"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/vaccine/tick.mcfunction": {
-"h": "21455e84a0f23dd54c7f514b894377db782e012a200df85184c4bfa52c5a93b8461cca870a197a9633048bee182370bc2af384ac618f60a352b534f1bb92dd20",
-"s": 2123,
-"u": "faily/21455e84a0f2/tick.mcfunction",
-"p": "5.57"
+"h": "73377b0b2b06a49b12e77a038dda497a1e04a579bc7c09d797bf4a4a6d505c3a9acb2aa6a0bc7c55fb0991da89b4314d1d3b1ede0511ef88a51c01a058b667d6",
+"s": 2163,
+"u": "faily/73377b0b2b06/tick.mcfunction"
 },
 "config/paxi/datapacks/zapoc_story/data/zstory/function/vaccine/wave.mcfunction": {
 "h": "c58f765727d619e99d0ec3faa2afd6de5f53ddb8850bbda9b16cae55fc460ebcc3631ca79f6c178055595a60115ac6c8bbb1bbab666f88980b1fbc25ca5bbfeb",
@@ -24635,9 +24634,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "82c7062b5177da7f14d4890141be4e0dad76c5646fd1c9100c039ff3445e94d85d7f985a344898cf0bbe842e30c4f2e69b057887c0b920382bf45734c6c8da4c",
-"s": 2340139,
-"u": "faily/82c7062b5177/zapoc_start-1.0.0.jar"
+"h": "d73bd83caf1c53c6046fc80cf80bda06634c0daaf1e30b5de9b1f86a83d847e13c179053cf30dca94359264cf77b06c571b6590a8c66a73338ffe2c795356d73",
+"s": 2341628,
+"u": "faily/d73bd83caf1c/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_start_data.jar": {
 "h": "96ac545c2da3e70f76bf0e18b9f8a2e01d3f6f451070d7eaf1a79bb245a38f46f73e47f233f1d53d9c669d339506c1044ff3af6c58312ea4d227d92e4b41f202",
@@ -25534,6 +25533,17 @@
 }
 },
 "history": [
+{
+"version": "5.62",
+"date": "27 декабря 2026",
+"added": [],
+"improved": [
+"Финал первой главы: зомби на осаде стало примерно в 1,7 раза больше (вдвоём на «Кошмаре» 900 вместо 520, разом до 180). Они бегут, лезут по стенам на крышу и месят все блоки перед собой. Перекрытие под вами тоже могут проломить."
+],
+"fixed": [
+"Шкала синтеза вакцины больше не пропадает, если выйти из мира во время варки и зайти снова."
+]
+},
 {
 "version": "5.61",
 "date": "27 декабря 2026",
