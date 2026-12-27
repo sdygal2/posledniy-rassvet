@@ -1,6 +1,6 @@
 {
 "format": 1,
-"version": "5.57",
+"version": "5.58",
 "files": {
 "config/CoroUtil/General.toml": {
 "h": "6b6417de299613a8b9f02f9c2705afb10f7121dabb688b89c755f25e4684f6aa82bb47a0fd89b598aa39c2ff1025218a1f9a092b4bedc3c23843cb9ad4461baa",
@@ -8808,6 +8808,11 @@
 "u": "faily/c4e15d54b96e/ec6a1bd160.ogg",
 "p": "5.57"
 },
+"config/paxi/resourcepacks/zapoc_ui/assets/zapoc_auto/textures/item/remkomplekt.png": {
+"h": "a004276649eff1a0a430df789c565637cbb3158eced816a224e125a541c5193987742e6a894434a46185489642d43f6348ac26e1a7483bfd3aa1cebf987e8d5d",
+"s": 376,
+"u": "faily/a004276649ef/remkomplekt.png"
+},
 "config/paxi/resourcepacks/zapoc_ui/pack.mcmeta": {
 "h": "402be808e1e8e0727fd7382148def9d82d69e9804ecd912213c6a140d8be4ed1bbb66a1fa83308036aabfff53a5e48b97d8a5de89f46a4f45767e58af52dc00e",
 "s": 112
@@ -12507,9 +12512,9 @@
 "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 },
 "mods/zapoc_auto-1.0.0.jar": {
-"h": "82da038c0e42dfc9414a0d7a46cb1dcae10e2108bc91730bb97438317573971c15d79ba7bb40afea5168e337ea4de90d2d989f629e07eed0dd9d045e43a67baf",
-"s": 192767,
-"u": "faily/82da038c0e42/zapoc_auto-1.0.0.jar"
+"h": "65bf5164e8c868e22c8ea924974883348ef86bcb2059a65a2403f0e33480ecb3a230a5f8c3391f5d49aadcbf08b350cf51b0756d6a65fbcef0981fbd07000902",
+"s": 202506,
+"u": "faily/65bf5164e8c8/zapoc_auto-1.0.0.jar"
 },
 "mods/zapoc_auto_data.jar": {
 "h": "910597be0a3637fb02a8f1c683dc08fe31dd658322b9e90c0eb4178724e0a3ccba6e251946915c9fd1d72073da8f83ffe96f1e573a51f46cdd8655f6b9cd5560",
@@ -12522,9 +12527,9 @@
 "u": "faily/4191f6e0d0b6/zapoc_obnova.jar"
 },
 "mods/zapoc_start-1.0.0.jar": {
-"h": "fa6f66ca11de093369e33557a4e1197702e46db164ec0433e32251bad8bbefdc4d04a788e1ebe0c1476dc5dcc46ed4f9924feb78fc4c14dcb81b7192bcfed213",
-"s": 2302135,
-"u": "faily/fa6f66ca11de/zapoc_start-1.0.0.jar"
+"h": "6f0fb987e3834b7e9deca7082a7cf12e3e1a5ac9a433ff9700abb407c097424d2f4b3368170cd224c13284bc1bd0c63e433d3ed29e208302b4645bca7f4b11ee",
+"s": 2307463,
+"u": "faily/6f0fb987e383/zapoc_start-1.0.0.jar"
 },
 "mods/zapoc_start_data.jar": {
 "h": "96ac545c2da3e70f76bf0e18b9f8a2e01d3f6f451070d7eaf1a79bb245a38f46f73e47f233f1d53d9c669d339506c1044ff3af6c58312ea4d227d92e4b41f202",
@@ -13416,6 +13421,20 @@
 }
 },
 "history": [
+{
+"version": "5.58",
+"date": "27 декабря 2026",
+"added": [
+"У самолёта есть прочность: удары и жёсткие посадки её тратят, на нуле мотор не заводится.",
+"Ремкомплект чинит самолёт на 10%: на верстаке железо посередине, медь слева, справа и снизу. Нажмите им по самолёту на земле.",
+"Сквозь крылья, корпус и хвост самолёта не пройти.",
+"В самолёте зомби вас не достанут: ни ударом, ни пулей."
+],
+"improved": [],
+"fixed": [
+"С аэродрома убран второй самолёт из блоков, остался только наш."
+]
+},
 {
 "version": "5.57",
 "date": "27 декабря 2026",
